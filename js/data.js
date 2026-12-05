@@ -141,6 +141,7 @@ window.SITE_DATA = {
     "Tümü",
     "Hatchback",
     "Sedan",
+    "Station Wagon",
     "SUV & Crossover",
     "Coupe / Liftback"
   ],
@@ -178,7 +179,9 @@ window.SITE_DATA = {
     "Kia",
     "Volvo",
     "Nissan",
-    "Togg & Tesla"
+    "Togg",
+    "Tesla",
+    "BYD"
   ],
   "carModels": [
     {
@@ -311,7 +314,7 @@ window.SITE_DATA = {
     {
       "id": "vw-passat",
       "brand": "Volkswagen",
-      "model": "Passat (B8 / B8.5)",
+      "model": "Passat Sedan (B8 / B8.5)",
       "bodyType": "Sedan",
       "fuelTypes": [
         "Benzinli",
@@ -321,8 +324,8 @@ window.SITE_DATA = {
       "isSuv": false,
       "segment": "Sedan",
       "years": "2015 – 2023",
-      "summary": "Geniş arka yaşam alanı ve uzun yol konforuyla D segmenti lideri.",
-      "image": "assets/images/cars/vw-passat.jpg",
+      "summary": "Geniş arka yaşam alanı ve uzun yol konforuyla D segmenti sedan lideri.",
+      "image": "assets/images/cars/vw-passat-sedan.jpg",
       "fallbackImage": "assets/images/sedan.jpg",
       "variants": [
         {
@@ -3934,7 +3937,7 @@ window.SITE_DATA = {
     {
       "id": "fiat-egea",
       "brand": "Fiat",
-      "model": "Egea (Sedan / HB / Cross)",
+      "model": "Egea Sedan",
       "bodyType": "Sedan",
       "fuelTypes": [
         "Benzinli",
@@ -4115,7 +4118,7 @@ window.SITE_DATA = {
     {
       "id": "fiat-egea-hb",
       "brand": "Fiat",
-      "model": "Egea Hatchback / SW",
+      "model": "Egea Hatchback",
       "bodyType": "Hatchback",
       "fuelTypes": [
         "Benzinli",
@@ -5415,7 +5418,7 @@ window.SITE_DATA = {
     {
       "id": "peugeot-508",
       "brand": "Peugeot",
-      "model": "508 (Sedan / Liftback & SW)",
+      "model": "508 (Fastback Sedan)",
       "bodyType": "Coupe / Liftback",
       "fuelTypes": [
         "Benzinli",
@@ -5779,7 +5782,7 @@ window.SITE_DATA = {
     {
       "id": "mercedes-a",
       "brand": "Mercedes-Benz",
-      "model": "A-Serisi (W177 Sedan / HB)",
+      "model": "A-Serisi Hatchback (W177)",
       "bodyType": "Hatchback",
       "fuelTypes": [
         "Benzinli",
@@ -9451,8 +9454,8 @@ window.SITE_DATA = {
     },
     {
       "id": "togg-t10x",
-      "brand": "Togg & Tesla",
-      "model": "Togg T10X (V1 / V2)",
+      "brand": "Togg",
+      "model": "T10X (V1 / V2)",
       "bodyType": "SUV & Crossover",
       "fuelTypes": [
         "Elektrikli"
@@ -9502,8 +9505,8 @@ window.SITE_DATA = {
     },
     {
       "id": "tesla-model-y",
-      "brand": "Togg & Tesla",
-      "model": "Tesla Model Y",
+      "brand": "Tesla",
+      "model": "Model Y",
       "bodyType": "SUV & Crossover",
       "fuelTypes": [
         "Elektrikli"
@@ -13993,6 +13996,882 @@ window.SITE_DATA = {
         "B kasa 2.0 otomatiklerde şanzıman soğutma/beyin hassasiyeti"
       ],
       "advice": "Temiz bakılmış 2004-2008 C2 makyajlı 1.6 Elegance LPG veya 1.9 CDTi manuel tercih edilmelidir."
+    },
+    {
+      "id": "vw-passat-variant",
+      "brand": "Volkswagen",
+      "model": "Passat Variant (B8 / B9 SW)",
+      "bodyType": "Station Wagon",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Station Wagon",
+      "years": "2015 – Güncel",
+      "summary": "650 - 690 litrelik dev bagajı, uzun yol konforu ve yeni B9 nesliyle Avrupa'nın en popüler Station Wagon'u.",
+      "image": "assets/images/cars/vw-passat-variant.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 TSI / eTSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 L Turbo / Mild Hybrid",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.9 L / 100 km"
+        },
+        {
+          "label": "1.6 / 2.0 TDI (120 - 150 HP)",
+          "fuel": "Dizel",
+          "motor": "1.6 / 2.0 L TDI Turbo Dizel",
+          "guc": "150 HP / 360 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "4.6 L / 100 km"
+        },
+        {
+          "label": "eHybrid PHEV 204 - 272 HP (B9)",
+          "fuel": "Hibrit",
+          "motor": "1.5 TSI + Elektrik Motoru (19.7 kWh)",
+          "guc": "204 - 272 HP / 400 Nm",
+          "sanziman": "6 İleri DSG",
+          "tuketim": "~120 km EV Menzil"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 eTSI / 2.0 TDI / eHybrid",
+        "guc": "150 - 272 HP / 400 Nm",
+        "sanziman": "7 / 6 İleri DSG",
+        "tuketim": "4.6 - 5.9 L / 100 km"
+      },
+      "pros": [
+        "650 L (B9'da 690 L) dev Station Wagon bagaj ve düz yükleme eşiği",
+        "SUV'lara göre daha düşük rüzgar direnci ve daha iyi yol tutuş",
+        "Yeni B9 eHybrid'de 120 km elektrikli menzil"
+      ],
+      "chronics": [
+        "Kuru tip DQ200 DSG'de (1.5 TSI / 1.6 TDI) şehir içi kavrama aşınması",
+        "Devirdaim pompası ve termostat sızıntısı",
+        "Büyük gövde nedeniyle dar şehir içi park"
+      ],
+      "advice": "Geniş bagaj ve uzun yol için 2.0 TDI 150 HP (ıslak DSG) veya yeni B9 1.5 eTSI tercih edilmelidir."
+    },
+    {
+      "id": "fiat-egea-sw",
+      "brand": "Fiat",
+      "model": "Egea Station Wagon",
+      "bodyType": "Station Wagon",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Station Wagon",
+      "years": "2016 – Güncel",
+      "summary": "550 litrelik pratik SW bagajı, ekonomik 1.6 MultiJet motoru ve uygun bakım maliyetiyle aile dostu.",
+      "image": "assets/images/cars/fiat-egea-sw.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.4 Fire 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 L Atmosferik 16V",
+          "guc": "95 HP / 127 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.7 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 130 HP DCT",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet II Turbo Dizel",
+          "guc": "130 HP / 320 Nm",
+          "sanziman": "6 İleri DCT Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 MultiJet II / 1.4 Fire",
+        "guc": "95 - 130 HP / 320 Nm",
+        "sanziman": "6 Manuel / 6 DCT",
+        "tuketim": "4.7 - 6.7 L / 100 km"
+      },
+      "pros": [
+        "550 litre düz tabanlı SW bagaj ve katlanan arka koltuklarla 1650 L alan",
+        "1.6 MultiJet ile tam yüklü halde bile güçlü çekiş",
+        "Uygun yedek parça ve servis ağı"
+      ],
+      "chronics": [
+        "1.4 Fire'ın yüklü Station Wagon gövdede yavaş kalması",
+        "DCT şanzımanda yoğun trafikte kavrama ısınması",
+        "Türkiye'de ikinci el adedinin Sedan'dan az olması"
+      ],
+      "advice": "Aile ve yük taşıma için kesinlikle 1.6 MultiJet 130 HP DCT tercih edilmelidir."
+    },
+    {
+      "id": "peugeot-508-sw",
+      "brand": "Peugeot",
+      "model": "508 SW (Station Wagon)",
+      "bodyType": "Station Wagon",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Station Wagon",
+      "years": "2019 – Güncel",
+      "summary": "Çerçevesiz kapılı sportif SW tasarımı, i-Cockpit iç mekanı ve 530 L bagajıyla en şık Station Wagon'lardan.",
+      "image": "assets/images/cars/peugeot-508-sw.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 BlueHDi 130 HP EAT8",
+          "fuel": "Dizel",
+          "motor": "1.5 L Turbo Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "1.6 PureTech 180 / 225 HP EAT8",
+          "fuel": "Benzinli",
+          "motor": "1.6 L Turbo Benzinli",
+          "guc": "180 - 225 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "6.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 BlueHDi / 1.6 PureTech",
+        "guc": "130 - 225 HP / 300 Nm",
+        "sanziman": "8 İleri EAT8 Tam Otomatik",
+        "tuketim": "4.8 - 6.8 L / 100 km"
+      },
+      "pros": [
+        "Çerçevesiz kapılarla spor otomobil görünümlü 530 L Station Wagon",
+        "Sedan'a göre daha ferah arka baş mesafesi",
+        "EAT8 tam otomatik şanzıman konforu"
+      ],
+      "chronics": [
+        "1.5 BlueHDi erken serilerde eksantrik zinciri ve AdBlue arızası",
+        "Alçak sürüş pozisyonu nedeniyle iniş-biniş",
+        "Küçük direksiyonun göstergeyi kısmen kapatabilmesi"
+      ],
+      "advice": "Performans için 1.6 PureTech 180/225 HP GT; ekonomi için 1.5 BlueHDi EAT8 seçin."
+    },
+    {
+      "id": "mercedes-a-sedan",
+      "brand": "Mercedes-Benz",
+      "model": "A-Serisi Sedan (V177)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2019 – Güncel",
+      "summary": "0.22 Cd rekor aerodinamik sürtünme katsayısı, MBUX çift ekranı ve 420 L bagajıyla kompakt premium sedan.",
+      "image": "assets/images/cars/mercedes-a-sedan.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "A180 / A200 (136 - 163 HP)",
+          "fuel": "Benzinli",
+          "motor": "1.33 L Turbo + 48V Mild Hybrid",
+          "guc": "136 - 163 HP / 270 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "5.9 L / 100 km"
+        },
+        {
+          "label": "A180d (116 HP)",
+          "fuel": "Dizel",
+          "motor": "1.5 L Turbo Dizel",
+          "guc": "116 HP / 260 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "4.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.33 Turbo / 1.5 Dizel",
+        "guc": "116 - 163 HP / 270 Nm",
+        "sanziman": "7G-DCT Otomatik",
+        "tuketim": "4.5 - 5.9 L / 100 km"
+      },
+      "pros": [
+        "Hatchback'e göre 420 L daha geniş ve kullanışlı sedan bagaj",
+        "MBUX çift 10.25 inç ekran ve şık ambiyans aydınlatma",
+        "0.22 Cd ile sınıfının en düşük rüzgar direnci"
+      ],
+      "chronics": [
+        "Alçak ön tampon ve AMG Line pakette sert süspansiyon",
+        "Kabin içi alt bölgelerde sert plastik trim sesi",
+        "A180d'nin otoyol sollamalarında sakin kalması"
+      ],
+      "advice": "Şık kompakt sedan arayanlar için A200 (163 HP) AMG+ paket çok dengelidir."
+    },
+    {
+      "id": "alfa-159-sw",
+      "brand": "Alfa Romeo",
+      "model": "159 Sportwagon",
+      "bodyType": "Station Wagon",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Station Wagon",
+      "years": "2006 – 2011",
+      "summary": "Station Wagon formunu sanat eserine dönüştüren Giugiaro tasarımı; 1.9 JTDm ve 1.75 TBi ile.",
+      "image": "assets/images/cars/alfa-159-sw.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.9 JTDm 150 HP Q-Tronic",
+          "fuel": "Dizel",
+          "motor": "1.9 L 16V Turbo Dizel",
+          "guc": "150 HP / 320 Nm",
+          "sanziman": "6 Manuel / Q-Tronic Otomatik",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.75 TBi 200 HP",
+          "fuel": "Benzinli",
+          "motor": "1.75 L Turbo",
+          "guc": "200 HP / 320 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "8.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.9 JTDm / 1.75 TBi",
+        "guc": "150 - 200 HP / 320 Nm",
+        "sanziman": "6 Manuel / Q-Tronic",
+        "tuketim": "6.2 - 8.3 L / 100 km"
+      },
+      "pros": [
+        "Gelmiş geçmiş en yakışıklı Station Wagon tasarımlarından biri",
+        "445 L - 1235 L yükleme alanı ve tok yol tutuş",
+        "TI donanımında Recaro/spor koltuklar ve Brembo frenler"
+      ],
+      "chronics": [
+        "1.9 JTDm emme manifoldu kelebekleri ve EGR",
+        "Ağır gövde nedeniyle ön salıncak aşınması",
+        "Bagaj kapağı amortisör ve fitil yaşlanması"
+      ],
+      "advice": "Hem aile hem görsel tutku için 2008 sonrası makyajlı 1.9 JTDm Q-Tronic Sportwagon çok özeldir."
+    },
+    {
+      "id": "togg-t10f",
+      "brand": "Togg",
+      "model": "T10F (Fastback Sedan)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Elektrikli Fastback Sedan",
+      "years": "2025 – Güncel",
+      "summary": "Togg'un ikinci yerli modeli; 600 km'ye varan WLTP menzili, 435 HP AWD seçeneği ve fastback tasarımıyla.",
+      "image": "assets/images/cars/togg-t10f.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "V1 / V2 RWD Standart (218 HP / 52.4 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "Arka Elektrik Motoru (RWD)",
+          "guc": "218 HP / 350 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "~350 km WLTP"
+        },
+        {
+          "label": "V2 RWD Uzun Menzil (218 HP / 88.5 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "88.5 kWh Batarya (RWD)",
+          "guc": "218 HP / 350 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "~600 km WLTP (0-100: 7.2 sn)"
+        },
+        {
+          "label": "V2 AWD Çift Motor (435 HP)",
+          "fuel": "Elektrikli",
+          "motor": "88.5 kWh Çift Elektrik Motoru (AWD)",
+          "guc": "435 HP / 700 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "0-100: 4.4 sn | ~530 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "52.4 / 88.5 kWh Elektrik Motoru",
+        "guc": "218 - 435 HP / 700 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "0-100: 4.4 - 7.2 sn | 600 km"
+      },
+      "pros": [
+        "Aerodinamik fastback gövde sayesinde T10X'ten daha uzun (600 km'ye varan) menzil",
+        "V2L (araçtan dışarı elektrik verme) ve 28 dakikada %20-%80 hızlı şarj",
+        "435 HP AWD versiyonda 4.4 sn 0-100 km/s performansı"
+      ],
+      "chronics": [
+        "Fastback arka cam eğimi nedeniyle arka baş mesafesinin SUV'a göre alçak olması",
+        "Yeni model yılı yazılım güncellemelerinin OTA ile olgunlaşması",
+        "Yüksek otoyol hızlarında menzil düşüşü"
+      ],
+      "advice": "Uzun yol ağırlıklı kullanım için 88.5 kWh RWD Uzun Menzil (600 km) en mantıklı seçenektir."
+    },
+    {
+      "id": "tesla-model-3",
+      "brand": "Tesla",
+      "model": "Model 3 (Highland)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Elektrikli Sedan",
+      "years": "2019 – Güncel",
+      "summary": "Highland makyajıyla çok daha sessiz ve konforlu hale gelen, 702 km menzile ulaşan elektrikli sedan lideri.",
+      "image": "assets/images/cars/tesla-model-3.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "RWD Standart (283 HP / LFP)",
+          "fuel": "Elektrikli",
+          "motor": "60 kWh LFP Batarya (RWD)",
+          "guc": "283 HP / 420 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "13.2 kWh / 100 km (~513 km WLTP)"
+        },
+        {
+          "label": "Long Range RWD / AWD (498 HP)",
+          "fuel": "Elektrikli",
+          "motor": "78.1 kWh NMC Batarya",
+          "guc": "320 - 498 HP / 493 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "12.5 - 14.0 kWh (~629 - 702 km WLTP)"
+        },
+        {
+          "label": "Performance AWD (460 - 510 HP)",
+          "fuel": "Elektrikli",
+          "motor": "Çift Motor + Adaptif Süspansiyon",
+          "guc": "460+ HP / 740 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "0-100: 3.1 sn | ~528 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "LFP 60 kWh / Long Range 78 kWh",
+        "guc": "283 - 510 HP / 740 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "13.2 kWh / 702 km'ye kadar"
+      },
+      "pros": [
+        "Sınıfının en düşük enerji tüketimi (13 kWh/100 km) ve 702 km'ye varan menzil",
+        "Highland serisinde çift katmanlı akustik camlar, arka yolcu ekranı ve soğutmalı koltuklar",
+        "594 L + 88 L ön bagaj ve sorunsuz Supercharger ağı"
+      ],
+      "chronics": [
+        "Highland makyajında sinyal kolunun kaldırılıp direksiyon tuşlarına alınması",
+        "Alçak gövde nedeniyle kasislerde dikkat gerektirmesi",
+        "Tüm kontrollerin orta dokunmatik ekranda olması"
+      ],
+      "advice": "Günlük kullanım ve uzun ömür için %100 şarj edilebilen LFP'li RWD; uzun menzil için Long Range seçin."
+    },
+    {
+      "id": "tesla-model-s",
+      "brand": "Tesla",
+      "model": "Model S (AWD / Plaid)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Elektrikli Lüks Liftback",
+      "years": "2016 – Güncel",
+      "summary": "1020 HP Plaid versiyonuyla 2.1 saniyede 100 km/s'ye çıkan, 634 km menzilli elektrikli süper sedan.",
+      "image": "assets/images/cars/tesla-model-s.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Dual Motor AWD (670 HP)",
+          "fuel": "Elektrikli",
+          "motor": "100 kWh Çift Motor (AWD)",
+          "guc": "670 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "0-100: 3.2 sn | ~634 km WLTP"
+        },
+        {
+          "label": "Plaid Tri-Motor (1020 HP)",
+          "fuel": "Elektrikli",
+          "motor": "100 kWh Karbon Rotorlu 3 Motor",
+          "guc": "1020 HP / 1420 Nm",
+          "sanziman": "Tek Oranlı Otomatik (AWD)",
+          "tuketim": "0-100: 2.1 sn | 322 km/s | ~600 km"
+        }
+      ],
+      "specs": {
+        "motor": "100 kWh Dual / Tri-Motor Plaid",
+        "guc": "670 - 1020 HP",
+        "sanziman": "Tek Oranlı Otomatik (AWD)",
+        "tuketim": "0-100: 2.1 - 3.2 sn | 634 km"
+      },
+      "pros": [
+        "Hiper otomobilleri geçen 2.1 sn 0-100 ve 9.2 sn çeyrek mil hızlanması (Plaid)",
+        "793 L liftback + ön bagajla aile otomobili kullanışlılığı",
+        "Havalı süspansiyon ve 250 kW Supercharger"
+      ],
+      "chronics": [
+        "Yoke (yarım) direksiyonun dar park manevralarında alışma gerektirmesi",
+        "Plaid performansına göre standart frenlerin pistte ısınabilmesi (Seramik kit opsiyonel)",
+        "İç mekan kalitesinin Porsche Taycan seviyesinde olmaması"
+      ],
+      "advice": "Hem 4 kapılı aile aracı hem 1020 HP hızlanma makinesi arayanlar için Plaid rakipsizdir."
+    },
+    {
+      "id": "tesla-model-x",
+      "brand": "Tesla",
+      "model": "Model X (AWD / Plaid)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli Lüks SUV",
+      "years": "2016 – Güncel",
+      "summary": "Yukarı açılan Falcon Wing kanat kapıları, 7 kişilik kabini ve 1020 HP Plaid seçeneğiyle ikonik SUV.",
+      "image": "assets/images/cars/tesla-model-x.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Dual Motor AWD (670 HP)",
+          "fuel": "Elektrikli",
+          "motor": "100 kWh Çift Motor (AWD)",
+          "guc": "670 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "0-100: 3.9 sn | ~576 km WLTP"
+        },
+        {
+          "label": "Plaid Tri-Motor (1020 HP)",
+          "fuel": "Elektrikli",
+          "motor": "100 kWh 3 Elektrik Motoru",
+          "guc": "1020 HP",
+          "sanziman": "Tek Oranlı Otomatik (AWD)",
+          "tuketim": "0-100: 2.6 sn | ~543 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "100 kWh Dual / Tri-Motor Plaid",
+        "guc": "670 - 1020 HP",
+        "sanziman": "Tek Oranlı Otomatik (AWD)",
+        "tuketim": "0-100: 2.6 - 3.9 sn | 576 km"
+      },
+      "pros": [
+        "Otomatik açılan ön kapılar ve dar park yerlerinde dikey açılan Falcon Wing arka kapılar",
+        "Panoramik ön cam ile uçak kokpiti gibi görüş açısı",
+        "2.6 sn'de 100 km/s'ye çıkan en hızlı 6/7 kişilik SUV"
+      ],
+      "chronics": [
+        "Falcon Wing kapı sensörlerinin ve fitillerinin zamanla ayar/bakım istemesi",
+        "Ağır gövde nedeniyle ön aks ve lastik aşınması",
+        "Yüksek fiyat ve 2.5 ton ağırlık"
+      ],
+      "advice": "Fütüristik kapıları ve 6/7 kişilik hızı sevenler için Dual Motor AWD yeterlidir."
+    },
+    {
+      "id": "tesla-cybertruck",
+      "brand": "Tesla",
+      "model": "Cybertruck",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli Pickup",
+      "years": "2024 – Güncel",
+      "summary": "Boyasız paslanmaz çelik dış iskelet, Steer-by-Wire 4 tekerlekten yönlendirme ve 845 HP Cyberbeast.",
+      "image": "assets/images/cars/tesla-cybertruck.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "AWD Dual Motor (600 HP)",
+          "fuel": "Elektrikli",
+          "motor": "123 kWh 800V Çift Motor",
+          "guc": "600 HP",
+          "sanziman": "Tek Oranlı Otomatik (AWD)",
+          "tuketim": "0-100: 4.1 sn | ~547 km"
+        },
+        {
+          "label": "Cyberbeast Tri-Motor (845 HP)",
+          "fuel": "Elektrikli",
+          "motor": "123 kWh 800V 3 Motor",
+          "guc": "845 HP",
+          "sanziman": "Tek Oranlı Otomatik (AWD)",
+          "tuketim": "0-100: 2.7 sn | ~515 km"
+        }
+      ],
+      "specs": {
+        "motor": "123 kWh 800V Dual / Tri-Motor",
+        "guc": "600 - 845 HP",
+        "sanziman": "Tek Oranlı Otomatik (AWD)",
+        "tuketim": "0-100: 2.7 - 4.1 sn | 547 km"
+      },
+      "pros": [
+        "Kurşun/darbe dayanıklı Ultra-Hard 30X paslanmaz çelik gövde",
+        "Steer-by-Wire ve arka aks yönlendirme ile dev boyutuna rağmen dar dönüş çapı",
+        "5 ton çekme kapasitesi ve 11.5 kW dışarı güç çıkışı"
+      ],
+      "chronics": [
+        "Boyasız çelik yüzeyde parmak izi ve düzenli temizlik gereksinimi",
+        "Avrupa/Türkiye yolları ve park yerleri için aşırı geniş ve uzun gövde",
+        "Arka kasa kapağı kapalıyken arka görüşün tamamen kameraya bağlı olması"
+      ],
+      "advice": "Fütüristik tasarımı ve Steer-by-Wire teknolojisiyle tam bir dikkat çekici teknoloji gösterisidir."
+    },
+    {
+      "id": "byd-atto-3",
+      "brand": "BYD",
+      "model": "Atto 3",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli C-SUV",
+      "years": "2023 – Güncel",
+      "summary": "Çivi testini geçen güvenli Blade LFP bataryası, 15.6 inç döner ekranı ve 420 km menziliyle popüler EV.",
+      "image": "assets/images/cars/byd-atto-3.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "60.48 kWh Blade LFP (204 HP)",
+          "fuel": "Elektrikli",
+          "motor": "Kalıcı Mıknatıslı Senkron Motor",
+          "guc": "204 HP / 310 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "15.6 kWh / 100 km (~420 km WLTP)"
+        }
+      ],
+      "specs": {
+        "motor": "60.48 kWh Blade LFP Batarya",
+        "guc": "204 HP / 310 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "15.6 kWh / 420 km WLTP"
+      },
+      "pros": [
+        "Yangın güvenliği yüksek ve %100 şarja uygun Blade LFP batarya",
+        "Standart ısı pompası, panoramik cam tavan ve V2L (araçtan elektrik çıkışı)",
+        "440 L bagaj ve yumuşak süspansiyon konforu"
+      ],
+      "chronics": [
+        "88 kW DC şarj hızının (44 dk %10-%80) uzun yolda biraz yavaş kalması",
+        "Gitar teli kapı cepleri gibi sıra dışı iç tasarımın herkese hitap etmemesi",
+        "120+ km/s otoyol hızlarında menzilin hızlı düşmesi"
+      ],
+      "advice": "Şehir içi ve aile kullanımı için güvenli, donanımlı ve sorunsuz bir elektrikli C-SUV'dur."
+    },
+    {
+      "id": "byd-seal-u",
+      "brand": "BYD",
+      "model": "Seal U (EV & DM-i Hibrit)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli",
+        "Hibrit"
+      ],
+      "fuelType": "Elektrikli / Plug-In Hibrit",
+      "isSuv": true,
+      "segment": "D-SUV",
+      "years": "2024 – Güncel",
+      "summary": "Hem 500 km menzilli tam elektrikli hem de 1080 km toplam menzilli DM-i Plug-In Hibrit seçeneğiyle geniş D-SUV.",
+      "image": "assets/images/cars/byd-seal-u.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "DM-i Plug-In Hibrit (218 - 324 HP)",
+          "fuel": "Hibrit",
+          "motor": "1.5 L Benzin + Elektrik Motoru (18.3 kWh)",
+          "guc": "218 - 324 HP / 300 - 550 Nm",
+          "sanziman": "E-CVT Otomatik",
+          "tuketim": "80 km EV | 1080 km Toplam Menzil"
+        },
+        {
+          "label": "EV Design (218 HP / 87 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "87 kWh Blade LFP Batarya",
+          "guc": "218 HP / 330 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "19.9 kWh / 100 km (~500 km WLTP)"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 DM-i PHEV / 87 kWh EV",
+        "guc": "218 - 324 HP",
+        "sanziman": "Otomatik",
+        "tuketim": "500 km EV / 1080 km DM-i"
+      },
+      "pros": [
+        "DM-i versiyonun vergi avantajı ve 1080 km'ye ulaşan uzun yol özgürlüğü",
+        "552 L (DM-i'da 425 L) bagaj ve çok konforlu yumuşak süspansiyon",
+        "Isıtmalı/soğutmalı koltuklar, HUD ve 15.6 inç döner ekran"
+      ],
+      "chronics": [
+        "Yumuşak süspansiyon nedeniyle hızlı virajlarda gövde salınımı",
+        "DM-i versiyonda benzinli motor yüksek devirde duyulabiliyor",
+        "EV versiyonda 140 kW DC şarj (43 dk)"
+      ],
+      "advice": "Şarj stresi istemeyenler için Seal U DM-i Türkiye'nin en mantıklı PHEV SUV'larından biridir."
+    },
+    {
+      "id": "byd-seal",
+      "brand": "BYD",
+      "model": "Seal",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Elektrikli D-Sedan",
+      "years": "2023 – Güncel",
+      "summary": "CTB (Cell-to-Body) gövdeye entegre Blade bataryası ve 530 HP AWD Excellence versiyonuyla sportif sedan.",
+      "image": "assets/images/cars/byd-seal.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Design RWD (313 HP / 82.5 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "82.5 kWh Blade LFP (RWD)",
+          "guc": "313 HP / 360 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "16.6 kWh / 100 km (~570 km WLTP)"
+        },
+        {
+          "label": "Excellence AWD (530 HP / 82.5 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "82.5 kWh Çift Motor (AWD)",
+          "guc": "530 HP / 670 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "0-100: 3.8 sn | ~520 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "82.5 kWh Blade LFP (CTB)",
+        "guc": "313 - 530 HP / 670 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "0-100: 3.8 - 5.9 sn | 570 km"
+      },
+      "pros": [
+        "Tesla Model 3'e rakip şık tasarım, klasik gösterge ekranı ve sinyal kolu",
+        "Excellence AWD'de 3.8 sn 0-100 km/s ve iTAC akıllı tork kontrolü",
+        "400 L arka + 53 L ön bagaj ve kaliteli Nappa deri iç mekan"
+      ],
+      "chronics": [
+        "150 kW DC şarj hızının (37 dk %10-%80) 800V rakiplerden yavaş kalması",
+        "400 L bagaj ağzının sedan formu nedeniyle dar olması",
+        "Sürücü destek uyarı seslerinin (ADAS) hassaslığı"
+      ],
+      "advice": "Fiyat/performans ve menzil için RWD 313 HP; 4 çeker süper sedan hızı için AWD 530 HP seçin."
+    },
+    {
+      "id": "byd-dolphin",
+      "brand": "BYD",
+      "model": "Dolphin",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Elektrikli Hatchback",
+      "years": "2023 – Güncel",
+      "summary": "204 HP gücü, 427 km WLTP menzili ve ısı pompalı verimliliğiyle şehir içi elektrikli C-Hatchback.",
+      "image": "assets/images/cars/byd-dolphin.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Active / Boost (95 - 177 HP / 44.9 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "44.9 kWh Blade LFP",
+          "guc": "95 - 177 HP",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "~340 km WLTP"
+        },
+        {
+          "label": "Comfort / Design (204 HP / 60.4 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "60.4 kWh Blade LFP",
+          "guc": "204 HP / 310 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "15.9 kWh / 100 km (~427 km WLTP)"
+        }
+      ],
+      "specs": {
+        "motor": "60.4 kWh Blade LFP",
+        "guc": "204 HP / 310 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "15.9 kWh / 427 km WLTP"
+      },
+      "pros": [
+        "Standart ısı pompası, 360 kamera ve V2L güç çıkışı",
+        "2.70 m aks mesafesiyle şaşırtıcı derecede geniş arka diz mesafesi",
+        "204 HP ile 7.0 sn 0-100 km/s seri hızlanma"
+      ],
+      "chronics": [
+        "88 kW DC hızlı şarj hızı",
+        "345 L orta düzey bagaj",
+        "Okyanus temalı iç tasarım detayları"
+      ],
+      "advice": "Şehir içi günlük kullanım için 60.4 kWh 204 HP Design/Comfort versiyonu çok mantıklıdır."
+    },
+    {
+      "id": "byd-han",
+      "brand": "BYD",
+      "model": "Han EV",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Elektrikli Lüks Sedan",
+      "years": "2023 – Güncel",
+      "summary": "517 HP AWD güç, 3.9 sn 0-100 km/s, Brembo frenler ve makam lüksü sunan BYD amiral gemisi.",
+      "image": "assets/images/cars/byd-han.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "AWD Executive (517 HP / 85.4 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "85.4 kWh Blade LFP Çift Motor",
+          "guc": "517 HP / 700 Nm",
+          "sanziman": "Tek Vites Otomatik (AWD)",
+          "tuketim": "0-100: 3.9 sn | ~521 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "85.4 kWh Blade LFP Çift Motor",
+        "guc": "517 HP / 700 Nm",
+        "sanziman": "Tek Vites Otomatik (AWD)",
+        "tuketim": "0-100: 3.9 sn | 521 km WLTP"
+      },
+      "pros": [
+        "Arka kol dayamada kontrol ekranı, Nappa deri ve makam konforu",
+        "3.9 sn 0-100 km/s ve Brembo performans frenleri",
+        "Sessiz kabin ve zengin standart donanım"
+      ],
+      "chronics": [
+        "120 kW DC şarj hızının E-segment rakiplerinden yavaş kalması",
+        "410 L bagaj hacmi ve katlanmayan arka koltuk sırtlıkları",
+        "4.99 m uzunlukla dar park"
+      ],
+      "advice": "E-segment makam konforu ve 517 HP elektrikli güç arayanlar için çok iddialı bir seçenektir."
+    },
+    {
+      "id": "byd-tang",
+      "brand": "BYD",
+      "model": "Tang EV (7 Kişilik)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "7 Kişilik Elektrikli SUV",
+      "years": "2024 – Güncel",
+      "summary": "108.8 kWh dev Blade batarya, 517 HP AWD güç ve 7 kişilik koltuk düzeniyle büyük elektrikli aile SUV'u.",
+      "image": "assets/images/cars/byd-tang.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "AWD Flagship (517 HP / 108.8 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "108.8 kWh Blade LFP Çift Motor",
+          "guc": "517 HP / 700 Nm",
+          "sanziman": "Tek Vites Otomatik (AWD)",
+          "tuketim": "0-100: 4.9 sn | ~530 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "108.8 kWh Blade LFP Çift Motor",
+        "guc": "517 HP / 700 Nm",
+        "sanziman": "Tek Vites Otomatik (AWD)",
+        "tuketim": "0-100: 4.9 sn | 530 km WLTP"
+      },
+      "pros": [
+        "7 kişilik oturma düzeni ve 108.8 kWh dev Blade LFP batarya",
+        "DiSus-C adaptif süspansiyon ve Brembo 6 pistonlu frenler",
+        "5 koltukta 940 L'ye varan geniş bagaj"
+      ],
+      "chronics": [
+        "2.6 ton ağırlık nedeniyle yüksek şehir içi tüketim",
+        "3. sıra koltukların daha çok çocuklar için uygun olması",
+        "170 kW DC şarj"
+      ],
+      "advice": "7 kişilik tam elektrikli, güçlü ve güvenli aile SUV'u arayanlar için idealdir."
+    },
+    {
+      "id": "byd-sealion-7",
+      "brand": "BYD",
+      "model": "Sealion 7",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli Coupe SUV",
+      "years": "2025 – Güncel",
+      "summary": "230 kW hızlı şarj, 530 HP AWD ve sportif fastback SUV tasarımıyla BYD'nin en yeni Model Y rakibi.",
+      "image": "assets/images/cars/byd-sealion-7.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Comfort RWD (313 HP / 82.5 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "82.5 kWh Blade LFP (RWD)",
+          "guc": "313 HP / 380 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "0-100: 6.7 sn | ~482 km WLTP"
+        },
+        {
+          "label": "Excellence AWD (530 HP / 91.3 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "91.3 kWh Blade LFP Çift Motor",
+          "guc": "530 HP / 690 Nm",
+          "sanziman": "Tek Vites Otomatik (AWD)",
+          "tuketim": "0-100: 4.5 sn | ~502 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "82.5 / 91.3 kWh Blade LFP",
+        "guc": "313 - 530 HP / 690 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "230 kW Şarj (24 dk) | 502 km"
+      },
+      "pros": [
+        "230 kW DC hızlı şarj ile %10-%80 arası sadece 24 dakika (Excellence)",
+        "520 L arka + 58 L ön bagaj ve çok ferah arka diz mesafesi",
+        "Nappa deri, Dynaudio ses sistemi ve HUD"
+      ],
+      "chronics": [
+        "2.4 ton ağırlık nedeniyle 21.9 kWh/100 km enerji tüketimi",
+        "Coupe tavan eğimi nedeniyle arka cam görüşünün dar olması",
+        "Model Y'ye kıyasla daha yüksek boş ağırlık"
+      ],
+      "advice": "Hızlı şarj ve yüksek güç isteyenler için 91.3 kWh Excellence AWD çok başarılıdır."
     }
   ],
   "about": {

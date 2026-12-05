@@ -1468,7 +1468,7 @@
         if (!greeted) {
           greeted = true;
           appendMsg(
-            "Merhaba! Ben Hamsi. Bana marka, model, benzinli/dizel/elektrikli seçenekleri veya kronik sorunlar hakkında soru sorabilirsiniz."
+            "Merhaba! Ben OtoBot. Bana marka, model, benzinli/dizel/elektrikli seçenekleri veya kronik sorunlar hakkında soru sorabilirsiniz."
           );
         }
         setTimeout(() => input.focus(), 30);
@@ -1620,10 +1620,10 @@
       const nq = normalizeTr(q);
       if (!nq) return null;
 
-      // 0. Greetings & Hamsi personality
+      // 0. Greetings & OtoBot personality
       if (/^(merhaba|selam|slm|hey|gunaydin|iyi aksamlar|naber|nasilsin|kimsin|adin ne)/.test(nq)) {
         return {
-          text: "Merhaba! Ben Hamsi, OtoRehber'in akıllı otomobil asistanıyım. Sadece sitedeki verileri değil; 0-100 hızlanmaları, bagaj hacimleri, bakım maliyetleri, ikinci el piyasası, ekspertiz ipuçları ve iki aracın karşılaştırmasını da anlatabilirim. Ne merak ediyorsun?"
+          text: "Merhaba! Ben OtoBot, OtoRehber'in akıllı otomobil asistanıyım. Sadece sitedeki verileri değil; 0-100 hızlanmaları, bagaj hacimleri, bakım maliyetleri, ikinci el piyasası, ekspertiz ipuçları ve iki aracın karşılaştırmasını da anlatabilirim. Ne merak ediyorsun?"
         };
       }
 
