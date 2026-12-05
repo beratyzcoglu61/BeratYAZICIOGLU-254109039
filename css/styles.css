@@ -1597,6 +1597,12 @@ main.is-page-mode > section.is-active-page {
   padding: 0;
   overflow-y: auto;
   overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.modal__panel--detail::-webkit-scrollbar {
+  display: none;
 }
 
 .modal__close-abs {
@@ -2224,12 +2230,14 @@ main.is-page-mode > section.is-active-page {
    ========================================================================== */
 .bot-widget {
   position: fixed;
-  right: 22px;
-  bottom: 22px;
+  top: calc(var(--nav-height) + 12px);
+  left: 22px;
+  right: auto;
+  bottom: auto;
   z-index: 220;
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
+  flex-direction: column-reverse;
+  align-items: flex-start;
   gap: 12px;
 }
 

@@ -1462,7 +1462,7 @@
         if (!greeted) {
           greeted = true;
           appendMsg(
-            "Merhaba! Ben OtoBot. Bana marka, model, benzinli/dizel/elektrikli seçenekleri veya kronik sorunlar hakkında soru sorabilirsiniz."
+            "Merhaba! Ben Hamsi. Bana marka, model, benzinli/dizel/elektrikli seçenekleri veya kronik sorunlar hakkında soru sorabilirsiniz."
           );
         }
         setTimeout(() => input.focus(), 30);
