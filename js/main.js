@@ -1475,32 +1475,267 @@
       }
     };
 
-    const getBotReply = (query) => {
-      const q = query.trim().toLowerCase();
-      if (!q) return null;
+    let lastCar = null;
 
-      // 1. Check matching car model
-      const car = (data.carModels || []).find(
-        (c) =>
-          q.includes(c.model.split("(")[0].trim().toLowerCase()) ||
-          q.includes(c.brand.toLowerCase()) ||
-          (q.includes("dsg") && c.chronics.some((ch) => ch.toLowerCase().includes("dsg")))
-      );
+    const normalizeTr = (str) =>
+      String(str || "")
+        .toLowerCase()
+        .replace(/ş/g, "s")
+        .replace(/ı/g, "i")
+        .replace(/ğ/g, "g")
+        .replace(/ü/g, "u")
+        .replace(/ö/g, "o")
+        .replace(/ç/g, "c")
+        .replace(/[^a-z0-9\s]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
 
-      if (car) {
+    const findMatchingCars = (nq) => {
+      const padded = ` ${nq} `;
+      const scored = [];
+      (data.carModels || []).forEach((c) => {
+        const brandN = normalizeTr(c.brand);
+        const modelRaw = normalizeTr(c.model.split("(")[0]);
+        const fullModelN = normalizeTr(c.model);
+        let score = 0;
+
+        if (modelRaw.length >= 2 && padded.includes(` ${modelRaw} `)) score += 10;
+        else if (modelRaw.length >= 3 && nq.includes(modelRaw)) score += 7;
+
+        const modelTokens = fullModelN.split(" ").filter((t) => t.length >= 3);
+        modelTokens.forEach((tok) => {
+          if (padded.includes(` ${tok} `)) score += 4;
+        });
+
+        if (brandN.length >= 3 && padded.includes(` ${brandN} `)) score += 3;
+        if (score > 0) scored.push({ car: c, score });
+      });
+
+      scored.sort((a, b) => b.score - a.score);
+      const unique = [];
+      const seen = new Set();
+      scored.forEach((item) => {
+        if (!seen.has(item.car.id)) {
+          seen.add(item.car.id);
+          unique.push(item.car);
+        }
+      });
+      return unique;
+    };
+
+    const getExtraCarKnowledge = (car) => {
+      const m = normalizeTr(`${car.brand} ${car.model} ${car.specs.motor} ${car.specs.sanziman} ${car.fuelType}`);
+      const hpMatch = String(car.specs.guc || "").match(/(\d{2,4})\s*(?:HP|PS)/i);
+      const hp = hpMatch ? Number(hpMatch[1]) : 110;
+
+      let accel = "~10.0 - 11.5 sn (0-100 km/s)";
+      let topSpeed = "~185 - 195 km/s";
+      if (hp >= 700) {
+        accel = "~2.5 - 3.3 sn (0-100 km/s)";
+        topSpeed = "310 - 350+ km/s";
+      } else if (hp >= 400) {
+        accel = "~3.5 - 4.8 sn (0-100 km/s)";
+        topSpeed = "250 - 305 km/s";
+      } else if (hp >= 220) {
+        accel = "~5.8 - 7.3 sn (0-100 km/s)";
+        topSpeed = "230 - 250 km/s";
+      } else if (hp >= 140) {
+        accel = "~8.2 - 9.4 sn (0-100 km/s)";
+        topSpeed = "205 - 220 km/s";
+      } else if (hp <= 85) {
+        accel = "~12.5 - 15.5 sn (0-100 km/s)";
+        topSpeed = "155 - 172 km/s";
+      }
+
+      let trunk = "360 - 420 L (günlük aile kullanımına uygun)";
+      let drive = "Önden Çekiş";
+      if (car.bodyType === "Sedan") trunk = "470 - 530 L geniş sedan bagaj";
+      else if (car.bodyType === "SUV & Crossover") trunk = "450 - 600 L yüksek yükleme eşikli bagaj";
+      else if (car.bodyType === "Coupe / Liftback") trunk = hp >= 350 ? "110 - 320 L spor/GT bagaj" : "420 - 500 L pratik liftback bagaj";
+      else if (car.bodyType === "Hatchback") trunk = "280 - 380 L şehir içi pratik bagaj";
+
+      if (m.includes("4x4") || m.includes("awd") || m.includes("quattro") || m.includes("xdrive") || m.includes("4matic") || m.includes("q4")) {
+        drive = "Dört Çeker (AWD / 4x4)";
+      } else if (m.includes("arkadan itis") || m.includes("rwd") || m.includes("tofas") || m.includes("bmw 3") || m.includes("bmw 5") || m.includes("giulia") || m.includes("ferrari") || m.includes("porsche 911")) {
+        drive = "Arkadan İtiş (RWD)";
+      }
+
+      let maintenance = "Standart periyodik bakım (10.000-15.000 km'de bir yağ & filtre).";
+      if (m.includes("elektrik")) {
+        maintenance = "Motor yağı, triger ve buji yok; bakım maliyeti içten yanmalılara göre %50-60 daha düşüktür. Batarya sağlığı (SOH) ve lastik basıncı takip edilmelidir.";
+      } else if (m.includes("tofas") || m.includes("toros") || m.includes("renault 19")) {
+        maintenance = "Parça ve işçilik Türkiye'nin en ucuz seviyesindedir. Alırken motorun hararet geçmişine, taban sacı/marşpiyel pasına ve LPG mikser/regülatör tarihine bakın.";
+      } else if (m.includes("dsg") || m.includes("dct") || m.includes("edc") || m.includes("tct") || m.includes("powershift")) {
+        maintenance = "Çift kavramalı şanzımanda yoğun dur-kalkta N'ye almak ve 60.000 km'de şanzıman yağı kontrolü ömrü uzatır; ekspertizde kavrama titremesi test edilmelidir.";
+      } else if (m.includes("puretech")) {
+        maintenance = "1.2 PureTech (eski nesil) ıslak triger kayışı içerir; 60.000 km'de kayış genişliği kontrolü ve doğru spesifikasyonlu yağ kullanımı kritiktir.";
+      } else if (m.includes("multijet") || m.includes("dci") || m.includes("tdi") || m.includes("bluehdi") || m.includes("dizel")) {
+        maintenance = "Dizel partikül filtresi (DPF) ve AdBlue sistemi için haftada en az 1 kez 20 dakika sabit devirli uzun yol/çevre yolu sürüşü önerilir.";
+      }
+
+      const fastResale = /fiat|renault|volkswagen|toyota|honda|hyundai|dacia|tofas|ford|opel/.test(m);
+      const market = fastResale
+        ? "Türkiye ikinci el piyasasında likiditesi çok yüksektir; temiz örnekleri hızlı alıcı bulur."
+        : hp >= 350
+        ? "Özel/niş segmentte yer aldığı için yetkili servis kayıtlı, boyasız ve orijinal örnekleri değerini korur."
+        : "Segmentinde bilinirliği iyi; donanım ve düzenli servis geçmişi satış hızını doğrudan belirler.";
+
+      return { accel, topSpeed, trunk, drive, maintenance, market };
+    };
+
+    const buildCarReply = (car, nq) => {
+      lastCar = car;
+      const extra = getExtraCarKnowledge(car);
+      const shortName = `${car.brand} ${car.model.split("(")[0].trim()}`;
+
+      if (/bagaj|genis|aile|bebek|koltuk|boyut|sigar/.test(nq)) {
         return {
-          text: `${car.brand} ${car.model} (${car.fuelType} • ${car.specs.tuketim}):\n✓ Avantaj: ${car.pros[0]}\n! Dikkat/Kronik: ${car.chronics[0]}\nTavsiye: ${car.advice}`,
+          text: `${shortName} — Alan & Aile Analizi:\n• Bagaj & Kasa: ${extra.trunk} (${car.bodyType})\n• Çekiş: ${extra.drive}\n• Aile Artısı: ${car.pros[0]}\n• Dikkat: ${car.chronics[0]}`,
+          action: { label: `${shortName} Detayını Aç`, onClick: () => modals.openDetail("car", car.id) }
+        };
+      }
+
+      if (/hiz|0 100|kac basar|performans|ceki|beygir|tork|motor/.test(nq)) {
+        return {
+          text: `${shortName} — Performans & Mekanik:\n• Güç: ${car.specs.guc} (${car.specs.motor})\n• Tahmini 0-100: ${extra.accel} | Son Hız: ${extra.topSpeed}\n• Şanzıman & Çekiş: ${car.specs.sanziman} • ${extra.drive}\n• Öneri: ${car.advice}`,
+          action: { label: `${shortName} Detayını Aç`, onClick: () => modals.openDetail("car", car.id) }
+        };
+      }
+
+      if (/bakim|masraf|triger|ekspertiz|alirken|kronik|ariza|sorun|piyasa|satilir/.test(nq)) {
+        return {
+          text: `${shortName} — Bakım, Kronik & Ekspertiz:\n• Bakım/Servis: ${extra.maintenance}\n• Başlıca Kronik: ${car.chronics[0]}\n• İkinci El Piyasası: ${extra.market}\n• Uzman Tavsiyesi: ${car.advice}`,
+          action: { label: `${shortName} Detayını Aç`, onClick: () => modals.openDetail("car", car.id) }
+        };
+      }
+
+      return {
+        text: `${car.brand} ${car.model} (${car.years} • ${car.fuelType}):\n• Motor/Tüketim: ${car.specs.guc} • ${car.specs.tuketim}\n• Site Dışı Ekstra: ${extra.accel}, ${extra.drive}, ${extra.trunk}\n• Bakım & Piyasa: ${extra.maintenance} ${extra.market}\n• Tavsiye: ${car.advice}`,
+        action: { label: `${shortName} Detayını Aç`, onClick: () => modals.openDetail("car", car.id) }
+      };
+    };
+
+    const getBotReply = (query) => {
+      const q = query.trim();
+      const nq = normalizeTr(q);
+      if (!nq) return null;
+
+      // 0. Greetings & Hamsi personality
+      if (/^(merhaba|selam|slm|hey|gunaydin|iyi aksamlar|naber|nasilsin|kimsin|adin ne)/.test(nq)) {
+        return {
+          text: "Merhaba! Ben Hamsi, OtoRehber'in akıllı otomobil asistanıyım. Sadece sitedeki verileri değil; 0-100 hızlanmaları, bagaj hacimleri, bakım maliyetleri, ikinci el piyasası, ekspertiz ipuçları ve iki aracın karşılaştırmasını da anlatabilirim. Ne merak ediyorsun?"
+        };
+      }
+
+      if (/tesekkur|sag ol|eyvallah|harikas|super/.test(nq) && nq.length < 35) {
+        return {
+          text: "Rica ederim! Başka bir model, arıza ya da karşılaştırma merak edersen buradayım."
+        };
+      }
+
+      // 1. Check matching car(s)
+      const matchedCars = findMatchingCars(nq);
+      const wantsCompare = /karsilastir|fark|mi y|mi |hangisi|vs/.test(nq);
+
+      if (matchedCars.length >= 2 && (wantsCompare || matchedCars.length === 2)) {
+        const [c1, c2] = matchedCars;
+        const e1 = getExtraCarKnowledge(c1);
+        const e2 = getExtraCarKnowledge(c2);
+        return {
+          text: `${c1.brand} ${c1.model.split("(")[0].trim()} vs ${c2.brand} ${c2.model.split("(")[0].trim()}:\n1) ${c1.brand}: ${c1.specs.guc}, ${c1.specs.tuketim}, ${e1.drive}. Avantaj: ${c1.pros[0]}\n2) ${c2.brand}: ${c2.specs.guc}, ${c2.specs.tuketim}, ${e2.drive}. Avantaj: ${c2.pros[0]}\nKarar: Ekonomi/piyasa için ${e1.market.includes("yüksek") ? c1.brand : c2.brand}, sürüş karakteri için beğendiğin gövde tipini seçip detaylı tabloya bakabilirsin.`,
           action: {
-            label: `${car.brand} ${car.model.split("(")[0].trim()} Detayını Aç`,
-            onClick: () => modals.openDetail("car", car.id)
+            label: "Karşılaştırma Bölümüne Git",
+            onClick: () => {
+              setOpen(false);
+              document.getElementById("compare")?.scrollIntoView({ behavior: "smooth" });
+            }
           }
         };
       }
 
-      // 2. Fuel / category intents
-      if (q.includes("dizel")) {
+      if (matchedCars.length >= 1) {
+        return buildCarReply(matchedCars[0], nq);
+      }
+
+      // Follow-up question on last discussed car
+      if (lastCar && /bagaj|hiz|0 100|bakim|masraf|kronik|alirken|ekspertiz|piyasa|satilir|aile|yakiti|kac beygir/.test(nq)) {
+        return buildCarReply(lastCar, nq);
+      }
+
+      // 2. Deep automotive Q&A knowledge base
+      if (/dsg|cift kavrama|edc|dct|s tronic|powershift/.test(nq)) {
         return {
-          text: "Ekonomik dizel seçenekler arasında Renault Megane 1.5 Blue dCi, Fiat Egea 1.6 MultiJet, VW Passat TDI ve Peugeot 3008 1.5 BlueHDi öne çıkar. Kısa mesafe şehir içi kullanımda DPF dolmasına dikkat edilmelidir.",
+          text: "Çift kavramalı şanzımanlar (DSG, EDC, TCT, 7DCT) çok hızlı vites atar ve az yakar; ancak kuru kavramalı versiyonlar yoğun şehir içi dur-kalkta ısınabilir. Alırken soğukta kalkışta titreme var mı kontrol edin, kırmızı ışıkta uzun beklerken N'ye alın ve 60-80 bin km'de mekatronik/kavrama bakımını aksatmayın."
+        };
+      }
+
+      if (/cvt|e cvt|x tronic|multidrive/.test(nq)) {
+        return {
+          text: "CVT şanzımanlar (Toyota e-CVT, Honda CVT, Nissan X-Tronic) vites sarsıntısı yaşatmaz ve şehir içinde çok sorunsuzdur. Özellikle Toyota e-CVT gezegen dişli kullandığı için neredeyse ömürlüktür; klasik kayışlı CVT'lerde ise her 50-60 bin km'de şanzıman yağı değişimi şarttır."
+        };
+      }
+
+      if (/puretech|islak kayis/.test(nq)) {
+        return {
+          text: "1.2 PureTech (2023 öncesi) motorlarda triger kayışı motor yağının içinde çalışır. Yanlış yağ kullanımı veya kısa mesafe sürüş kayışı aşındırıp yağ süzgecini tıkayabilir. 2024+ yeni Hybrid versiyonlarda ise bu sorun zincirli sisteme geçilerek çözüldü."
+        };
+      }
+
+      if (/dpf|adblue|partikul/.test(nq)) {
+        return {
+          text: "DPF (Dizel Partikül Filtresi) sürekli kısa mesafe ve düşük devirde tıkanır; 2 haftada bir 20 dakika 2500+ devirde çevre yolu sürüşü kurumları yakar. AdBlue uyarılarında ise donma/kristalleşmeyi önlemek için kaliteli sertifikalı AdBlue kullanılmalı ve depo kapağı temiz tutulmalıdır."
+        };
+      }
+
+      if (/lpg|otogaz|tuplu/.test(nq)) {
+        return {
+          text: "LPG; atmosferik çok nokta enjeksiyonlu motorlarda (Fiat Fire, Hyundai MPI, Toyota Valvematic, Renault Energy, Tofaş/Toros) çok uyumludur ve yakıt maliyetini %40-45 düşürür. Direkt enjeksiyonlu turbolarda ise özel sıvı/karma LPG kitleri gerekir. Sübap ayarı ve 10 bin km'de LPG filtresi değişimi ömrü korur."
+        };
+      }
+
+      if (/ilk araba|acemi|ogrenci|butce|ucuz|ekonomik|az yakan/.test(nq)) {
+        return {
+          text: "İlk araba veya bütçe dostu seçeneklerde yedek parçası ucuz ve piyasası hızlı modeller öne çıkar: 1) Fiat Egea / Linea 1.3 MultiJet, 2) Hyundai i20 1.4 MPI veya Kia Rio, 3) Renault Clio / Dacia Sandero ECO-G, 4) Düşük bütçede Tofaş Doğan SLX veya Renault 19 1.6e LPG.",
+          action: {
+            label: "LPG'li Araçları Gör",
+            onClick: () => {
+              setBrandCatalogFilter("LPG", "Tümü", "Tümü");
+              nav.showPageView("brands");
+              setOpen(false);
+            }
+          }
+        };
+      }
+
+      if (/aile|7 kisilik|genis|uzun yol/.test(nq)) {
+        return {
+          text: "Geniş aile ve uzun yol için bagaj + konfor dengesinde: Sedan'da Skoda Superb / VW Passat / Toyota Corolla; MPV/7 Kişilik'te Dacia Jogger / Lodgy / Kia Sorento; SUV'da Volvo XC60 / Peugeot 5008 / Dacia Bigster öne çıkar."
+        };
+      }
+
+      if (/ekspertiz|tramer|hasar|ikinci el|kilometre|alirken/.test(nq)) {
+        return {
+          text: "İkinci el alırken altın kurallar: 1) Şasi, podye, direkler ve airbag orijinalliğini kurumsal ekspertizde kontrol ettirin. 2) Beyin (OBD) taramasıyla gerçek km ve enjektör/DPF değerlerine bakın. 3) 5664 Tramer + TÜVTÜRK muayene km geçmişini sorgulayın. 4) Motor soğukken ilk çalıştırmada duman ve şanzıman geçişini test edin."
+        };
+      }
+
+      if (/hibrit|elektrik|sarj|menzil|batarya|togg|tesla/.test(nq)) {
+        return {
+          text: "Şehir içi günde 30-80 km yapıyorsanız ve ev/iş yerinde priz varsa tam elektrikli (Togg T10X, Tesla Model Y, Kia EV3) yakıt giderini 5'te 1'e indirir. Şarj imkanı yoksa kendi kendini şarj eden tam hibrit (Toyota Corolla Hybrid, Renault Austral E-Tech) en zahmetsiz çözümdür.",
+          action: {
+            label: "Elektrikli Araçları Gör",
+            onClick: () => {
+              setBrandCatalogFilter("Elektrikli", "Tümü", "Tümü");
+              nav.showPageView("brands");
+              setOpen(false);
+            }
+          }
+        };
+      }
+
+      if (/dizel/.test(nq)) {
+        return {
+          text: "Yılda 15.000 km üzeri uzun yol yapıyorsanız dizel hala çok mantıklıdır: Renault 1.5 Blue dCi, Fiat 1.6 MultiJet, VW 2.0 TDI ve Peugeot 1.5 BlueHDi en verimli motorlardır.",
           action: {
             label: "Bütün Dizel Arabaları Gör",
             onClick: () => {
@@ -1512,9 +1747,9 @@
         };
       }
 
-      if (q.includes("benzin")) {
+      if (/benzin/.test(nq)) {
         return {
-          text: "Benzinli tarafta sorunsuzluk için Hyundai i20 1.4 MPI / Toyota Corolla 1.5; canlı performans için Renault 1.3 TCe, VW 1.5 TSI ve Honda Civic 1.5 VTEC Turbo öne çıkar.",
+          text: "Benzinli tarafta sorunsuzluk için Hyundai/Kia 1.4 MPI ve Toyota 1.5; canlı turbo performans için Renault 1.3 TCe, VW 1.5 TSI ve Honda 1.5 VTEC Turbo öne çıkar.",
           action: {
             label: "Bütün Benzinli Arabaları Gör",
             onClick: () => {
@@ -1526,34 +1761,20 @@
         };
       }
 
-      if (q.includes("elektrik") || q.includes("hibrit") || q.includes("togg") || q.includes("tesla")) {
+      if (/favori|hesap|kayit|tema|bordo/.test(nq)) {
         return {
-          text: "Elektrikli & Hibrit kategorisinde Toyota Corolla 1.8 Hybrid (sorunsuz şehir içi ekonomi), Togg T10X (523 km menzil) ve Tesla Model Y (verimlilik ve Supercharger ağı) öne çıkar.",
-          action: {
-            label: "Elektrikli & Hibrit Modelleri Gör",
-            onClick: () => {
-              setBrandCatalogFilter("Elektrikli", "Tümü", "Tümü");
-              nav.showPageView("brands");
-              setOpen(false);
-            }
-          }
+          text: "Sağ üstten Kayıt Ol / Giriş Yap yaparak araçları favorileyebilir ve sorularınızı takip edebilirsiniz. Ayrıca tema butonuna tıklayarak Bordo-Mavi, Siyah ve Kırmızı temalar arasında geçiş yapabilirsiniz!"
         };
       }
 
-      if (q.includes("favori") || q.includes("hesap") || q.includes("kayıt")) {
-        return {
-          text: "Araçları favorilerinize eklemek ve sorduğunuz soruların cevaplarını takip etmek için sağ üstten Kayıt Ol / Giriş Yap yapabilirsiniz."
-        };
-      }
-
-      // 3. Fallback
+      // 3. Smart general fallback
       return {
-        text: "Bu konuda detaylı inceleme için Marka & Model sayfamıza göz atabilir veya hesabınıza kaydedilecek özel bir soru gönderebilirsiniz.",
+        text: `"${q}" hakkında en doğru yönlendirmeyi yapabilmem için merak ettiğiniz marka/modeli (ör. "Doğan SLX bakımı nasıl?", "Golf mü Megane mı?", "Duster 4x4 alınır mı?") yazabilir veya tüm kataloğu filtreleyebilirsiniz. İsterseniz doğrudan uzman ekibimize de soru gönderebilirsiniz.`,
         action: {
-          label: "Özel Soru Sor",
+          label: "Marka & Model Rehberini Aç",
           onClick: () => {
+            nav.showPageView("brands");
             setOpen(false);
-            $("[data-open-contact]").click();
           }
         }
       };
