@@ -1,0 +1,7071 @@
+/**
+ * OTOREHBER — MODÜLER İÇERİK YAPILANDIRMASI (SITE_DATA)
+ */
+window.SITE_DATA = {
+  "brand": {
+    "name": "OTOREHBER",
+    "contactEmail": "berat_yazicioglu25@erdogan.edu.tr",
+    "tagline": "Tarafsız araç incelemeleri; benzinli, dizel, hibrit ve elektrikli bütün marka-modellerin gerçek görüntüleri, motor/beygir seçenekleri ve avantaj-dezavantaj analizleri.",
+    "copyright": "© 2026 OtoRehber. Tüm hakları saklıdır."
+  },
+  "navigation": [
+    {
+      "label": "Ana Sayfa",
+      "href": "#hero"
+    },
+    {
+      "label": "Kategoriler",
+      "href": "#categories"
+    },
+    {
+      "label": "Marka & Model",
+      "href": "#brands"
+    },
+    {
+      "label": "Karşılaştır",
+      "href": "#compare"
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "#about"
+    },
+    {
+      "label": "İçerikler",
+      "href": "#featured"
+    },
+    {
+      "label": "Galeri",
+      "href": "#gallery"
+    },
+    {
+      "label": "İletişim",
+      "href": "#cta"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Güncel Otomobil Rehberi",
+    "title": "Doğru aracı seçin, her kilometrede bilinçli sürün.",
+    "description": "Volkswagen'den BMW'ye, Seat'tan Ford ve Skoda'ya bütün popüler markaların benzinli, dizel, hibrit ve elektrikli modellerini farklı motor/beygir seçenekleriyle inceleyin.",
+    "primaryCta": {
+      "label": "Kategorileri Keşfet",
+      "href": "#categories"
+    },
+    "secondaryCta": {
+      "label": "Bütün Marka & Modeller",
+      "href": "#brands"
+    },
+    "image": "assets/images/hero.jpg",
+    "imageAlt": "Koyu stüdyo ışığında modern spor otomobil silüeti ve kırmızı stop detayı"
+  },
+  "categoriesSection": {
+    "eyebrow": "Kategoriler",
+    "title": "Araç ve Rehber Kategorileri",
+    "subtitle": "İncelemek istediğiniz yakıt tipini veya kasa segmentini seçin; ilgili tüm marka ve modeller gerçek fotoğraflarıyla gelsin."
+  },
+  "categories": [
+    {
+      "id": "cat-benzin",
+      "tag": "Kategori 01",
+      "title": "Benzinli Arabalar",
+      "filterFuel": "Benzinli",
+      "filterBody": "Tümü",
+      "description": "Atmosferik ve turbo benzinli tüm popüler sedan, hatchback ve SUV modelleri.",
+      "image": "assets/images/cars/vw-golf.jpg",
+      "imageAlt": "Volkswagen Golf benzinli hatchback"
+    },
+    {
+      "id": "cat-dizel",
+      "tag": "Kategori 02",
+      "title": "Dizel Arabalar",
+      "filterFuel": "Dizel",
+      "filterBody": "Tümü",
+      "description": "Yüksek torklu ve uzun yolda ekonomik dizel motorlu marka ve modeller.",
+      "image": "assets/images/cars/vw-passat.jpg",
+      "imageAlt": "Volkswagen Passat dizel sedan"
+    },
+    {
+      "id": "cat-hibrit",
+      "tag": "Kategori 03",
+      "title": "Hibrit Arabalar",
+      "filterFuel": "Hibrit",
+      "filterBody": "Tümü",
+      "description": "Mild ve Full Hybrid teknolojisiyle şehir içinde düşük tüketim sunan modeller.",
+      "image": "assets/images/cars/toyota-corolla.jpg",
+      "imageAlt": "Toyota Corolla Hybrid"
+    },
+    {
+      "id": "cat-ev",
+      "tag": "Kategori 04",
+      "title": "Elektrikli Arabalar",
+      "filterFuel": "Elektrikli",
+      "filterBody": "Tümü",
+      "description": "Tam elektrikli araçların menzil, batarya ve hızlı şarj analizleri.",
+      "image": "assets/images/cars/togg-t10x.jpg",
+      "imageAlt": "Togg T10X elektrikli SUV"
+    },
+    {
+      "id": "cat-suv",
+      "tag": "Kategori 05",
+      "title": "SUV & Crossover",
+      "filterFuel": "Tümü",
+      "filterBody": "SUV & Crossover",
+      "description": "B, C ve D segmenti bütün marka ve modellerin SUV seçenekleri.",
+      "image": "assets/images/cars/skoda-kodiaq.jpg",
+      "imageAlt": "Skoda Kodiaq SUV"
+    },
+    {
+      "id": "cat-sedan",
+      "tag": "Kategori 06",
+      "title": "Sedan & Hatchback",
+      "filterFuel": "Tümü",
+      "filterBody": "Sedan",
+      "description": "Aile sedanları, liftback ve kompakt hatchback incelemeleri.",
+      "image": "assets/images/cars/bmw-3.jpg",
+      "imageAlt": "BMW 3 Serisi Sedan"
+    }
+  ],
+  "brandsSection": {
+    "eyebrow": "Marka & Model Rehberi",
+    "title": "Bütün Markalar, Kasa Tipleri ve Motor Seçenekleri",
+    "subtitle": "Motor türü, kasa tipi veya markaya göre filtreleyin; herhangi bir araca tıklayarak tüm motor/beygir seçeneklerini, avantajlarını ve dezavantajlarını görün."
+  },
+  "fuelCategories": [
+    "Tümü",
+    "Benzinli",
+    "Dizel",
+    "Hibrit",
+    "Elektrikli"
+  ],
+  "bodyCategories": [
+    "Tümü",
+    "Hatchback",
+    "Sedan",
+    "SUV & Crossover",
+    "Coupe / Liftback"
+  ],
+  "brands": [
+    "Tümü",
+    "Volkswagen",
+    "BMW",
+    "Seat",
+    "Ford",
+    "Skoda",
+    "Renault",
+    "Fiat",
+    "Toyota",
+    "Hyundai",
+    "Peugeot",
+    "Mercedes-Benz",
+    "Audi",
+    "Opel",
+    "Honda",
+    "Dacia",
+    "Kia",
+    "Volvo",
+    "Nissan",
+    "Togg & Tesla"
+  ],
+  "carModels": [
+    {
+      "id": "vw-golf",
+      "brand": "Volkswagen",
+      "model": "Golf (7 / 7.5 / 8)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2013 – Güncel",
+      "summary": "Sınıfının referans sürüş dengesi ve iç mekan kalitesi; benzinli, dizel ve performans seçenekleriyle.",
+      "image": "assets/images/cars/vw-golf.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 TSI 110 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI 3 Silindir Turbo",
+          "guc": "110 HP / 200 Nm",
+          "sanziman": "6 İleri Manuel / 7 DSG",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Turbo Dizel",
+          "guc": "115 HP / 250 Nm",
+          "sanziman": "5 Manuel / 7 DSG",
+          "tuketim": "4.4 L / 100 km"
+        },
+        {
+          "label": "2.0 GTI 245 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 TSI GTI",
+          "guc": "245 HP / 370 Nm",
+          "sanziman": "7 İleri Islak DSG",
+          "tuketim": "7.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TSI 3 Silindir Turbo",
+        "guc": "110 HP / 200 Nm",
+        "sanziman": "6 İleri Manuel / 7 DSG",
+        "tuketim": "5.3 L / 100 km"
+      },
+      "pros": [
+        "Yüksek iç mekan malzeme kalitesi ve ergonomik kokpit",
+        "Dengeli süspansiyon, sessiz kabin ve yüksek ikinci el likiditesi",
+        "1.5 TSI ACT silindir kapama ile düşük uzun yol tüketimi"
+      ],
+      "chronics": [
+        "7 ileri kuru kavrama DQ200 DSG mekatronik ve kavrama aşınması",
+        "Su devirdaim pompası (termostat gövdesi) sızıntıları",
+        "Golf 8 erken serilerde multimedya ve dokunmatik tuş takılmaları"
+      ],
+      "advice": "Alırken soğuk çalıştırmada DSG geçişlerini ve devirdaim çevresindeki antifriz izlerini kontrol ettirin."
+    },
+    {
+      "id": "vw-polo",
+      "brand": "Volkswagen",
+      "model": "Polo (AW)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2017 – Güncel",
+      "summary": "B sınıfında C segmentine yakın yalıtım ve tokluk sunan şehir içi otomobili.",
+      "image": "assets/images/cars/vw-polo.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 MPI 80 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 Atmosferik Benzin",
+          "guc": "80 HP / 93 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.7 L / 100 km"
+        },
+        {
+          "label": "1.0 TSI 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo Benzin",
+          "guc": "95 HP / 175 Nm",
+          "sanziman": "5 Manuel / 7 DSG",
+          "tuketim": "5.4 L / 100 km"
+        },
+        {
+          "label": "1.0 TSI 110 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo Benzin",
+          "guc": "110 HP / 200 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 Atmosferik Benzin",
+        "guc": "80 HP / 93 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "5.7 L / 100 km"
+      },
+      "pros": [
+        "Sınıfına göre üstün kabin yalıtımı ve sağlamlık hissi",
+        "1.0 TSI motorun şehir içi canlı ivmelenmesi",
+        "Çok hızlı ikinci el alım-satım likiditesi"
+      ],
+      "chronics": [
+        "1.0 MPI motorun yokuş ve uzun yolda güçsüz kalması",
+        "Kuru kavrama DSG yoğun trafikte ısınma hassasiyeti",
+        "Rakiplerine göre yüksek ikinci el fiyatı"
+      ],
+      "advice": "Şehir dışı da kullanacaksanız 1.0 MPI yerine mutlaka turbo 1.0 TSI seçin."
+    },
+    {
+      "id": "vw-passat",
+      "brand": "Volkswagen",
+      "model": "Passat (B8 / B8.5)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2015 – 2023",
+      "summary": "Geniş arka yaşam alanı ve uzun yol konforuyla D segmenti lideri.",
+      "image": "assets/images/cars/vw-passat.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 120 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Turbo Dizel",
+          "guc": "120 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "4.5 L / 100 km"
+        },
+        {
+          "label": "2.0 TDI 150 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Turbo Dizel",
+          "guc": "150 HP / 340 Nm",
+          "sanziman": "6/7 İleri Islak DSG",
+          "tuketim": "4.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TSI ACT Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "6.2 L / 100 km"
+      },
+      "pros": [
+        "Sınıfının en geniş arka diz mesafesi ve 586 L bagaj hacmi",
+        "Yüksek hızlarda kararlı yol tutuşu ve ses yalıtımı",
+        "2.0 TDI motorla yüksek tork ve zahmetsiz sollama"
+      ],
+      "chronics": [
+        "DQ200 (1.6 TDI / 1.5 TSI) DSG kavrama titremesi ve basınç tüpü arızaları",
+        "TDI motorlarda AdBlue ısıtıcı ve NOx sensörü arızaları",
+        "Sunroof tahliye kanallarının tıkanması sonucu su alma riski"
+      ],
+      "advice": "Sunroof giderlerini kontrol edin; yüksek kilometrede DPF ve DSG kavrama geçmişini sorgulayın."
+    },
+    {
+      "id": "vw-troc",
+      "brand": "Volkswagen",
+      "model": "T-Roc",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "Golf platformu üzerine kurulu sportif B/C-SUV.",
+      "image": "assets/images/cars/vw-troc.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "6.3 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Turbo Dizel",
+          "guc": "115 HP / 250 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TSI ACT Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "6.3 L / 100 km"
+      },
+      "pros": [
+        "Dinamik dış tasarım ve yüksek sürüş pozisyonu",
+        "1.5 TSI 150 HP motorla seri performans",
+        "Kompakt boyutlarla kolay şehir içi park"
+      ],
+      "chronics": [
+        "2022 makyaj öncesi sert ön göğüs plastiği",
+        "DQ200 kuru kavrama DSG trafik hassasiyeti",
+        "Arka bagaj eşiğinin yüksek olması"
+      ],
+      "advice": "İç mekan yumuşak malzeme kalitesi için 2022 sonrası makyajlı kasayı tercih edin."
+    },
+    {
+      "id": "vw-tiguan",
+      "brand": "Volkswagen",
+      "model": "Tiguan (Mk2)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2016 – 2024",
+      "summary": "Kızaklı arka koltukları ve sağlam gövde hissiyle aile dostu C-SUV.",
+      "image": "assets/images/cars/vw-tiguan.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "6.9 L / 100 km"
+        },
+        {
+          "label": "2.0 TDI 150 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI 4Motion Dizel",
+          "guc": "150 HP / 340 Nm",
+          "sanziman": "7 İleri Islak DSG",
+          "tuketim": "5.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TSI ACT Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "6.9 L / 100 km"
+      },
+      "pros": [
+        "Kızaklı arka koltuklar sayesinde esnek 615 L bagaj",
+        "Yüksek görüş açısı ve kaliteli süspansiyon",
+        "4Motion versiyonlarda güçlü kış tutuşu"
+      ],
+      "chronics": [
+        "Panoramik cam tavan perde sarkması ve fitil sesleri",
+        "1.5 TSI devirdaim pompası su eksiltme",
+        "Önden çekişli modellerde DSG trafik ısınması"
+      ],
+      "advice": "Cam tavan fitillerini ve soğutma suyu devirdaimini kontrol ettirin."
+    },
+    {
+      "id": "bmw-3",
+      "brand": "BMW",
+      "model": "3 Serisi (F30 / G20)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2012 – Güncel",
+      "summary": "ZF8 şanzıman ve arkadan itiş sürüş dinamiğiyle spor sedan referansı.",
+      "image": "assets/images/cars/bmw-3.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "320i 170 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 / 2.0 Turbo Benzin",
+          "guc": "170 HP / 250 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.4 L / 100 km"
+        },
+        {
+          "label": "320d 190 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 B47 Turbo Dizel",
+          "guc": "190 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "5.1 L / 100 km"
+        },
+        {
+          "label": "330i 258 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 B48 Turbo Benzin",
+          "guc": "258 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 / 2.0 Turbo Benzin",
+        "guc": "170 HP / 250 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "7.4 L / 100 km"
+      },
+      "pros": [
+        "8 ileri ZF tam otomatik şanzımanın kusursuz hızı ve sağlamlığı",
+        "Arkadan itişli dengeli şasi ve keskin direksiyon",
+        "G20 kasada üst düzey ses yalıtımı ve B48 motor kalitesi"
+      ],
+      "chronics": [
+        "F30 N13 (2012-2015) motorlarda su kaçağı, vanos ve zincir uzaması",
+        "Kapı iç tutamağı kaplamasının zamanla erimesi",
+        "2015 öncesi N47 dizellerde arka eksantrik zinciri sesi"
+      ],
+      "advice": "F30 yerine G20 kasa veya en azından 2016+ bakımlı B47/B48 motorlu LCI tercih edin."
+    },
+    {
+      "id": "bmw-4",
+      "brand": "BMW",
+      "model": "4 Serisi (Coupe / Gran Coupe)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2014 – Güncel",
+      "summary": "Sportif coupe çizgileri ve Gran Coupe'nin pratik liftback bagajı bir arada.",
+      "image": "assets/images/cars/bmw-4.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "420i 170 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 / 2.0 Turbo Benzin",
+          "guc": "170 HP / 250 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.6 L / 100 km"
+        },
+        {
+          "label": "420d 190 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 B47 Turbo Dizel",
+          "guc": "190 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "5.2 L / 100 km"
+        },
+        {
+          "label": "430i xDrive 258 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 B48 Turbo Benzin",
+          "guc": "258 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "8.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 / 2.0 Turbo Benzin",
+        "guc": "170 HP / 250 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "7.6 L / 100 km"
+      },
+      "pros": [
+        "Çerçevesiz kapılar ve sportif alçak sürüş pozisyonu",
+        "Gran Coupe'de liftback bagaj kapağı sayesinde geniş yükleme",
+        "ZF8 şanzıman ve yüksek hız stabilitesi"
+      ],
+      "chronics": [
+        "Alçak tavan çizgisi nedeniyle arka baş mesafesinin dar olması",
+        "Run-flat lastiklerle sert süspansiyon hissi",
+        "Çerçevesiz cam fitillerinde yüksek hız rüzgar sesi"
+      ],
+      "advice": "Hem sportif görünüm hem 4 kapı pratikliği için Gran Coupe gövde tipi çok idealdir."
+    },
+    {
+      "id": "bmw-5",
+      "brand": "BMW",
+      "model": "5 Serisi (G30)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2017 – 2023",
+      "summary": "Konfor, prestij ve sürüş dinamiğini en dengeli birleştiren E-Sedan.",
+      "image": "assets/images/cars/bmw-5.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "520i 170 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 B48 Turbo Benzin",
+          "guc": "170 HP / 250 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.8 L / 100 km"
+        },
+        {
+          "label": "520d 190 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 B47 Turbo Dizel",
+          "guc": "190 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "5.4 L / 100 km"
+        },
+        {
+          "label": "530i xDrive 252 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 B48 Turbo Benzin",
+          "guc": "252 HP / 350 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "8.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 B48 Turbo Benzin",
+        "guc": "170 HP / 250 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "7.8 L / 100 km"
+      },
+      "pros": [
+        "Üst düzey ses yalıtımı ve uzun yol konforu",
+        "ZF8 şanzıman + B47/B48 motorların yüksek güvenilirliği",
+        "Ergonomik iDrive arayüzü ve lüks kabin"
+      ],
+      "chronics": [
+        "Soğutma sistemi hortumları ve genleşme tankında ısı kaynaklı kırılganlık",
+        "Aktif ön panjur motoru arızaları",
+        "Run-flat lastiklerle bozuk zeminde sert darbe"
+      ],
+      "advice": "Soğutma devresi ve aktif panjur kontrolü yapılmış bakımlı bir G30 çok uzun ömürlüdür."
+    },
+    {
+      "id": "bmw-x1",
+      "brand": "BMW",
+      "model": "X1 (F48 / U11)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2016 – Güncel",
+      "summary": "Kompakt boyutlarına rağmen şaşırtıcı derecede geniş kabin sunan premium SUV.",
+      "image": "assets/images/cars/bmw-x1.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "sDrive18i 136/140 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 3 Silindir Turbo",
+          "guc": "136 – 140 HP",
+          "sanziman": "7 İleri Çift Kavrama / 6 Oto.",
+          "tuketim": "6.7 L / 100 km"
+        },
+        {
+          "label": "sDrive16d 116 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 3 Silindir Dizel",
+          "guc": "116 HP / 270 Nm",
+          "sanziman": "7 İleri Çift Kavrama",
+          "tuketim": "4.7 L / 100 km"
+        },
+        {
+          "label": "xDrive20d 190 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 B47 Dizel",
+          "guc": "190 HP / 400 Nm",
+          "sanziman": "8 İleri Aisin Otomatik",
+          "tuketim": "5.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 3 Silindir Turbo",
+        "guc": "136 – 140 HP",
+        "sanziman": "7 İleri Çift Kavrama / 6 Oto.",
+        "tuketim": "6.7 L / 100 km"
+      },
+      "pros": [
+        "Önden çekiş mimarisi sayesinde çok geniş arka diz ve bagaj alanı",
+        "Yeni U11 kasada kavisli ekran ve premium tasarım",
+        "Şehir içi pratik SUV boyutları"
+      ],
+      "chronics": [
+        "F48 kasada yol ve rüzgar yalıtımının 3/5 Serisi kadar sessiz olmaması",
+        "3 silindirli motorların rölanti titreşimi",
+        "Sert süspansiyon karakteri"
+      ],
+      "advice": "Performans ve 4x4 çekiş için xDrive20d; şehir içi ekonomi için sDrive18i idealdir."
+    },
+    {
+      "id": "bmw-x3",
+      "brand": "BMW",
+      "model": "X3 (G01)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "Arkadan itiş temelli xDrive şasisiyle sürüş keyfi yüksek D-SUV.",
+      "image": "assets/images/cars/bmw-x3.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "sDrive20i 170 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 / 2.0 Turbo Benzin",
+          "guc": "170 HP / 250 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "8.2 L / 100 km"
+        },
+        {
+          "label": "xDrive20d 190 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 B47 Turbo Dizel",
+          "guc": "190 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "5.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 / 2.0 Turbo Benzin",
+        "guc": "170 HP / 250 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "8.2 L / 100 km"
+      },
+      "pros": [
+        "550 L geniş bagaj ve üst düzey kabin sessizliği",
+        "ZF8 şanzıman ve xDrive dört çeker dengesi",
+        "Uzun yolda yormayan konforlu koltuklar"
+      ],
+      "chronics": [
+        "Yüksek bakım ve lastik maliyetleri",
+        "Panoramik cam tavan fitil gıcırtıları",
+        "Ağır gövde nedeniyle 170 HP benzinli versiyonda ortalama ara hızlanma"
+      ],
+      "advice": "X3'ün ağırlığı düşünüldüğünde yüksek torklu xDrive20d en uyumlu motordur."
+    },
+    {
+      "id": "bmw-x5",
+      "brand": "BMW",
+      "model": "X5 (G05)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Benzinli"
+      ],
+      "fuelType": "Dizel / Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "Lüks, hava süspansiyon konforu ve yüksek çekiş gücünü birleştiren amiral gemisi SUV.",
+      "image": "assets/images/cars/bmw-x5.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "xDrive30d 265/286 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 6 Silindir Sıralı Dizel",
+          "guc": "265 – 286 HP / 650 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.4 L / 100 km"
+        },
+        {
+          "label": "xDrive40i 340 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 B58 Sıralı 6 Benzin",
+          "guc": "340 HP / 450 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "9.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 6 Silindir Sıralı Dizel",
+        "guc": "265 – 286 HP / 650 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "7.4 L / 100 km"
+      },
+      "pros": [
+        "6 silindirli B57/B58 motorların ipeksi çalışması ve yüksek dayanıklılığı",
+        "Çift parçalı elektrikli bagaj kapağı ve 650 L hacim",
+        "Opsiyonel havalı süspansiyonla üstün konfor"
+      ],
+      "chronics": [
+        "Havalı süspansiyon körüklerinin yüksek kilometrede değişim maliyeti",
+        "Yüksek MTV ve yürütme giderleri",
+        "Şehir içi dar sokaklarda büyük gövde boyutları"
+      ],
+      "advice": "B57 30d veya B58 40i motorları BMW tarihinin en sağlam üniteleri arasındadır."
+    },
+    {
+      "id": "seat-ibiza",
+      "brand": "Seat",
+      "model": "Ibiza (6F)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2017 – Güncel",
+      "summary": "MQB A0 platformunda dinamik tasarım ve geniş iç hacim sunan B-Hatchback.",
+      "image": "assets/images/cars/seat-ibiza.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 EcoTSI 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo Benzin",
+          "guc": "95 HP / 175 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.0 EcoTSI 110/115 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo Benzin",
+          "guc": "110 – 115 HP / 200 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "1.5 EcoTSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI FR Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "6.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TSI Turbo Benzin",
+        "guc": "95 HP / 175 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "5.3 L / 100 km"
+      },
+      "pros": [
+        "B sınıfı için geniş 355 L bagaj ve ferah ön alan",
+        "Polo ile aynı mekanik altyapıya daha sportif tasarım ve uygun fiyat",
+        "1.0 TSI 110/115 HP DSG ile çok çevik şehir içi sürüş"
+      ],
+      "chronics": [
+        "Kabin içinde sert plastik malzemelerin ağırlıklı olması",
+        "DQ200 kuru kavrama DSG trafik hassasiyeti",
+        "Yüksek hızlarda rüzgar ve yol sesi"
+      ],
+      "advice": "Fiyat/performans açısından Polo'ya çok güçlü bir alternatiftir; 1.0 EcoTSI DSG seçin."
+    },
+    {
+      "id": "seat-leon",
+      "brand": "Seat",
+      "model": "Leon (Mk3 / Mk4)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Hibrit",
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2013 – Güncel",
+      "summary": "FR donanımı, keskin LED farları ve dinamik sürüşüyle genç/sportif C-Hatchback.",
+      "image": "assets/images/cars/seat-leon.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 eTSI 110 HP",
+          "fuel": "Hibrit",
+          "motor": "1.0 TSI Mild Hybrid",
+          "guc": "110 HP / 200 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.5 TSI / eTSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI FR Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "6 Manuel / 7 DSG",
+          "tuketim": "5.9 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Turbo Dizel",
+          "guc": "115 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "4.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TSI Mild Hybrid",
+        "guc": "110 HP / 200 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "5.3 L / 100 km"
+      },
+      "pros": [
+        "Sportif FR şasi ve keskin dış tasarım",
+        "Golf ile aynı MQB altyapısını daha uygun fiyata sunması",
+        "Mk4 kasada büyüyen arka diz mesafesi"
+      ],
+      "chronics": [
+        "Mk4 erken serilerde (2020-2022) multimedya ekran donmaları ve SOS hatası",
+        "Sert FR süspansiyonlarda bozuk zeminde sarsıntı",
+        "DQ200 DSG kavrama ve devirdaim pompası hassasiyeti"
+      ],
+      "advice": "Mk4 Leon alırken multimedya yazılımının en güncel sürüme yükseltilmiş olduğundan emin olun."
+    },
+    {
+      "id": "seat-arona",
+      "brand": "Seat",
+      "model": "Arona",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "Ibiza altyapısını yüksek sürüş ve 400 L bagajla birleştiren B-SUV.",
+      "image": "assets/images/cars/seat-arona.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 EcoTSI 110/115 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo Benzin",
+          "guc": "110 – 115 HP",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Dizel",
+          "guc": "95 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "4.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TSI Turbo Benzin",
+        "guc": "110 – 115 HP",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "5.8 L / 100 km"
+      },
+      "pros": [
+        "400 L bagaj hacmi ve yüksek tavanlı ferah kabin",
+        "Kolay inip binme ve şehir içi park kolaylığı",
+        "1.0 EcoTSI DSG'nin seri ara hızlanması"
+      ],
+      "chronics": [
+        "İç mekanda sert plastik yüzeyler ve orta düzey yalıtım",
+        "DQ200 kuru kavrama DSG yoğun trafik hassasiyeti",
+        "Arka koltukta orta şaft tünelinin yüksek olması"
+      ],
+      "advice": "Şehir içi pratik B-SUV arayanlar için 1.0 EcoTSI 110/115 HP DSG çok dengelidir."
+    },
+    {
+      "id": "seat-ateca",
+      "brand": "Seat",
+      "model": "Ateca",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "Tiguan'ın sportif ve daha çevik kardeşi; dengeli C-SUV.",
+      "image": "assets/images/cars/seat-ateca.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 EcoTSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "6.6 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Dizel",
+          "guc": "115 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.0 L / 100 km"
+        },
+        {
+          "label": "2.0 TDI 150 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI 4Drive",
+          "guc": "150 HP / 340 Nm",
+          "sanziman": "7 İleri Islak DSG",
+          "tuketim": "5.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TSI ACT Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "6.6 L / 100 km"
+      },
+      "pros": [
+        "SUV'a göre çok net direksiyon ve az gövde salınımı",
+        "510 L geniş ve kullanışlı bagaj",
+        "1.5 EcoTSI 150 HP motorun canlı performansı"
+      ],
+      "chronics": [
+        "Tiguan gibi kızaklı arka koltuk olmaması",
+        "DQ200 (1.5 TSI / 1.6 TDI) DSG kavrama aşınması",
+        "Kabin tasarımının rakiplerine göre sade kalması"
+      ],
+      "advice": "Sürüş dinamizmini önemseyen aileler için 1.5 EcoTSI 150 HP Xperience/FR idealdir."
+    },
+    {
+      "id": "seat-tarraco",
+      "brand": "Seat",
+      "model": "Tarraco",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – 2024",
+      "summary": "7 koltuk seçeneği ve 700 L+ bagajıyla Seat'ın en büyük D-SUV modeli.",
+      "image": "assets/images/cars/seat-tarraco.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 EcoTSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "7.3 L / 100 km"
+        },
+        {
+          "label": "2.0 TDI 150/200 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI 4Drive",
+          "guc": "150 – 200 HP",
+          "sanziman": "7 İleri Islak DSG",
+          "tuketim": "6.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TSI ACT Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "7.3 L / 100 km"
+      },
+      "pros": [
+        "Devasa iç hacim, 7 kişilik opsiyon ve 760 L (5 koltukta) bagaj",
+        "Uzun yolda yüksek stabilite ve kaliteli sürüş",
+        "2.0 TDI 4Drive ile güçlü çekiş"
+      ],
+      "chronics": [
+        "Büyük gövde nedeniyle 1.5 TSI motorun tam yüklü yokuşlarda zorlanması",
+        "Şehir içi park ve manevrada büyük boyutlar",
+        "İkinci el piyasasının Kodiaq'a göre daha yavaş olması"
+      ],
+      "advice": "7 kişilik veya tam yüklü kullanacaksanız mutlaka 2.0 TDI 4Drive seçin."
+    },
+    {
+      "id": "ford-fiesta",
+      "brand": "Ford",
+      "model": "Fiesta (Mk8)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2017 – 2023",
+      "summary": "B sınıfının en iyi yol tutuşuna ve direksiyon tepkisine sahip hatchback'i.",
+      "image": "assets/images/cars/ford-fiesta.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.1 Ti-VCT 75/85 HP",
+          "fuel": "Benzinli",
+          "motor": "1.1 Atmosferik Benzin",
+          "guc": "75 – 85 HP",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.0 EcoBoost 100/125 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 EcoBoost Turbo",
+          "guc": "100 – 125 HP",
+          "sanziman": "6 Manuel / 6-7 Oto.",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.5 TDCi 85/120 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 TDCi Dizel",
+          "guc": "85 – 120 HP",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.1 Atmosferik Benzin",
+        "guc": "75 – 85 HP",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "5.6 L / 100 km"
+      },
+      "pros": [
+        "Sınıfının tartışmasız en keyifli direksiyon ve viraj hakimiyeti",
+        "1.0 EcoBoost ile canlı şehir içi performans",
+        "Kompakt boyutlarla kıvrak sürüş"
+      ],
+      "chronics": [
+        "Arka diz mesafesi ve 292 L bagajın rakiplerinden küçük olması",
+        "Eski 1.0 EcoBoost'larda ıslak triger kayışı hassasiyeti",
+        "Yüksek ikinci el fiyat/bulunurluk"
+      ],
+      "advice": "Genç ve sürüş keyfi arayanlar için 1.0 EcoBoost Titanium/ST-Line harikadır."
+    },
+    {
+      "id": "ford-focus",
+      "brand": "Ford",
+      "model": "Focus (Mk4)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Hibrit",
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2018 – Güncel",
+      "summary": "Keskin sürüş dinamiği, geniş arka diz mesafesi ve 8 ileri tam otomatik şanzıman.",
+      "image": "assets/images/cars/ford-focus.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 EcoBoost 125/155 HP",
+          "fuel": "Hibrit",
+          "motor": "1.0 EcoBoost mHEV",
+          "guc": "125 – 155 HP",
+          "sanziman": "6 Manuel / 7 Oto.",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.5 Ti-VCT 123 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Atmosferik Benzin",
+          "guc": "123 HP / 150 Nm",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "1.5 EcoBlue 120 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 EcoBlue Dizel",
+          "guc": "120 HP / 300 Nm",
+          "sanziman": "8 İleri Tam Otomatik",
+          "tuketim": "4.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 EcoBoost mHEV",
+        "guc": "125 – 155 HP",
+        "sanziman": "6 Manuel / 7 Oto.",
+        "tuketim": "5.6 L / 100 km"
+      },
+      "pros": [
+        "Sınıfının en iyi yol tutuşu ve direksiyon hissi",
+        "Mk4'te çok genişleyen arka yaşam alanı",
+        "8 ileri tam otomatik şanzımanla sağlam aktarma"
+      ],
+      "chronics": [
+        "1.5 EcoBlue 8 ileri otomatikte düşük hızlarda hafif sarsıntı",
+        "1.5 Ti-VCT atmosferik versiyonun yüksek tüketimi",
+        "Kabin içinde bazı sert plastik detaylar"
+      ],
+      "advice": "Sedan ve HB gövdede 1.5 EcoBlue 8 ileri otomatik veya 1.0 mHEV 155 HP öne çıkar."
+    },
+    {
+      "id": "ford-puma",
+      "brand": "Ford",
+      "model": "Puma",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "Megabox gizli bagaj bölmesi ve sportif sürüşüyle pratik B-SUV.",
+      "image": "assets/images/cars/ford-puma.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 EcoBoost 95/125 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 EcoBoost Turbo",
+          "guc": "95 – 125 HP",
+          "sanziman": "6 Manuel / 7 Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.0 EcoBoost mHEV 155 HP",
+          "fuel": "Hibrit",
+          "motor": "1.0 mHEV Mild Hybrid",
+          "guc": "155 HP / 240 Nm",
+          "sanziman": "7 İleri Otomatik",
+          "tuketim": "5.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 EcoBoost Turbo",
+        "guc": "95 – 125 HP",
+        "sanziman": "6 Manuel / 7 Otomatik",
+        "tuketim": "5.8 L / 100 km"
+      },
+      "pros": [
+        "456 L bagaj + yıkanabilir derin Megabox bölmesi",
+        "SUV formunda bile çok keyifli viraj performansı",
+        "Zincirli yeni nesil 1.0 EcoBoost motor"
+      ],
+      "chronics": [
+        "Arka kapı açıklığı ve arka diz mesafesinin ortalama kalması",
+        "ST-Line süspansiyonların sert yapısı",
+        "Arka görüş açısının dar olması"
+      ],
+      "advice": "1.0 EcoBoost mHEV 155 HP ST-Line performans ve ekonomiyi çok iyi dengeler."
+    },
+    {
+      "id": "ford-kuga",
+      "brand": "Ford",
+      "model": "Kuga (Mk3)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "Geniş iç hacim, kızaklı arka koltuklar ve tam hibrit seçeneğiyle C-SUV.",
+      "image": "assets/images/cars/ford-kuga.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 EcoBoost 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Turbo Benzin",
+          "guc": "150 HP / 240 Nm",
+          "sanziman": "6 Manuel / 8 Oto.",
+          "tuketim": "7.2 L / 100 km"
+        },
+        {
+          "label": "1.5 EcoBlue 120 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 EcoBlue Dizel",
+          "guc": "120 HP / 300 Nm",
+          "sanziman": "8 İleri Tam Otomatik",
+          "tuketim": "5.0 L / 100 km"
+        },
+        {
+          "label": "2.5 FHEV 190 HP",
+          "fuel": "Hibrit",
+          "motor": "2.5 Full Hybrid",
+          "guc": "190 HP",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "5.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Turbo Benzin",
+        "guc": "150 HP / 240 Nm",
+        "sanziman": "6 Manuel / 8 Oto.",
+        "tuketim": "7.2 L / 100 km"
+      },
+      "pros": [
+        "Kızaklı arka koltuklar ve ferah aile kabini",
+        "Yumuşak süspansiyon + iyi yol tutuş dengesi",
+        "2.5 FHEV hibritte düşük şehir içi tüketim"
+      ],
+      "chronics": [
+        "1.5 EcoBlue dizelin ağır Kuga gövdesinde ara hızlanmalarının sakin kalması",
+        "İç mekan ekran/düğme tasarımının sade kalması",
+        "Yüksek 2.5 FHEV MTV vergisi"
+      ],
+      "advice": "Ekonomi ve uzun yol için 1.5 EcoBlue 8 ileri otomatik; düşük yıllık km için 1.5 EcoBoost idealdir."
+    },
+    {
+      "id": "ford-mondeo",
+      "brand": "Ford",
+      "model": "Mondeo (Mk5)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2015 – 2022",
+      "summary": "Ağırbaşlı yol tutuşu ve genişliğiyle tam bir uzun yol D-Sedan/Liftback.",
+      "image": "assets/images/cars/ford-mondeo.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.5 EcoBoost 165 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Turbo Benzin",
+          "guc": "165 HP / 240 Nm",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "8.2 L / 100 km"
+        },
+        {
+          "label": "2.0 TDCi 180 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDCi Dizel",
+          "guc": "180 HP / 400 Nm",
+          "sanziman": "6 İleri PowerShift / 8 Oto.",
+          "tuketim": "5.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Turbo Benzin",
+        "guc": "165 HP / 240 Nm",
+        "sanziman": "6 İleri Tam Otomatik",
+        "tuketim": "8.2 L / 100 km"
+      },
+      "pros": [
+        "Üstün otoyol stabilitesi ve sessiz kabin",
+        "550 L geniş bagaj ve ferah yaşam alanı",
+        "6 ileri tork konvertörlü tam otomatik (1.5 EcoBoost) sağlamlığı"
+      ],
+      "chronics": [
+        "1.5 EcoBoost'un şehir içi 9-10 L yakıt tüketimi",
+        "2.0 TDCi PowerShift şanzıman yağ bakım hassasiyeti",
+        "Büyük dönüş çapı"
+      ],
+      "advice": "2.0 TDCi alırken PowerShift şanzıman yağının 60.000 km'de bir değiştiğinden emin olun."
+    },
+    {
+      "id": "skoda-fabia",
+      "brand": "Skoda",
+      "model": "Fabia (Mk4)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2021 – Güncel",
+      "summary": "B sınıfında 380 litrelik devasa bagajıyla C segmentini zorlayan hatchback.",
+      "image": "assets/images/cars/skoda-fabia.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 TSI 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo",
+          "guc": "95 HP / 175 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.2 L / 100 km"
+        },
+        {
+          "label": "1.0 TSI 110 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo",
+          "guc": "110 HP / 200 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI Monte Carlo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TSI Turbo",
+        "guc": "95 HP / 175 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "5.2 L / 100 km"
+      },
+      "pros": [
+        "380 L sınıf lideri bagaj hacmi",
+        "Simply Clever pratik detaylar ve ferah iç mekan",
+        "1.0 TSI 110 HP DSG ile düşük yakıt ve çevik sürüş"
+      ],
+      "chronics": [
+        "Kabin içinde sert plastik kaplamalar",
+        "DQ200 DSG trafik ısınma hassasiyeti",
+        "Fiyatının Polo'ya yaklaşması"
+      ],
+      "advice": "Küçük aileler için bagaj kapasitesi nedeniyle B sınıfının en mantıklı seçeneklerinden biridir."
+    },
+    {
+      "id": "skoda-scala",
+      "brand": "Skoda",
+      "model": "Scala",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2019 – Güncel",
+      "summary": "467 litre bagajıyla kompakt hatchback ile station wagon arası çok geniş iç hacim.",
+      "image": "assets/images/cars/skoda-scala.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 TSI 110/115 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo",
+          "guc": "110 – 115 HP",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.9 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Dizel",
+          "guc": "115 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "4.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TSI Turbo",
+        "guc": "110 – 115 HP",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "5.5 L / 100 km"
+      },
+      "pros": [
+        "467 L sınıf üstü bagaj ve çok geniş arka diz mesafesi",
+        "Konforlu süspansiyon ve ekonomik tüketim",
+        "Fiyat/hacim oranında yüksek avantaj"
+      ],
+      "chronics": [
+        "Arka süspansiyonun torsiyon çubuğu nedeniyle bozuk zeminde zıplaması",
+        "DQ200 DSG ve devirdaim pompası hassasiyeti",
+        "İkinci elde Golf/Octavia kadar hızlı tanınmaması"
+      ],
+      "advice": "Golf bütçesine çok daha geniş bir aile arabası isteyenler için gizli cevherdir."
+    },
+    {
+      "id": "skoda-kamiq",
+      "brand": "Skoda",
+      "model": "Kamiq",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "Yumuşak süspansiyonu ve geniş arka yaşam alanıyla şehir içi B-SUV.",
+      "image": "assets/images/cars/skoda-kamiq.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 TSI 110/115 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TSI Turbo",
+          "guc": "110 – 115 HP",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.7 L / 100 km"
+        },
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "6.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TSI Turbo",
+        "guc": "110 – 115 HP",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "5.7 L / 100 km"
+      },
+      "pros": [
+        "B-SUV sınıfının en geniş arka diz mesafesi",
+        "Konfor odaklı süspansiyon ve kaliteli ön göğüs",
+        "400 L kullanışlı bagaj"
+      ],
+      "chronics": [
+        "Yerden yüksekliğinin gerçek arazi için sınırlı olması (hatchback'e yakın)",
+        "DQ200 DSG trafik hassasiyeti",
+        "1.5 TSI versiyonların yüksek fiyatı"
+      ],
+      "advice": "Şehir içi konfor ve arka koltuk genişliği önceliğinizse B-SUV'daki en iyi tercihlerden biridir."
+    },
+    {
+      "id": "skoda-karoq",
+      "brand": "Skoda",
+      "model": "Karoq",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "VarioFlex bağımsız arka koltuklarıyla modüler C-SUV.",
+      "image": "assets/images/cars/skoda-karoq.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "6.5 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Dizel",
+          "guc": "115 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "4.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TSI ACT Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "6.5 L / 100 km"
+      },
+      "pros": [
+        "521 L bagaj ve pratik iç mekan çözümleri",
+        "Yumuşak, yormayan süspansiyon",
+        "Kompakt dış ölçülerle kolay park"
+      ],
+      "chronics": [
+        "DQ200 DSG kavrama ve mekatronik hassasiyeti",
+        "Tasarımının rakiplerine göre muhafazakar kalması",
+        "Yüksek hızlarda hafif rüzgar sesi"
+      ],
+      "advice": "Aile odaklı sakin ve konforlu bir C-SUV arayanlar için çok başarılıdır."
+    },
+    {
+      "id": "skoda-octavia",
+      "brand": "Skoda",
+      "model": "Octavia (A7 / A8)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2014 – Güncel",
+      "summary": "600 litrelik liftback bagajı ve genişliğiyle sınıfının en işlevsel otomobili.",
+      "image": "assets/images/cars/skoda-octavia.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.0 e-TEC 110 HP",
+          "fuel": "Hibrit",
+          "motor": "1.0 TSI Mild Hybrid",
+          "guc": "110 HP / 200 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.2 L / 100 km"
+        },
+        {
+          "label": "1.5 e-TEC 150 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 TSI Mild Hybrid",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Dizel",
+          "guc": "115 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "4.4 L / 100 km"
+        },
+        {
+          "label": "2.0 TDI 150 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Dizel",
+          "guc": "150 HP / 360 Nm",
+          "sanziman": "7 İleri Islak DSG",
+          "tuketim": "4.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TSI Mild Hybrid",
+        "guc": "110 HP / 200 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "5.2 L / 100 km"
+      },
+      "pros": [
+        "600 L devasa liftback bagaj kapağı açıklığı",
+        "Çok geniş arka diz mesafesi ve Simply Clever detaylar",
+        "Uzun yolda 4.5-5.5 L arası düşük tüketim"
+      ],
+      "chronics": [
+        "A8 (2020-2022) erken serilerde multimedya ve SOS yazılım hataları",
+        "1.0/1.5/1.6 TDI modellerde DQ200 DSG hassasiyeti",
+        "Devirdaim pompası su kaçağı"
+      ],
+      "advice": "A8 alırken tüm yazılım güncellemelerinin yetkili serviste yapılmış olmasına dikkat edin."
+    },
+    {
+      "id": "skoda-superb",
+      "brand": "Skoda",
+      "model": "Superb (B8)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2015 – Güncel",
+      "summary": "625 litre bagajı ve makam aracı seviyesindeki arka diz mesafesiyle D segmenti kralı.",
+      "image": "assets/images/cars/skoda-superb.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "1.6 TDI 120 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Dizel",
+          "guc": "120 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "4.6 L / 100 km"
+        },
+        {
+          "label": "2.0 TDI 150/200 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI / 4x4",
+          "guc": "150 – 200 HP",
+          "sanziman": "7 İleri Islak DSG",
+          "tuketim": "5.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TSI ACT Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "6.4 L / 100 km"
+      },
+      "pros": [
+        "625 L liftback bagaj ve rakipsiz arka diz mesafesi",
+        "Konforlu uzun yol süspansiyonu",
+        "Passat'a göre daha pratik bagaj yükleme ağzı"
+      ],
+      "chronics": [
+        "DQ200 (1.5 TSI / 1.6 TDI) DSG kavrama aşınması",
+        "Büyük gövde nedeniyle şehir içi park zorluğu",
+        "AdBlue sensör arızaları"
+      ],
+      "advice": "Geniş aileler için 2.0 TDI veya 1.5 TSI Prestige/L&K donanım rakipsiz bir yaşam alanı sunar."
+    },
+    {
+      "id": "skoda-kodiaq",
+      "brand": "Skoda",
+      "model": "Kodiaq",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "7 koltuk seçeneği ve 720 litre+ bagajıyla Türkiye'nin en çok tercih edilen D-SUV'larından.",
+      "image": "assets/images/cars/skoda-kodiaq.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 TSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TSI ACT Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri DSG",
+          "tuketim": "7.4 L / 100 km"
+        },
+        {
+          "label": "2.0 TDI 150/200 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI 4x4 Dizel",
+          "guc": "150 – 200 HP",
+          "sanziman": "7 İleri Islak DSG",
+          "tuketim": "6.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TSI ACT Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri DSG",
+        "tuketim": "7.4 L / 100 km"
+      },
+      "pros": [
+        "Devasa iç hacim, 7 koltuk opsiyonu ve 835 L (5 koltuk) bagaj",
+        "Yumuşak aile süspansiyonu",
+        "Çok güçlü ikinci el talebi"
+      ],
+      "chronics": [
+        "Ağır gövdede 1.5 TSI'ın tam yüklü yokuşlarda devir istemesi",
+        "2.0 TDI yüksek ÖTV/MTV maliyeti",
+        "Panoramik tavan fitil sesleri"
+      ],
+      "advice": "Şehir ağırlıklı 5 kişilik kullanımda 1.5 TSI; sık uzun yol/7 kişilik kullanımda 2.0 TDI 4x4 seçin."
+    },
+    {
+      "id": "renault-clio",
+      "brand": "Renault",
+      "model": "Clio (V)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2019 – Güncel",
+      "summary": "Ekonomik yürütme maliyetleri, X-Tronic CVT ve E-Tech Full Hybrid seçeneğiyle şehir içi favorisi.",
+      "image": "assets/images/cars/renault-clio.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 SCe 65 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 Atmosferik",
+          "guc": "65 HP / 95 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "1.0 TCe 90/100 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TCe Turbo",
+          "guc": "90 – 100 HP",
+          "sanziman": "Manuel / X-Tronic CVT",
+          "tuketim": "5.7 L / 100 km"
+        },
+        {
+          "label": "1.5 Blue dCi 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 dCi Dizel",
+          "guc": "115 HP / 260 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.1 L / 100 km"
+        },
+        {
+          "label": "1.6 E-Tech Hybrid 145 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Full Hybrid",
+          "guc": "145 HP",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "4.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 Atmosferik",
+        "guc": "65 HP / 95 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "5.5 L / 100 km"
+      },
+      "pros": [
+        "X-Tronic şanzımanla trafikte pürüzsüz ve sorunsuz sürüş",
+        "Uygun parça ve servis maliyetleri",
+        "E-Tech Hybrid ile şehir içinde çok düşük tüketim"
+      ],
+      "chronics": [
+        "Arka diz mesafesinin dar olması",
+        "Ön takım Z-rot/burçların bozuk yollarda erken ses yapması",
+        "1.0 SCe 65 HP'nin şehir dışı için yetersiz kalması"
+      ],
+      "advice": "Şehir içi otomatik için 1.0 TCe X-Tronic veya maksimum ekonomi için E-Tech 145 HP tercih edin."
+    },
+    {
+      "id": "renault-taliant",
+      "brand": "Renault",
+      "model": "Taliant",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2021 – Güncel",
+      "summary": "Symbol'ün modern halefi; 628 L devasa bagaj ve ekonomik benzinli motorlar.",
+      "image": "assets/images/cars/renault-taliant.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.0 SCe 65 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 Atmosferik Benzin",
+          "guc": "65 HP / 95 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.0 Turbo X-Tronic 90 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TCe Turbo Benzin",
+          "guc": "90 HP / 142 Nm",
+          "sanziman": "X-Tronic CVT Otomatik",
+          "tuketim": "6.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 Atmosferik Benzin",
+        "guc": "65 HP / 95 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "5.8 L / 100 km"
+      },
+      "pros": [
+        "628 L sınıf üstü bagaj hacmi",
+        "Yüksek alt açıklık ve bozuk yol dayanıklılığı",
+        "X-Tronic otomatikte pürüzsüz şehir içi kullanım"
+      ],
+      "chronics": [
+        "Kabin içinde sert plastik malzemelerin ağırlıklı olması",
+        "Yüksek hızlarda rüzgar ve yol sesi",
+        "1.0 SCe 65 HP motorun zayıf performansı"
+      ],
+      "advice": "Bütçe dostu otomatik sedan arayanlar için 1.0 Turbo X-Tronic 90 HP idealdir."
+    },
+    {
+      "id": "renault-megane",
+      "brand": "Renault",
+      "model": "Megane (IV Sedan & HB)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2016 – Güncel",
+      "summary": "550 L bagajı, 1.3 TCe performansı, 1.5 Blue dCi ekonomisi ve E-Tech hibrit seçeneğiyle.",
+      "image": "assets/images/cars/renault-megane.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.3 TCe 140 HP",
+          "fuel": "Benzinli",
+          "motor": "1.3 TCe Turbo Benzin",
+          "guc": "140 HP / 240 Nm",
+          "sanziman": "6 Manuel / 7 EDC",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "1.5 Blue dCi 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Blue dCi Dizel",
+          "guc": "115 HP / 270 Nm",
+          "sanziman": "6 Manuel / 7 EDC",
+          "tuketim": "4.3 L / 100 km"
+        },
+        {
+          "label": "1.6 E-Tech PHEV 160 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Plug-in Hybrid",
+          "guc": "160 HP",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "1.5 L (PHEV)"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 TCe Turbo Benzin",
+        "guc": "140 HP / 240 Nm",
+        "sanziman": "6 Manuel / 7 EDC",
+        "tuketim": "6.0 L / 100 km"
+      },
+      "pros": [
+        "1.3 TCe'nin çok güçlü ara hızlanma performansı",
+        "1.5 dCi'nin 4 L civarı uzun yol tüketimi",
+        "550 L bagaj ve yumuşak süspansiyon"
+      ],
+      "chronics": [
+        "1.3 TCe termostat gövdesi plastik çatlağı / su kaçağı",
+        "1.5 Blue dCi AdBlue enjektör kristalleşmesi",
+        "Kabin içi trim sesleri"
+      ],
+      "advice": "1.3 TCe alırken termostat gövdesinin güncellenmiş parça ile değişip değişmediğini kontrol edin."
+    },
+    {
+      "id": "renault-megane-etech",
+      "brand": "Renault",
+      "model": "Megane E-Tech (%100 Elektrikli)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2022 – Güncel",
+      "summary": "Google tabanlı OpenR ekranı ve 450 km menziliyle modern elektrikli C-Hatchback.",
+      "image": "assets/images/cars/renault-megane-etech.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "EV40 130 HP",
+          "fuel": "Elektrikli",
+          "motor": "40 kWh Batarya FWD",
+          "guc": "130 HP / 250 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "300 km WLTP"
+        },
+        {
+          "label": "EV60 220 HP",
+          "fuel": "Elektrikli",
+          "motor": "60 kWh Batarya FWD",
+          "guc": "220 HP / 300 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "450 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "40 kWh Batarya FWD",
+        "guc": "130 HP / 250 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "300 km WLTP"
+      },
+      "pros": [
+        "Google Automotive arayüzlü hızlı OpenR kokpit",
+        "440 L pratik bagaj ve hafif (1636 kg) gövdeyle çevik sürüş",
+        "22 kW AC hızlı şarj desteği (ev/sokak şarjında büyük avantaj)"
+      ],
+      "chronics": [
+        "Arka camın küçük olması nedeniyle sınırlı arka görüş",
+        "400V mimaride 130 kW DC tepe şarj hızı",
+        "Arka diz mesafesinin ortalama kalması"
+      ],
+      "advice": "Uzun yol ve hızlı şarj için mutlaka 60 kWh 220 HP (EV60) versiyonu tercih edin."
+    },
+    {
+      "id": "renault-scenic-etech",
+      "brand": "Renault",
+      "model": "Scenic E-Tech (%100 Elektrikli)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2024 – Güncel",
+      "summary": "2024 Avrupa'da Yılın Otomobili ödüllü, 625 km menzilli elektrikli aile SUV'u.",
+      "image": "assets/images/cars/renault-scenic-etech.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "EV60 170 HP",
+          "fuel": "Elektrikli",
+          "motor": "60 kWh Batarya FWD",
+          "guc": "170 HP / 280 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "430 km WLTP"
+        },
+        {
+          "label": "EV87 Long Range 220 HP",
+          "fuel": "Elektrikli",
+          "motor": "87 kWh Batarya FWD",
+          "guc": "220 HP / 300 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "625 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "60 kWh Batarya FWD",
+        "guc": "170 HP / 280 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "430 km WLTP"
+      },
+      "pros": [
+        "87 kWh batarya ile 625 km WLTP çok uzun menzil",
+        "545 L geniş bagaj ve Solarbay karartmalı cam tavan",
+        "Geniş arka yaşam alanı ve Google OpenR sistemi"
+      ],
+      "chronics": [
+        "150 kW DC maksimum şarj hızı",
+        "Yüksek satış fiyatı",
+        "Önden çekişli 220 HP'de ıslak zeminde patinaj eğilimi"
+      ],
+      "advice": "Uzun yol yapan elektrikli aile SUV'u arayanlar için EV87 Long Range çok iddialıdır."
+    },
+    {
+      "id": "renault-5-etech",
+      "brand": "Renault",
+      "model": "Renault 5 E-Tech (%100 Elektrikli)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2024 – Güncel",
+      "summary": "Efsanevi R5 tasarımını modern elektrikli şehir otomobili olarak geri getirir.",
+      "image": "assets/images/cars/renault-5-etech.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "40 kWh 95/120 HP",
+          "fuel": "Elektrikli",
+          "motor": "40 kWh Batarya FWD",
+          "guc": "95 – 120 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "312 km WLTP"
+        },
+        {
+          "label": "52 kWh 150 HP",
+          "fuel": "Elektrikli",
+          "motor": "52 kWh Batarya FWD",
+          "guc": "150 HP / 245 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "410 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "40 kWh Batarya FWD",
+        "guc": "95 – 120 HP",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "312 km WLTP"
+      },
+      "pros": [
+        "Çok beğenilen retro-modern tasarım ve çevik çok kollu arka süspansiyon",
+        "52 kWh ile 410 km şehir/karma menzil",
+        "V2L (araçtan cihaza güç verme) özelliği"
+      ],
+      "chronics": [
+        "Arka diz mesafesinin küçük B sınıfı boyutlarıyla sınırlı olması",
+        "326 L bagaj hacmi",
+        "100 kW DC şarj sınırı"
+      ],
+      "advice": "Şehir içi şık ve keyifli bir elektrikli hatchback için 52 kWh 150 HP öne çıkar."
+    },
+    {
+      "id": "renault-captur",
+      "brand": "Renault",
+      "model": "Captur (II)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "Kızaklı arka koltukları, turbo benzinli ve E-Tech Full Hybrid seçenekleriyle pratik B-SUV.",
+      "image": "assets/images/cars/renault-captur.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 TCe 90 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TCe Turbo",
+          "guc": "90 HP / 160 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "5.9 L / 100 km"
+        },
+        {
+          "label": "1.3 TCe 140/155 HP",
+          "fuel": "Benzinli",
+          "motor": "1.3 TCe Mild Hybrid",
+          "guc": "140 – 155 HP",
+          "sanziman": "7 İleri EDC",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.6 E-Tech Hybrid 145 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Full Hybrid",
+          "guc": "145 HP",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TCe Turbo",
+        "guc": "90 HP / 160 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "5.9 L / 100 km"
+      },
+      "pros": [
+        "Kızaklı arka koltuk sayesinde 536 L'ye çıkan bagaj",
+        "1.3 TCe 140/155 HP ile sınıfının en seri B-SUV'larından",
+        "E-Tech Hybrid ile düşük şehir içi tüketim"
+      ],
+      "chronics": [
+        "1.3 TCe termostat gövdesi su kaçağı riski",
+        "EDC şanzımanda düşük hızda hafif tereddüt",
+        "Sert arka süspansiyon"
+      ],
+      "advice": "1.3 TCe EDC performans, E-Tech 145 HP ise şehir içi ekonomi için idealdir."
+    },
+    {
+      "id": "renault-symbioz",
+      "brand": "Renault",
+      "model": "Symbioz",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2024 – Güncel",
+      "summary": "Captur ile Austral arasında konumlanan, kızaklı arka koltuklu hibrit aile SUV'u.",
+      "image": "assets/images/cars/renault-symbioz.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "1.6 E-Tech Full Hybrid 145 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Benzin + Elektrik Full Hybrid",
+          "guc": "145 HP",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 Benzin + Elektrik Full Hybrid",
+        "guc": "145 HP",
+        "sanziman": "Multi-Mode Otomatik",
+        "tuketim": "4.7 L / 100 km"
+      },
+      "pros": [
+        "624 L'ye ulaşabilen esnek bagaj ve Solarbay cam tavan",
+        "OpenR Link Google multimedya sistemi",
+        "Şehir içinde %80'e varan elektrikli sürüşle 4.7 L tüketim"
+      ],
+      "chronics": [
+        "Otoyol dik yokuşlarında 145 HP hibrit motorun yüksek devir çevirmesi",
+        "Sadece hibrit otomatik olarak sunulması",
+        "Captur'a benzer ön kokpit düzeni"
+      ],
+      "advice": "Austral'dan daha kompakt ve ekonomik ama bol bagajlı bir hibrit aile SUV'udur."
+    },
+    {
+      "id": "renault-austral",
+      "brand": "Renault",
+      "model": "Austral",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2023 – Güncel",
+      "summary": "Google OpenR ekranı, kaliteli kabini ve 200 HP E-Tech hibrit seçeneğiyle modern C-SUV.",
+      "image": "assets/images/cars/renault-austral.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "1.3 Mild Hybrid 160 HP",
+          "fuel": "Hibrit",
+          "motor": "1.3 TCe Mild Hybrid",
+          "guc": "160 HP / 270 Nm",
+          "sanziman": "X-Tronic CVT",
+          "tuketim": "6.3 L / 100 km"
+        },
+        {
+          "label": "1.2 E-Tech Full Hybrid 200 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 Turbo + 2 Elektrik Motor",
+          "guc": "200 HP",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 TCe Mild Hybrid",
+        "guc": "160 HP / 270 Nm",
+        "sanziman": "X-Tronic CVT",
+        "tuketim": "6.3 L / 100 km"
+      },
+      "pros": [
+        "Üst düzey OpenR dijital kokpit ve malzeme kalitesi",
+        "4Control arka tekerlek yönlendirme opsiyonu",
+        "E-Tech Full Hybrid'de çok düşük şehir içi tüketim"
+      ],
+      "chronics": [
+        "E-Tech şanzımanda düşük hız geçişlerinde nadiren tereddüt",
+        "Büyük 20 inç jantlı Esprit Alpine'da sert sürüş",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Şehir içi düşük yakıt için E-Tech 200 HP; akıcı konfor için 160 HP Mild Hybrid seçin."
+    },
+    {
+      "id": "renault-rafale",
+      "brand": "Renault",
+      "model": "Rafale",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2024 – Güncel",
+      "summary": "Renault'nun 300 HP'ye ulaşan sportif coupe-SUV amiral gemisi.",
+      "image": "assets/images/cars/renault-rafale.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "1.2 E-Tech Full Hybrid 200 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 Turbo Full Hybrid",
+          "guc": "200 HP",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        },
+        {
+          "label": "E-Tech 4x4 PHEV 300 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 Turbo + 3 Elektrik Motor AWD",
+          "guc": "300 HP",
+          "sanziman": "Multi-Mode 4x4",
+          "tuketim": "0.7 L (100 km EV)"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Turbo Full Hybrid",
+        "guc": "200 HP",
+        "sanziman": "Multi-Mode Otomatik",
+        "tuketim": "4.7 L / 100 km"
+      },
+      "pros": [
+        "627 L bagaj ve coupe-SUV formunda çok geniş arka diz mesafesi",
+        "4Control arka aks yönlendirme ile yüksek çeviklik",
+        "300 HP PHEV'de 100 km'ye varan saf elektrikli menzil"
+      ],
+      "chronics": [
+        "Eğik arka cam nedeniyle sınırlı arka görüş",
+        "200 HP versiyonda tam gazda 3 silindir sesi",
+        "Yüksek fiyat seviyesi"
+      ],
+      "advice": "Sportif tasarım ve geniş aile alanı isteyenler için Austral'ın daha prestijli ağabeyidir."
+    },
+    {
+      "id": "renault-espace",
+      "brand": "Renault",
+      "model": "Espace (VI)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2023 – Güncel",
+      "summary": "7 kişilik koltuk düzeni ve 200 HP Full Hybrid motoruyla geniş aile D-SUV'u.",
+      "image": "assets/images/cars/renault-espace.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 E-Tech Full Hybrid 200 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 Turbo Full Hybrid",
+          "guc": "200 HP",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Turbo Full Hybrid",
+        "guc": "200 HP",
+        "sanziman": "Multi-Mode Otomatik",
+        "tuketim": "4.8 L / 100 km"
+      },
+      "pros": [
+        "5 veya 7 koltuk seçeneği ve 777 L'ye (5 koltuk) çıkan dev bagaj",
+        "200 HP hibrit ile büyük gövdeye rağmen 5 L civarı tüketim",
+        "4Control arka aks yönlendirme ile kolay manevra"
+      ],
+      "chronics": [
+        "3. sıra koltukların yetişkinler için kısa mesafeye uygun olması",
+        "Dizel veya 4x4 seçeneğinin bulunmaması",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Kodiaq/5008 sınıfında düşük yakıtlı hibrit 7 koltuklu SUV arayanlar için idealdir."
+    },
+    {
+      "id": "renault-koleos",
+      "brand": "Renault",
+      "model": "Koleos (II)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – 2023",
+      "summary": "Geniş arka yaşam alanı ve yumuşak süspansiyonuyla konfor odaklı D-SUV.",
+      "image": "assets/images/cars/renault-koleos.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.3 TCe 160 HP",
+          "fuel": "Benzinli",
+          "motor": "1.3 TCe Turbo",
+          "guc": "160 HP / 270 Nm",
+          "sanziman": "7 İleri EDC",
+          "tuketim": "7.4 L / 100 km"
+        },
+        {
+          "label": "1.7 / 2.0 Blue dCi 150–190 HP",
+          "fuel": "Dizel",
+          "motor": "1.7 / 2.0 dCi 4x4",
+          "guc": "150 – 190 HP",
+          "sanziman": "X-Tronic CVT",
+          "tuketim": "6.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 TCe Turbo",
+        "guc": "160 HP / 270 Nm",
+        "sanziman": "7 İleri EDC",
+        "tuketim": "7.4 L / 100 km"
+      },
+      "pros": [
+        "Çok geniş arka koltuk diz mesafesi ve konforlu koltuklar",
+        "498 L bagaj ve yüksek sürüş konforu",
+        "2.0 dCi 4x4 versiyonlarda güçlü çekiş"
+      ],
+      "chronics": [
+        "R-Link 2 dikey ekranın yavaş arayüzü",
+        "2.0 dCi X-Tronic yüksek hızda yüksek motor sesi",
+        "İkinci el satış hızının Austral'a göre yavaş olması"
+      ],
+      "advice": "Geniş ve konforlu ikinci el D-SUV arayanlar için 1.3 TCe EDC mantıklı bir seçenektir."
+    },
+    {
+      "id": "renault-kangoo",
+      "brand": "Renault",
+      "model": "Kangoo (III / E-Tech)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Dizel / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2022 – Güncel",
+      "summary": "Sürgülü arka kapıları ve 775 L+ dev bagajıyla hem ticari hem aile dostu MPV.",
+      "image": "assets/images/cars/renault-kangoo.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.3 TCe 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.3 TCe Turbo",
+          "guc": "130 HP / 240 Nm",
+          "sanziman": "6 Manuel / 7 EDC",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "1.5 Blue dCi 95/115 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Blue dCi Dizel",
+          "guc": "95 – 115 HP",
+          "sanziman": "6 Manuel / 7 EDC",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "E-Tech Elektrikli 120 HP",
+          "fuel": "Elektrikli",
+          "motor": "45 kWh Batarya",
+          "guc": "120 HP / 245 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "285 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 TCe Turbo",
+        "guc": "130 HP / 240 Nm",
+        "sanziman": "6 Manuel / 7 EDC",
+        "tuketim": "6.8 L / 100 km"
+      },
+      "pros": [
+        "Sürgülü kapılarla dar alanlarda kolay erişim ve devasa bagaj",
+        "Binek otomobile yakın kokpit ve konfor",
+        "1.5 Blue dCi + EDC uyumu"
+      ],
+      "chronics": [
+        "Ticari geçmişli araçların ikinci elde yıpranmış olabilmesi",
+        "Yüksek hızda gövde yapısı nedeniyle rüzgar sesi",
+        "E-Tech versiyonun 285 km ile şehir içi odaklı menzili"
+      ],
+      "advice": "Geniş aileler ve yüksek yükleme ihtiyacı için 1.5 Blue dCi EDC çok kullanışlıdır."
+    },
+    {
+      "id": "fiat-egea",
+      "brand": "Fiat",
+      "model": "Egea (Sedan / HB / Cross)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2015 – Güncel",
+      "summary": "Fiyat-performans dengesi, 520 L bagaj ve dayanıklı MultiJet dizelleriyle Türkiye'nin en yaygını.",
+      "image": "assets/images/cars/fiat-egea.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.4 Fire 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 Atmosferik Benzin",
+          "guc": "95 HP / 127 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "1.3 MultiJet 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 MultiJet Dizel",
+          "guc": "95 HP / 200 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "4.3 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 130 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 MultiJet Dizel",
+          "guc": "130 HP / 320 Nm",
+          "sanziman": "6 Manuel / 6 DCT",
+          "tuketim": "4.7 L / 100 km"
+        },
+        {
+          "label": "1.5 T4 Hybrid 130 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 Turbo Hibrit",
+          "guc": "130 HP / 240 Nm",
+          "sanziman": "7 İleri DCT",
+          "tuketim": "5.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 Atmosferik Benzin",
+        "guc": "95 HP / 127 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "6.8 L / 100 km"
+      },
+      "pros": [
+        "Geniş iç mekan, 520 L bagaj ve uygun parça/bakım fiyatı",
+        "1.6 MultiJet 320 Nm torkuyla çok güçlü yokuş ve sollama performansı",
+        "Cross gövde ile yüksek yerden yükseklik"
+      ],
+      "chronics": [
+        "1.4 Fire motorda yüksek devirde yağ eksiltme eğilimi",
+        "1.6 MultiJet DCT yoğun trafikte kavrama ısınması",
+        "Kabin içi sert plastik yüzeylerde trim sesleri"
+      ],
+      "advice": "1.4 Fire'da yağ seviyesini düzenli kontrol edin; performans ve otomatik için 1.6 MultiJet DCT veya 1.5 Hybrid seçin."
+    },
+    {
+      "id": "fiat-500",
+      "brand": "Fiat",
+      "model": "500e (Elektrikli)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2022 – Güncel",
+      "summary": "İkonik retro tasarımını sıfır emisyonlu şehir içi elektrikli sürüşle birleştirir.",
+      "image": "assets/images/cars/fiat-500.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "42 kWh 118 HP",
+          "fuel": "Elektrikli",
+          "motor": "Elektrikli Motor",
+          "guc": "118 HP / 220 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "14.0 kWh / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "Elektrikli Motor",
+        "guc": "118 HP / 220 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "14.0 kWh / 100 km"
+      },
+      "pros": [
+        "320 km WLTP şehir içi ideal menzil ve 85 kW hızlı şarj",
+        "Çok kolay şehir içi park ve ikonik tasarım",
+        "Sessiz ve çevik kalkış performansı"
+      ],
+      "chronics": [
+        "Arka koltuk ve 185 L bagajın yalnızca 2 kişi için uygun olması",
+        "Uzun otoyol yolculukları için sınırlı menzil",
+        "Fiyatının B sınıfı benzinlilere göre yüksek olması"
+      ],
+      "advice": "İkinci şehir içi araç olarak veya günlük 50-100 km şehir içi kullanım için harikadır."
+    },
+    {
+      "id": "toyota-corolla",
+      "brand": "Toyota",
+      "model": "Corolla (E210)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2019 – Güncel",
+      "summary": "Mekanik sorunsuzlukta dünya referansı; hem hibrit hem atmosferik benzinli seçeneklerle.",
+      "image": "assets/images/cars/toyota-corolla.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.5 Benzinli 123 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Atmosferik Benzin",
+          "guc": "123 HP / 153 Nm",
+          "sanziman": "6 Manuel / Multidrive S",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.8 Hybrid 122/140 HP",
+          "fuel": "Hibrit",
+          "motor": "1.8L Atmosferik + Elektrik",
+          "guc": "122 – 140 HP",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "4.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Atmosferik Benzin",
+        "guc": "123 HP / 153 Nm",
+        "sanziman": "6 Manuel / Multidrive S",
+        "tuketim": "6.2 L / 100 km"
+      },
+      "pros": [
+        "e-CVT hibritte kavrama, mekatronik veya turbo arızası riski olmaması",
+        "Şehir içinde 4.0-4.5 L gerçek yakıt tüketimi",
+        "Standart Toyota Safety Sense aktif güvenlik paketleri"
+      ],
+      "chronics": [
+        "Tam gazda e-CVT nedeniyle motor devri sesinin yükselmesi",
+        "Yüksek hızlarda lastik/rüzgar yalıtımının orta kalması",
+        "Alçak ön tamponun yüksek kasislerde sürtmesi"
+      ],
+      "advice": "Şehir içi yoğun kullanıyorsanız 1.8 Hybrid; düşük bütçede masrafsızlık için 1.5 Multidrive S seçin."
+    },
+    {
+      "id": "toyota-yaris",
+      "brand": "Toyota",
+      "model": "Yaris (XP210)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2020 – Güncel",
+      "summary": "Şehir içinde 3.8 L/100 km tüketebilen ultra ekonomik hibrit hatchback.",
+      "image": "assets/images/cars/toyota-yaris.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.5 Benzinli 125 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Atmosferik Benzin",
+          "guc": "125 HP / 153 Nm",
+          "sanziman": "Multidrive S CVT",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.5 Hybrid 116 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5L + Elektrikli Hibrit",
+          "guc": "116 HP",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "3.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Atmosferik Benzin",
+        "guc": "125 HP / 153 Nm",
+        "sanziman": "Multidrive S CVT",
+        "tuketim": "5.8 L / 100 km"
+      },
+      "pros": [
+        "Türkiye'de satılan en düşük şehir içi yakıt tüketimlerinden biri",
+        "Sorunsuz e-CVT ve yüksek güvenlik puanı",
+        "Kompakt boyutlarla zahmetsiz park"
+      ],
+      "chronics": [
+        "Arka kapı açısının ve arka diz mesafesinin dar olması",
+        "286 L küçük bagaj hacmi",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Şehir içinde maksimum yakıt tasarrufu ve sorunsuzluk isteyenler için rakipsizdir."
+    },
+    {
+      "id": "toyota-chr",
+      "brand": "Toyota",
+      "model": "C-HR",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2016 – Güncel",
+      "summary": "Dikkat çekici coupe-SUV tasarımını Toyota hibrit sorunsuzluğuyla sunar.",
+      "image": "assets/images/cars/toyota-chr.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "1.2 Turbo 116 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 Turbo Benzin",
+          "guc": "116 HP / 185 Nm",
+          "sanziman": "6 Manuel / Multidrive S",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "1.8 Hybrid 122/140 HP",
+          "fuel": "Hibrit",
+          "motor": "1.8L Hibrit",
+          "guc": "122 – 140 HP",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "4.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Turbo Benzin",
+        "guc": "116 HP / 185 Nm",
+        "sanziman": "6 Manuel / Multidrive S",
+        "tuketim": "6.4 L / 100 km"
+      },
+      "pros": [
+        "Yüksek mekanik güvenilirlik ve düşük şehir içi tüketim",
+        "Keskin direksiyon ve az gövde salınımı",
+        "Zengin güvenlik donanımları"
+      ],
+      "chronics": [
+        "Küçük arka yan camlar nedeniyle basık arka yaşam alanı",
+        "377 L sınırlı bagaj hacmi",
+        "İlk seri 2017-2018 modellerde ön cam çatlama vakaları"
+      ],
+      "advice": "Arka koltuğu sık kullanmayan çiftler ve bireysel sürücüler için çok idealdir."
+    },
+    {
+      "id": "toyota-rav4",
+      "brand": "Toyota",
+      "model": "RAV4 (XA50)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "222 HP hibrit gücüyle güçlü, geniş ve son derece dayanıklı D-SUV.",
+      "image": "assets/images/cars/toyota-rav4.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "2.5 Hybrid AWD 222 HP",
+          "fuel": "Hibrit",
+          "motor": "2.5L + Çift Elektrik Motoru",
+          "guc": "222 HP",
+          "sanziman": "e-CVT e-Four 4x4",
+          "tuketim": "5.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.5L + Çift Elektrik Motoru",
+        "guc": "222 HP",
+        "sanziman": "e-CVT e-Four 4x4",
+        "tuketim": "5.7 L / 100 km"
+      },
+      "pros": [
+        "222 HP güce rağmen 6 L altında yakıt tüketimi",
+        "580 L devasa bagaj ve yüksek dayanıklılık",
+        "Sorunsuz Toyota hibrit aktarma"
+      ],
+      "chronics": [
+        "2.5 L motor hacmi nedeniyle Türkiye'de yüksek ÖTV ve MTV",
+        "Yüksek hızda rüzgar sesi",
+        "Kabinde bazı sert plastik yüzeyler"
+      ],
+      "advice": "Bütçe ve vergi maliyeti sorun değilse uzun yıllar arızasız binilecek en sağlam D-SUV'lardandır."
+    },
+    {
+      "id": "hyundai-i20",
+      "brand": "Hyundai",
+      "model": "i20 (GB / BC3)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2015 – Güncel",
+      "summary": "1.4 MPI + 6 ileri tam otomatik kombinasyonuyla şehir içi sorunsuzluk şampiyonu.",
+      "image": "assets/images/cars/hyundai-i20.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.4 MPI 100 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 Atmosferik Benzin",
+          "guc": "100 HP / 134 Nm",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "1.0 T-GDI 100 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 Turbo Benzin",
+          "guc": "100 HP / 172 Nm",
+          "sanziman": "7 İleri DCT",
+          "tuketim": "5.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 Atmosferik Benzin",
+        "guc": "100 HP / 134 Nm",
+        "sanziman": "6 İleri Tam Otomatik",
+        "tuketim": "6.8 L / 100 km"
+      },
+      "pros": [
+        "1.4 MPI + 6 ileri tork konvertörlü otomatikin neredeyse sıfır arıza riski",
+        "Ferah B sınıfı iç mekan",
+        "Keskin yeni kasa tasarımı"
+      ],
+      "chronics": [
+        "1.4 MPI'ın yokuşta ve şehir içinde yüksek tüketimi (8-9 L)",
+        "1.0 T-GDI 7 DCT kuru kavramada trafik ısınması",
+        "Sert süspansiyon"
+      ],
+      "advice": "Uzun ömürlü sorunsuzluk için 1.4 MPI; performans ve düşük yakıt için 1.0 T-GDI seçin."
+    },
+    {
+      "id": "hyundai-bayon",
+      "brand": "Hyundai",
+      "model": "Bayon",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "i20 mekaniğini 411 L bagajlı yerden yüksek B-SUV gövdeyle sunar.",
+      "image": "assets/images/cars/hyundai-bayon.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.4 MPI 100 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 Atmosferik Benzin",
+          "guc": "100 HP / 134 Nm",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "7.0 L / 100 km"
+        },
+        {
+          "label": "1.0 T-GDI 100 HP",
+          "fuel": "Hibrit",
+          "motor": "1.0 Turbo 48V mHEV",
+          "guc": "100 HP / 172 Nm",
+          "sanziman": "7 İleri DCT",
+          "tuketim": "5.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 Atmosferik Benzin",
+        "guc": "100 HP / 134 Nm",
+        "sanziman": "6 İleri Tam Otomatik",
+        "tuketim": "7.0 L / 100 km"
+      },
+      "pros": [
+        "411 L geniş bagaj ve kolay erişilen yüksek oturma pozisyonu",
+        "1.4 MPI tam otomatikte yüksek dayanıklılık",
+        "Uygun B-SUV fiyatlandırması"
+      ],
+      "chronics": [
+        "1.4 MPI motorun yüklü yokuşlarda sakin kalması",
+        "Kabin içi sert plastik yüzeyler",
+        "7 DCT yoğun trafik ısınma hassasiyeti"
+      ],
+      "advice": "Şehir içi aile kullanımı için 1.4 MPI Elite/Style çok pratik bir araçtır."
+    },
+    {
+      "id": "hyundai-tucson",
+      "brand": "Hyundai",
+      "model": "Tucson (NX4)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "Cesur tasarımı, zengin donanımı ve geniş kabiniyle en popüler C-SUV'lardan.",
+      "image": "assets/images/cars/hyundai-tucson.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.6 T-GDI 180 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 Turbo Benzin",
+          "guc": "180 HP / 265 Nm",
+          "sanziman": "7 İleri DCT",
+          "tuketim": "8.2 L / 100 km"
+        },
+        {
+          "label": "1.6 CRDi 136 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 CRDi Dizel",
+          "guc": "136 HP / 320 Nm",
+          "sanziman": "7 İleri DCT",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.6 T-GDI HEV 230 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Turbo Full Hybrid",
+          "guc": "230 HP",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "5.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 Turbo Benzin",
+        "guc": "180 HP / 265 Nm",
+        "sanziman": "7 İleri DCT",
+        "tuketim": "8.2 L / 100 km"
+      },
+      "pros": [
+        "Zengin donanım (koltuk soğutma, kör nokta kamerası, 360 kamera)",
+        "Geniş kabin ve 620 L'ye varan bagaj",
+        "230 HP HEV'de tam otomatik şanzıman ve güçlü performans"
+      ],
+      "chronics": [
+        "1.6 T-GDI benzinlinin şehir içi 10-12 L tüketimi",
+        "7 ileri kuru DCT trafik ısınma hassasiyeti",
+        "1.6 CRDi kısa mesafede DPF dolması"
+      ],
+      "advice": "Uzun yol için 1.6 CRDi; bütçe elveriyorsa şanzıman avantajlı 1.6 HEV 230 HP seçin."
+    },
+    {
+      "id": "peugeot-208",
+      "brand": "Peugeot",
+      "model": "208 / e-208",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Hibrit / Dizel / Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2020 – Güncel",
+      "summary": "Göz alıcı tasarım, i-Cockpit, 8 ileri EAT8 otomatik, Hibrit ve %100 elektrikli e-208 seçenekleriyle.",
+      "image": "assets/images/cars/peugeot-208.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.2 PureTech 75/100/130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 PureTech Turbo",
+          "guc": "75 – 130 HP",
+          "sanziman": "Manuel / 8 EAT8 Oto.",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.2 Hybrid 100/136 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 48V Mild Hybrid",
+          "guc": "100 – 136 HP",
+          "sanziman": "6 İleri e-DCS6 Otomatik",
+          "tuketim": "4.6 L / 100 km"
+        },
+        {
+          "label": "1.5 BlueHDi 100 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 BlueHDi Dizel",
+          "guc": "100 HP / 250 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.1 L / 100 km"
+        },
+        {
+          "label": "e-208 136/156 HP",
+          "fuel": "Elektrikli",
+          "motor": "50/51 kWh Elektrikli",
+          "guc": "136 – 156 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "400 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 PureTech Turbo",
+        "guc": "75 – 130 HP",
+        "sanziman": "Manuel / 8 EAT8 Oto.",
+        "tuketim": "5.6 L / 100 km"
+      },
+      "pros": [
+        "EAT8 ve yeni zincirli 48V Hibrit aktarmanın akıcılığı",
+        "Çok şık dış ve i-Cockpit iç tasarım",
+        "e-208 ile 400 km WLTP şehir içi ideal menzil"
+      ],
+      "chronics": [
+        "Eski 1.2 PureTech motorda yağ içi triger kayışı aşınması",
+        "Küçük direksiyonun göstergeyi kısmen kapatabilmesi",
+        "Arka yaşam alanının dar olması"
+      ],
+      "advice": "Yeni 48V Hybrid (e-DCS6) zincirli motor yapısıyla kayış riskini ortadan kaldırır; çok iyi bir seçenektir."
+    },
+    {
+      "id": "peugeot-308",
+      "brand": "Peugeot",
+      "model": "308 / e-308 (HB & SW)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Hibrit / Dizel / Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2021 – Güncel",
+      "summary": "Keskin yeni Peugeot logosu, kaliteli kabin, Plug-in Hybrid ve tam elektrikli e-308 seçenekleriyle.",
+      "image": "assets/images/cars/peugeot-308.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.2 PureTech 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 PureTech Turbo",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.2 Hybrid 136 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 48V Mild Hybrid",
+          "guc": "136 HP / 230 Nm",
+          "sanziman": "6 İleri e-DCS6 Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "1.5 BlueHDi 130 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 BlueHDi Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "4.5 L / 100 km"
+        },
+        {
+          "label": "1.6 PHEV 180/225 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Plug-in Hybrid",
+          "guc": "180 – 225 HP",
+          "sanziman": "8 İleri e-EAT8",
+          "tuketim": "1.2 L (60 km EV)"
+        },
+        {
+          "label": "e-308 156 HP",
+          "fuel": "Elektrikli",
+          "motor": "54 kWh Batarya FWD",
+          "guc": "156 HP / 270 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "410 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 PureTech Turbo",
+        "guc": "130 HP / 230 Nm",
+        "sanziman": "8 İleri EAT8 Tam Otomatik",
+        "tuketim": "5.8 L / 100 km"
+      },
+      "pros": [
+        "Sınıfının en şık iç mekan tasarımlarından biri ve i-Toggles kısayol ekranı",
+        "412 L bagaj ve yüksek yalıtım kalitesi",
+        "Benzin, Dizel, Mild Hybrid, PHEV ve Elektrikli tam ürün gamı"
+      ],
+      "chronics": [
+        "Arka diz mesafesinin Golf/Octavia'ya göre biraz daha dar olması",
+        "1.2 PureTech triger kayışı ve 2023 öncesi 1.5 BlueHDi zincir hassasiyeti",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Hem şık hem sorunsuz kullanım için yeni zincirli 1.2 Hybrid 136 HP veya e-308 çok dengelidir."
+    },
+    {
+      "id": "peugeot-408",
+      "brand": "Peugeot",
+      "model": "408 / e-408",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Hibrit / Elektrikli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2023 – Güncel",
+      "summary": "Fastback coupe silüetini yüksek sürüş ve 536 L liftback bagajla birleştirir.",
+      "image": "assets/images/cars/peugeot-408.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "1.2 PureTech 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 PureTech Turbo",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.2 Hybrid 136 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 48V Mild Hybrid",
+          "guc": "136 HP / 230 Nm",
+          "sanziman": "6 İleri e-DCS6 Otomatik",
+          "tuketim": "5.1 L / 100 km"
+        },
+        {
+          "label": "1.6 PHEV 180/225 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Plug-in Hybrid",
+          "guc": "180 – 225 HP",
+          "sanziman": "8 İleri e-EAT8",
+          "tuketim": "1.3 L (63 km EV)"
+        },
+        {
+          "label": "e-408 210 HP",
+          "fuel": "Elektrikli",
+          "motor": "58.2 kWh Batarya FWD",
+          "guc": "210 HP / 345 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "453 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 PureTech Turbo",
+        "guc": "130 HP / 230 Nm",
+        "sanziman": "8 İleri EAT8 Tam Otomatik",
+        "tuketim": "6.2 L / 100 km"
+      },
+      "pros": [
+        "Çok dikkat çekici fastback tasarım ve 536 L geniş liftback bagaj",
+        "308'e göre belirgin şekilde geniş arka diz mesafesi",
+        "e-408'de 210 HP güç ve 453 km menzil"
+      ],
+      "chronics": [
+        "Yüksek arka cam nedeniyle kısıtlı arka görüş",
+        "1.2 130 HP motorun sportif tasarıma göre sakin hızlanması",
+        "Büyük jantlarda sert darbe hissi"
+      ],
+      "advice": "Performans için 225 HP PHEV veya e-408 210 HP; günlük ekonomi için 1.2 Hybrid 136 HP idealdir."
+    },
+    {
+      "id": "peugeot-508",
+      "brand": "Peugeot",
+      "model": "508 (Sedan / Liftback & SW)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2019 – Güncel",
+      "summary": "Çerçevesiz kapıları, alçak sportif duruşu ve liftback bagajıyla D segmenti tasarımı.",
+      "image": "assets/images/cars/peugeot-508.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "1.2 PureTech 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 PureTech Turbo",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "6.1 L / 100 km"
+        },
+        {
+          "label": "1.6 PureTech 180/225 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 PureTech Turbo",
+          "guc": "180 – 225 HP",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "7.1 L / 100 km"
+        },
+        {
+          "label": "1.5 BlueHDi 130 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 BlueHDi Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        },
+        {
+          "label": "2.0 BlueHDi 160/180 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 BlueHDi Dizel",
+          "guc": "160 – 180 HP / 400 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.6 PHEV 225 / PSE 360 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Plug-in Hybrid",
+          "guc": "225 – 360 HP",
+          "sanziman": "8 İleri e-EAT8",
+          "tuketim": "1.5 L (PHEV)"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 PureTech Turbo",
+        "guc": "130 HP / 230 Nm",
+        "sanziman": "8 İleri EAT8 Tam Otomatik",
+        "tuketim": "6.1 L / 100 km"
+      },
+      "pros": [
+        "Çerçevesiz kapılar ve 487 L pratik liftback bagaj",
+        "1.6 PureTech 180/225 HP ve 2.0 BlueHDi'ın güçlü uzun yol performansı",
+        "Çok keskin dış ve iç tasarım"
+      ],
+      "chronics": [
+        "Alçak tavan nedeniyle arka baş mesafesinin Passat/Superb'den dar olması",
+        "1.5 BlueHDi (2023 öncesi) 7mm eksantrik zinciri hassasiyeti",
+        "İkinci elde Passat kadar hızlı satılmaması"
+      ],
+      "advice": "508'de en keyifli ve sorunsuz motor 1.6 PureTech 180/225 HP veya 2.0 BlueHDi'dır."
+    },
+    {
+      "id": "peugeot-2008",
+      "brand": "Peugeot",
+      "model": "2008 / e-2008",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Hibrit / Dizel / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "Keskin hatları, EAT8 şanzımanı, Hibrit ve e-2008 elektrikli seçeneğiyle şık B-SUV.",
+      "image": "assets/images/cars/peugeot-2008.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 PureTech 100/130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 PureTech Turbo",
+          "guc": "100 – 130 HP",
+          "sanziman": "Manuel / 8 EAT8 Oto.",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "1.2 Hybrid 136 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 48V Mild Hybrid",
+          "guc": "136 HP / 230 Nm",
+          "sanziman": "6 İleri e-DCS6 Otomatik",
+          "tuketim": "4.9 L / 100 km"
+        },
+        {
+          "label": "1.5 BlueHDi 130 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 BlueHDi Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "e-2008 136/156 HP",
+          "fuel": "Elektrikli",
+          "motor": "50/54 kWh Elektrikli",
+          "guc": "136 – 156 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "406 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 PureTech Turbo",
+        "guc": "100 – 130 HP",
+        "sanziman": "Manuel / 8 EAT8 Oto.",
+        "tuketim": "6.0 L / 100 km"
+      },
+      "pros": [
+        "EAT8 ve e-DCS6 hibrit şanzıman konforu",
+        "434 L bagaj ve dikkat çekici dış tasarım",
+        "1.5 BlueHDi'ın düşük tüketimi"
+      ],
+      "chronics": [
+        "1.2 PureTech yağ içi triger kayışı hassasiyeti",
+        "1.5 BlueHDi (2023 öncesi) 7mm eksantrik zinciri riski",
+        "AdBlue pompa arızaları"
+      ],
+      "advice": "Yeni 1.2 Hybrid 136 HP ve 156 HP'lik yeni e-2008 en güncel ve verimli seçeneklerdir."
+    },
+    {
+      "id": "peugeot-3008",
+      "brand": "Peugeot",
+      "model": "3008 / e-3008",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Hibrit / Dizel / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "Premium hissettiren kokpiti, 527 km+ menzilli e-3008 ve hibrit/dizel seçenekleriyle C-SUV.",
+      "image": "assets/images/cars/peugeot-3008.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 PureTech 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 PureTech Turbo",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "1.2 Hybrid 136 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 48V Mild Hybrid",
+          "guc": "136 HP / 230 Nm",
+          "sanziman": "6 İleri e-DCS6 Otomatik",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "1.6 PureTech 180 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 PureTech Turbo",
+          "guc": "180 HP / 250 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "7.3 L / 100 km"
+        },
+        {
+          "label": "1.5 BlueHDi 130 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 BlueHDi Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "5.0 L / 100 km"
+        },
+        {
+          "label": "1.6 PHEV 225/300 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Plug-in Hybrid AWD",
+          "guc": "225 – 300 HP",
+          "sanziman": "8 İleri e-EAT8",
+          "tuketim": "1.4 L (PHEV)"
+        },
+        {
+          "label": "e-3008 210/230/320 HP",
+          "fuel": "Elektrikli",
+          "motor": "73 / 98 kWh Batarya",
+          "guc": "210 – 320 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "527–700 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 PureTech Turbo",
+        "guc": "130 HP / 230 Nm",
+        "sanziman": "8 İleri EAT8 Tam Otomatik",
+        "tuketim": "6.4 L / 100 km"
+      },
+      "pros": [
+        "Yeni e-3008'de 700 km'ye varan menzil ve 21 inç panoramik i-Cockpit",
+        "EAT8 tam otomatik şanzımanın sağlamlığı",
+        "520 L kullanışlı bagaj"
+      ],
+      "chronics": [
+        "2023 öncesi 1.5 BlueHDi 7mm eksantrik zinciri uzaması",
+        "1.2 PureTech yağ içi triger kayışı aşınması",
+        "AdBlue depo ve pompa arızaları"
+      ],
+      "advice": "Yeni kasa için 1.2 Hybrid 136 HP veya e-3008; önceki kasa için 1.6 PureTech 180 HP öne çıkar."
+    },
+    {
+      "id": "peugeot-5008",
+      "brand": "Peugeot",
+      "model": "5008 / e-5008",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Benzinli",
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Hibrit / Benzinli / Dizel / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "Standart 7 kişilik koltuk düzeni ve genişliğiyle kalabalık ailelerin SUV tercihi.",
+      "image": "assets/images/cars/peugeot-5008.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 Hybrid 136 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 48V Mild Hybrid",
+          "guc": "136 HP / 230 Nm",
+          "sanziman": "6 İleri e-DCS6 Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.6 PureTech 180 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 PureTech Turbo",
+          "guc": "180 HP / 250 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "7.6 L / 100 km"
+        },
+        {
+          "label": "1.5 BlueHDi 130 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 BlueHDi Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "5.2 L / 100 km"
+        },
+        {
+          "label": "e-5008 210/230/320 HP",
+          "fuel": "Elektrikli",
+          "motor": "73 / 98 kWh Batarya",
+          "guc": "210 – 320 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "500–660 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 48V Mild Hybrid",
+        "guc": "136 HP / 230 Nm",
+        "sanziman": "6 İleri e-DCS6 Otomatik",
+        "tuketim": "5.8 L / 100 km"
+      },
+      "pros": [
+        "2. sırada 3 adet bağımsız Isofix koltuk ve standart 7 kişilik yapı",
+        "5 koltukta 748 L+ devasa bagaj",
+        "Yeni e-5008 ile 7 kişilik elektrikli SUV seçeneği"
+      ],
+      "chronics": [
+        "1.5 BlueHDi (2023 öncesi) eksantrik zinciri hassasiyeti",
+        "1.2 130/136 HP motorların 7 kişi tam yüklü yokuşlarda sakin kalması",
+        "AdBlue sensör/pompa arızaları"
+      ],
+      "advice": "Ağır gövde ve 7 kişi kullanımı için 1.6 PureTech 180 HP veya yeni e-5008 çok uygundur."
+    },
+    {
+      "id": "peugeot-rifter",
+      "brand": "Peugeot",
+      "model": "Rifter / e-Rifter",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Dizel / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "SUV görünümlü yerden yüksek gövde, sürgülü kapılar ve devasa aile bagajı.",
+      "image": "assets/images/cars/peugeot-rifter.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 PureTech 110 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 PureTech Turbo",
+          "guc": "110 HP / 205 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.5 L / 100 km"
+        },
+        {
+          "label": "1.5 BlueHDi 100/130 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 BlueHDi Dizel",
+          "guc": "100 – 130 HP",
+          "sanziman": "6 Manuel / 8 EAT8",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "e-Rifter 136 HP",
+          "fuel": "Elektrikli",
+          "motor": "50 kWh Batarya",
+          "guc": "136 HP / 260 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "320 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 PureTech Turbo",
+        "guc": "110 HP / 205 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "6.5 L / 100 km"
+      },
+      "pros": [
+        "775 L devasa bagaj ve Zenith cam tavanlı saklama alanları",
+        "1.5 BlueHDi 130 HP + EAT8 otomatik uyumu",
+        "Sürgülü kapılarla kolay çocuk koltuğu erişimi"
+      ],
+      "chronics": [
+        "1.5 BlueHDi 7mm eksantrik zinciri (2023 öncesi) ve AdBlue hassasiyeti",
+        "Yüksek hızlarda rüzgar sesi",
+        "e-Rifter'ın şehir dışı menzilinin sınırlı olması"
+      ],
+      "advice": "1.5 BlueHDi 130 HP EAT8 Allure/GT donanımı aileler için çok pratiktir."
+    },
+    {
+      "id": "mercedes-a",
+      "brand": "Mercedes-Benz",
+      "model": "A-Serisi (W177 Sedan / HB)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2018 – Güncel",
+      "summary": "MBUX çift ekranlı kokpitiyle sınıfının en modern iç mekanına sahip premium kompakt.",
+      "image": "assets/images/cars/mercedes-a.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "A180 136 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "136 HP / 200 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "A200 163 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "163 HP / 250 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "A180d 116 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Dizel (OM608)",
+          "guc": "116 HP / 260 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "4.5 L / 100 km"
+        },
+        {
+          "label": "A35 AMG 306 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 Turbo 4MATIC",
+          "guc": "306 HP / 400 Nm",
+          "sanziman": "8G-DCT AMG",
+          "tuketim": "8.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.33 Turbo Benzin",
+        "guc": "136 HP / 200 Nm",
+        "sanziman": "7G-DCT Otomatik",
+        "tuketim": "6.0 L / 100 km"
+      },
+      "pros": [
+        "MBUX dijital ekranlar ve ambiyans aydınlatma kalitesi",
+        "A200'ün 163 HP canlı performansı",
+        "A180d'nin çok düşük yakıt tüketimi"
+      ],
+      "chronics": [
+        "AMG süspansiyonlu araçlarda sert sürüş ve kasis sürtme riski",
+        "1.33 benzinlide termostat gövdesi sızıntısı",
+        "Parlak siyah orta konsolda trim sesleri"
+      ],
+      "advice": "Sedan ve HB gövdede A200 163 HP hem performans hem sessizlik açısından A180d'den daha rafinedir."
+    },
+    {
+      "id": "mercedes-b",
+      "brand": "Mercedes-Benz",
+      "model": "B-Serisi (W247)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2019 – Güncel",
+      "summary": "Yüksek tavanlı, ferah ve pratik aile odaklı kompakt Mercedes.",
+      "image": "assets/images/cars/mercedes-b.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "B180 136 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "136 HP / 200 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "6.1 L / 100 km"
+        },
+        {
+          "label": "B200 163 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "163 HP / 250 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "6.3 L / 100 km"
+        },
+        {
+          "label": "B180d 116 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Dizel (OM608)",
+          "guc": "116 HP / 260 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "4.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.33 Turbo Benzin",
+        "guc": "136 HP / 200 Nm",
+        "sanziman": "7G-DCT Otomatik",
+        "tuketim": "6.1 L / 100 km"
+      },
+      "pros": [
+        "A-Serisi'ne göre çok daha yüksek tavan ve kolay inip binme",
+        "455 L pratik bagaj hacmi",
+        "MBUX modern kokpit"
+      ],
+      "chronics": [
+        "İkinci el talebinin A ve CLA'ya göre daha yavaş olması",
+        "Sert süspansiyonlarda tümsek darbesi",
+        "1.33 termostat gövdesi sızıntısı"
+      ],
+      "advice": "Aile kullanımı ve geniş kabin konforu arayanlar için A-Serisi'nden daha kullanışlıdır."
+    },
+    {
+      "id": "mercedes-cla",
+      "brand": "Mercedes-Benz",
+      "model": "CLA (C118 Coupe / Shooting Brake)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2019 – Güncel",
+      "summary": "Çerçevesiz kapıları ve sportif coupe çizgileriyle en çok ilgi gören kompakt Mercedes.",
+      "image": "assets/images/cars/mercedes-cla.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "CLA 180 136 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "136 HP / 200 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "6.1 L / 100 km"
+        },
+        {
+          "label": "CLA 200 163 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "163 HP / 250 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "6.3 L / 100 km"
+        },
+        {
+          "label": "CLA 180d 116 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Dizel (OM608)",
+          "guc": "116 HP / 260 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "4.6 L / 100 km"
+        },
+        {
+          "label": "CLA 45 S AMG 421 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 Turbo 4MATIC+",
+          "guc": "421 HP / 500 Nm",
+          "sanziman": "8G-DCT AMG",
+          "tuketim": "9.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.33 Turbo Benzin",
+        "guc": "136 HP / 200 Nm",
+        "sanziman": "7G-DCT Otomatik",
+        "tuketim": "6.1 L / 100 km"
+      },
+      "pros": [
+        "Çerçevesiz kapılar ve göz alıcı 4 kapılı coupe tasarım",
+        "Yüksek ikinci el talep hızı ve değer koruma",
+        "Shooting Brake versiyonunda geniş bagaj"
+      ],
+      "chronics": [
+        "Eğimli tavan nedeniyle arka baş mesafesinin dar olması",
+        "AMG paketlerde sert süspansiyon ve alçak ön tampon",
+        "1.33 termostat gövdesi hassasiyeti"
+      ],
+      "advice": "Hem görsel şıklık hem performans için CLA 200 AMG en çok tercih edilen versiyondur."
+    },
+    {
+      "id": "mercedes-c",
+      "brand": "Mercedes-Benz",
+      "model": "C-Serisi (W205 / W206 Sedan & Estate)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2014 – Güncel",
+      "summary": "Lüks kabin atmosferi ve yüksek marka prestijiyle D segmenti ikonu.",
+      "image": "assets/images/cars/mercedes-c.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "C180 156 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 Turbo Benzin",
+          "guc": "156 HP / 250 Nm",
+          "sanziman": "7G / 9G-Tronic",
+          "tuketim": "7.2 L / 100 km"
+        },
+        {
+          "label": "C200 4MATIC 204 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 Turbo EQ Boost",
+          "guc": "204 HP / 300 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "7.4 L / 100 km"
+        },
+        {
+          "label": "C200d 136/160 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 Dizel (OM626 / OM654)",
+          "guc": "136 – 160 HP",
+          "sanziman": "7G / 9G-Tronic",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "C300 258 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 Turbo EQ Boost",
+          "guc": "258 HP / 400 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "7.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 Turbo Benzin",
+        "guc": "156 HP / 250 Nm",
+        "sanziman": "7G / 9G-Tronic",
+        "tuketim": "7.2 L / 100 km"
+      },
+      "pros": [
+        "Sınıfının en şık iç mekan tasarımı ve ambiyans aydınlatması",
+        "9G-Tronic şanzımanın yumuşak geçişleri",
+        "W206 kasada S-Serisi'nden alınan dikey MBUX ekran"
+      ],
+      "chronics": [
+        "W205 C200d (136 HP) NOx sensörü ve AdBlue arızaları",
+        "Orta konsol piano black kaplamada trim tıkırtısı",
+        "Düşük profil AMG lastiklerde balon yapma riski"
+      ],
+      "advice": "2018 sonrası makyajlı W205 (9G-Tronic, 160 HP OM654 veya C200 EQ Boost) çok daha sorunsuz ve rafinedir."
+    },
+    {
+      "id": "mercedes-e",
+      "brand": "Mercedes-Benz",
+      "model": "E-Serisi (W213 / W214 Sedan & Estate)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2016 – Güncel",
+      "summary": "Konfor odaklı E segmenti yönetici sedanı; benzinli, dizel ve hibrit seçenekleriyle.",
+      "image": "assets/images/cars/mercedes-e.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "E180 156/170 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 / 1.5 Turbo Benzin",
+          "guc": "156 – 170 HP",
+          "sanziman": "9G-Tronic",
+          "tuketim": "7.8 L / 100 km"
+        },
+        {
+          "label": "E200 197/204 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 Turbo EQ Boost",
+          "guc": "197 – 204 HP",
+          "sanziman": "9G-Tronic",
+          "tuketim": "7.9 L / 100 km"
+        },
+        {
+          "label": "E200d 160 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 OM654 Dizel",
+          "guc": "160 HP / 360 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "5.0 L / 100 km"
+        },
+        {
+          "label": "E220d 194/197 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 OM654 Dizel",
+          "guc": "194 – 197 HP / 440 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "5.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 / 1.5 Turbo Benzin",
+        "guc": "156 – 170 HP",
+        "sanziman": "9G-Tronic",
+        "tuketim": "7.8 L / 100 km"
+      },
+      "pros": [
+        "Üst düzey uzun yol konforu ve kabin lüksü",
+        "OM654 dizel + 9G-Tronic kombinasyonunun yüksek verimliliği",
+        "Geniş iç mekan ve prestij"
+      ],
+      "chronics": [
+        "E200d (1.6) ağır gövdede tam yüklü hızlanmada sakin kalması",
+        "Yüksek yetkili servis bakım maliyetleri",
+        "Run-flat lastiklerde sert darbe hissi"
+      ],
+      "advice": "OM654 2.0 E220d veya 1.6 E200d uzun yol yapanlar için çok verimli bir yönetici sedanıdır."
+    },
+    {
+      "id": "mercedes-cls",
+      "brand": "Mercedes-Benz",
+      "model": "CLS (C257)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2018 – 2023",
+      "summary": "E-Serisi konforunu akıcı 4 kapılı coupe silüetiyle birleştiren lüks model.",
+      "image": "assets/images/cars/mercedes-cls.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "CLS 350d 4MATIC 286 HP",
+          "fuel": "Dizel",
+          "motor": "2.9 Sıralı 6 Dizel",
+          "guc": "286 HP / 600 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "CLS 400d 4MATIC 330/340 HP",
+          "fuel": "Dizel",
+          "motor": "2.9 Sıralı 6 Dizel",
+          "guc": "330 – 340 HP / 700 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "CLS 450 4MATIC 367 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 Sıralı 6 EQ Boost",
+          "guc": "367 HP / 500 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "8.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.9 Sıralı 6 Dizel",
+        "guc": "286 HP / 600 Nm",
+        "sanziman": "9G-Tronic",
+        "tuketim": "6.4 L / 100 km"
+      },
+      "pros": [
+        "6 silindirli motorların yüksek torku ve ipeksi çalışması",
+        "Çok akıcı coupe tasarımı ve 4MATIC yol tutuşu",
+        "Lüks kabin kalitesi"
+      ],
+      "chronics": [
+        "Arka baş mesafesinin coupe tavan nedeniyle sınırlı olması",
+        "Yüksek MTV ve büyük jant/lastik maliyetleri",
+        "Alçak ön burun yapısı"
+      ],
+      "advice": "OM656 6 silindirli 350d/400d motorları performans ve yakıt dengesinde olağanüstüdür."
+    },
+    {
+      "id": "mercedes-s",
+      "brand": "Mercedes-Benz",
+      "model": "S-Serisi (W222 / W223)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2014 – Güncel",
+      "summary": "Otomobil dünyasının konfor, sessizlik ve teknoloji amiral gemisi.",
+      "image": "assets/images/cars/mercedes-s.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "S350d / S400d 286–330 HP",
+          "fuel": "Dizel",
+          "motor": "2.9 Sıralı 6 Dizel",
+          "guc": "286 – 330 HP / 700 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "6.9 L / 100 km"
+        },
+        {
+          "label": "S450 4MATIC 367 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 Sıralı 6 EQ Boost",
+          "guc": "367 HP / 500 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "8.9 L / 100 km"
+        },
+        {
+          "label": "S500 / S580 4MATIC 435–503 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 / 4.0 V8 EQ Boost",
+          "guc": "435 – 503 HP",
+          "sanziman": "9G-Tronic",
+          "tuketim": "10.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.9 Sıralı 6 Dizel",
+        "guc": "286 – 330 HP / 700 Nm",
+        "sanziman": "9G-Tronic",
+        "tuketim": "6.9 L / 100 km"
+      },
+      "pros": [
+        "Rakipsiz AIRMATIC havalı süspansiyon ve kabin sessizliği",
+        "Arka makam koltuğu konforu ve 4.5+ derece arka aks yönlendirme",
+        "En ileri aktif güvenlik ve sürüş asistanları"
+      ],
+      "chronics": [
+        "AIRMATIC körük ve kompresörlerinin yüksek kilometrede bakım maliyeti",
+        "W223 kapı kolu mekanizması ve sensör hassasiyetleri",
+        "Çok yüksek yürütme ve sigorta giderleri"
+      ],
+      "advice": "Yetkili servis bakımlı ve AIRMATIC kontrolleri tam olan S350d/S400d uzun yol için zirvedir."
+    },
+    {
+      "id": "mercedes-gla",
+      "brand": "Mercedes-Benz",
+      "model": "GLA (H247)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "A-Serisi teknolojisini yerden yüksek kompakt B/C-SUV formunda sunar.",
+      "image": "assets/images/cars/mercedes-gla.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "GLA 180 136 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "136 HP / 200 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "GLA 200 163 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "163 HP / 250 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "6.6 L / 100 km"
+        },
+        {
+          "label": "GLA 180d 116 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Dizel",
+          "guc": "116 HP / 260 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "4.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.33 Turbo Benzin",
+        "guc": "136 HP / 200 Nm",
+        "sanziman": "7G-DCT Otomatik",
+        "tuketim": "6.4 L / 100 km"
+      },
+      "pros": [
+        "Kolay inip binme ve A-Serisi'ne göre daha ferah tavan",
+        "435 L kullanışlı bagaj ve MBUX ekran",
+        "Şehir içi pratik SUV boyutları"
+      ],
+      "chronics": [
+        "1.33 termostat gövdesi sızıntı hassasiyeti",
+        "AMG paketlerde sert süspansiyon",
+        "Arka süspansiyonun bozuk zeminde zıplaması"
+      ],
+      "advice": "Şehir içi kullanım için GLA 200 AMG hem seri hem de ikinci eli çok hızlıdır."
+    },
+    {
+      "id": "mercedes-glb",
+      "brand": "Mercedes-Benz",
+      "model": "GLB (X247)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "7 kişilik koltuk opsiyonu ve köşeli SUV tasarımıyla aile odaklı Mercedes.",
+      "image": "assets/images/cars/mercedes-glb.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "GLB 200 163 HP",
+          "fuel": "Benzinli",
+          "motor": "1.33 Turbo Benzin",
+          "guc": "163 HP / 250 Nm",
+          "sanziman": "7G-DCT Otomatik",
+          "tuketim": "7.1 L / 100 km"
+        },
+        {
+          "label": "GLB 200d 150 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 OM654 Dizel",
+          "guc": "150 HP / 320 Nm",
+          "sanziman": "8G-DCT Otomatik",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "GLB 220d 4MATIC 190 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 OM654 Dizel",
+          "guc": "190 HP / 400 Nm",
+          "sanziman": "8G-DCT Otomatik",
+          "tuketim": "5.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.33 Turbo Benzin",
+        "guc": "163 HP / 250 Nm",
+        "sanziman": "7G-DCT Otomatik",
+        "tuketim": "7.1 L / 100 km"
+      },
+      "pros": [
+        "570 L bagaj (5 koltukta) ve opsiyonel 7 kişilik koltuk düzeni",
+        "Çok ferah baş ve diz mesafesi",
+        "G-Serisi'ni andıran köşeli SUV duruşu"
+      ],
+      "chronics": [
+        "GLB 200'de 1.33 motorun tam yüklü (7 kişi) yokuşlarda devir istemesi",
+        "Yüksek hızda köşeli gövde nedeniyle rüzgar sesi",
+        "3. sıra koltukların yalnızca çocuklar için uygun olması"
+      ],
+      "advice": "Aile kullanımı ve uzun yol için 2.0 dizel GLB 200d; şehir içi için GLB 200 seçin."
+    },
+    {
+      "id": "mercedes-glc",
+      "brand": "Mercedes-Benz",
+      "model": "GLC (X253 / X254 SUV & Coupe)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2016 – Güncel",
+      "summary": "C-Serisi lüksünü ve 9G-Tronic konforunu 4MATIC SUV gövdesinde sunar.",
+      "image": "assets/images/cars/mercedes-glc.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "GLC 180 170 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Turbo EQ Boost",
+          "guc": "170 HP / 250 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "7.6 L / 100 km"
+        },
+        {
+          "label": "GLC 220d 4MATIC 194/197 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 OM654 Dizel",
+          "guc": "194 – 197 HP / 440 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "5.7 L / 100 km"
+        },
+        {
+          "label": "GLC 300 4MATIC 258 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 Turbo EQ Boost",
+          "guc": "258 HP / 400 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "8.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Turbo EQ Boost",
+        "guc": "170 HP / 250 Nm",
+        "sanziman": "9G-Tronic",
+        "tuketim": "7.6 L / 100 km"
+      },
+      "pros": [
+        "Üst düzey kabin kalitesi ve çok sessiz sürüş",
+        "4MATIC + 9G-Tronic ile dengeli yol tutuşu",
+        "Hem klasik SUV hem sportif Coupe gövde seçeneği"
+      ],
+      "chronics": [
+        "X253 dizellerde AdBlue ve NOx sensörü arızaları",
+        "Yüksek bakım ve kasko maliyetleri",
+        "Coupe versiyonunda sınırlı arka görüş"
+      ],
+      "advice": "GLC 220d 4MATIC performans, tüketim ve ikinci el değeri açısından en dengeli seçenektir."
+    },
+    {
+      "id": "mercedes-gle",
+      "brand": "Mercedes-Benz",
+      "model": "GLE (V167 SUV & Coupe)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "Geniş iç hacmi, AIRMATIC konforu ve 6 silindirli motorlarıyla lüks E-SUV.",
+      "image": "assets/images/cars/mercedes-gle.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "GLE 300d 4MATIC 269 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 OM654 Dizel Hibrit",
+          "guc": "269 HP / 550 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "GLE 350d / 400d 272–330 HP",
+          "fuel": "Dizel",
+          "motor": "2.9 Sıralı 6 Dizel",
+          "guc": "272 – 330 HP / 700 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "7.6 L / 100 km"
+        },
+        {
+          "label": "GLE 450 4MATIC 367/381 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 Sıralı 6 EQ Boost",
+          "guc": "367 – 381 HP",
+          "sanziman": "9G-Tronic",
+          "tuketim": "9.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 OM654 Dizel Hibrit",
+        "guc": "269 HP / 550 Nm",
+        "sanziman": "9G-Tronic",
+        "tuketim": "6.8 L / 100 km"
+      },
+      "pros": [
+        "630 L dev bagaj ve çok geniş arka yaşam alanı",
+        "E-Active Body Control / AIRMATIC konforu",
+        "2.9 sıralı 6 dizel motorların yüksek çekiş gücü"
+      ],
+      "chronics": [
+        "Yüksek ağırlık nedeniyle lastik ve fren aşınmasının hızlı olması",
+        "Büyük gövde nedeniyle dar sokaklarda park zorluğu",
+        "Yüksek vergi ve servis maliyetleri"
+      ],
+      "advice": "6 silindirli GLE 350d/400d veya yeni nesil 269 HP GLE 300d uzun yol için rakipsizdir."
+    },
+    {
+      "id": "mercedes-g",
+      "brand": "Mercedes-Benz",
+      "model": "G-Serisi (W463 / W465)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Benzinli"
+      ],
+      "fuelType": "Dizel / Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "İkonik tasarımı, üçlü diferansiyel kilidi ve V8/dizel gücüyle efsanevi arazi aracı.",
+      "image": "assets/images/cars/mercedes-g.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "G400d / G450d 330–367 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 Sıralı 6 Dizel",
+          "guc": "330 – 367 HP / 750 Nm",
+          "sanziman": "9G-Tronic",
+          "tuketim": "9.6 L / 100 km"
+        },
+        {
+          "label": "G500 422–449 HP",
+          "fuel": "Benzinli",
+          "motor": "4.0 V8 / 3.0 I6 Turbo",
+          "guc": "422 – 449 HP",
+          "sanziman": "9G-Tronic",
+          "tuketim": "12.5 L / 100 km"
+        },
+        {
+          "label": "G63 AMG 585 HP",
+          "fuel": "Benzinli",
+          "motor": "4.0 V8 Biturbo AMG",
+          "guc": "585 HP / 850 Nm",
+          "sanziman": "AMG Speedshift 9G",
+          "tuketim": "14.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 Sıralı 6 Dizel",
+        "guc": "330 – 367 HP / 750 Nm",
+        "sanziman": "9G-Tronic",
+        "tuketim": "9.6 L / 100 km"
+      },
+      "pros": [
+        "Dünyanın en yüksek ikinci el değer koruyan lüks SUV'u",
+        "Gerçek merdiven şasi ve 3 adet %100 diferansiyel kilidi",
+        "W463 (2018+) ile çok iyileşen asfalt konforu"
+      ],
+      "chronics": [
+        "Kübik tasarım nedeniyle 120+ km/s üzerinde yüksek rüzgar sesi",
+        "Çok yüksek yakıt tüketimi ve yürütme maliyeti",
+        "Yüksek ağırlık merkezi"
+      ],
+      "advice": "Günlük kullanım ve uzun yol için G400d/G450d en mantıklı, G63 ise koleksiyonluk seçenektir."
+    },
+    {
+      "id": "mercedes-eqa",
+      "brand": "Mercedes-Benz",
+      "model": "EQA (Elektrikli)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "GLA altyapısı üzerinde sessiz ve konforlu kompakt elektrikli SUV.",
+      "image": "assets/images/cars/mercedes-eqa.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "EQA 250+ 190 HP",
+          "fuel": "Elektrikli",
+          "motor": "70.5 kWh Batarya FWD",
+          "guc": "190 HP / 385 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "530 km WLTP"
+        },
+        {
+          "label": "EQA 300 4MATIC 228 HP",
+          "fuel": "Elektrikli",
+          "motor": "66.5 kWh Çift Motor AWD",
+          "guc": "228 HP / 390 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "438 km WLTP"
+        },
+        {
+          "label": "EQA 350 4MATIC 292 HP",
+          "fuel": "Elektrikli",
+          "motor": "66.5 kWh Çift Motor AWD",
+          "guc": "292 HP / 520 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "438 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "70.5 kWh Batarya FWD",
+        "guc": "190 HP / 385 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "530 km WLTP"
+      },
+      "pros": [
+        "EQA 250+ versiyonunda 530 km'ye varan uzun WLTP menzil",
+        "Sessiz ve titreşimsiz Mercedes sürüşü",
+        "100 kW kararlı DC hızlı şarj eğrisi"
+      ],
+      "chronics": [
+        "340 L bagaj hacminin batarya nedeniyle GLA'dan küçük olması",
+        "Yüksek taban nedeniyle arka koltuk diz pozisyonunun yükselmesi",
+        "100 kW DC şarj hızının rakiplerinin biraz gerisinde kalması"
+      ],
+      "advice": "Menzil önceliğinizse 70.5 kWh bataryalı EQA 250+ en verimli seçenektir."
+    },
+    {
+      "id": "mercedes-eqb",
+      "brand": "Mercedes-Benz",
+      "model": "EQB (Elektrikli)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2022 – Güncel",
+      "summary": "7 koltuk seçeneği sunabilen nadir elektrikli kompakt aile SUV'u.",
+      "image": "assets/images/cars/mercedes-eqb.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "EQB 250+ 190 HP",
+          "fuel": "Elektrikli",
+          "motor": "70.5 kWh Batarya FWD",
+          "guc": "190 HP / 385 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "534 km WLTP"
+        },
+        {
+          "label": "EQB 300 4MATIC 228 HP",
+          "fuel": "Elektrikli",
+          "motor": "66.5 kWh Çift Motor AWD",
+          "guc": "228 HP / 390 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "423 km WLTP"
+        },
+        {
+          "label": "EQB 350 4MATIC 292 HP",
+          "fuel": "Elektrikli",
+          "motor": "66.5 kWh Çift Motor AWD",
+          "guc": "292 HP / 520 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "423 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "70.5 kWh Batarya FWD",
+        "guc": "190 HP / 385 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "534 km WLTP"
+      },
+      "pros": [
+        "495 L bagaj ve opsiyonel 7 kişilik koltuk (5 koltukta çok ferah)",
+        "EQB 250+ ile 534 km WLTP menzil",
+        "Yüksek tavanlı ferah kabin"
+      ],
+      "chronics": [
+        "100 kW DC maksimum şarj hızı",
+        "Otoyolda 120+ km/s hızlarda köşeli gövde nedeniyle artan tüketim",
+        "7 koltuk açıkken bagajın çok küçülmesi"
+      ],
+      "advice": "Kalabalık aileler için EQA yerine kesinlikle EQB 250+ çok daha pratiktir."
+    },
+    {
+      "id": "mercedes-eqe",
+      "brand": "Mercedes-Benz",
+      "model": "EQE (Sedan & SUV Elektrikli)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2022 – Güncel",
+      "summary": "Aerodinamik damla silüeti, sessizliği ve uzun menziliyle elektrikli E-Serisi.",
+      "image": "assets/images/cars/mercedes-eqe.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "EQE 300 245 HP",
+          "fuel": "Elektrikli",
+          "motor": "89 kWh Batarya RWD",
+          "guc": "245 HP / 550 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "613 km WLTP"
+        },
+        {
+          "label": "EQE 350+ 292 HP",
+          "fuel": "Elektrikli",
+          "motor": "90.6 kWh Batarya RWD",
+          "guc": "292 HP / 565 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "660 km WLTP"
+        },
+        {
+          "label": "EQE 500 4MATIC 408 HP",
+          "fuel": "Elektrikli",
+          "motor": "90.6 kWh Çift Motor AWD",
+          "guc": "408 HP / 858 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "590 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "89 kWh Batarya RWD",
+        "guc": "245 HP / 550 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "613 km WLTP"
+      },
+      "pros": [
+        "600 km+ WLTP menzil ve 170 kW DC hızlı şarj",
+        "Olağanüstü kabin sessizliği ve opsiyonel Hyperscreen",
+        "10 derece arka aks yönlendirme ile dar dönüş çapı"
+      ],
+      "chronics": [
+        "430 L bagaj kapağı açıklığının klasik sedan tipinde olması",
+        "400V mimarisi nedeniyle 800V rakiplere göre biraz daha uzun şarj",
+        "Alçak tavan çizgisi"
+      ],
+      "advice": "Menzil ve verimlilik açısından EQE 300 veya 350+ Türkiye'de çok dengeli elektrikli sedanlardır."
+    },
+    {
+      "id": "mercedes-eqs",
+      "brand": "Mercedes-Benz",
+      "model": "EQS (Elektrikli Amiral Gemisi)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2021 – Güncel",
+      "summary": "0.20 Cd sürtünme katsayısı ve 700 km+ menziliyle elektrikli lüksün zirvesi.",
+      "image": "assets/images/cars/mercedes-eqs.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "EQS 450+ 333/360 HP",
+          "fuel": "Elektrikli",
+          "motor": "108.4 kWh Batarya RWD",
+          "guc": "333 – 360 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "770 km WLTP"
+        },
+        {
+          "label": "EQS 580 4MATIC 523 HP",
+          "fuel": "Elektrikli",
+          "motor": "108.4 kWh Çift Motor AWD",
+          "guc": "523 HP / 855 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "676 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "108.4 kWh Batarya RWD",
+        "guc": "333 – 360 HP",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "770 km WLTP"
+      },
+      "pros": [
+        "108.4 kWh batarya ile 700 km üzeri gerçekçi uzun yol menzili",
+        "Liftback bagaj kapağı sayesinde 610 L pratik bagaj",
+        "MBUX Hyperscreen ve AIRMATIC konforu"
+      ],
+      "chronics": [
+        "Yüksek ikinci el değer kaybı",
+        "Uzun dingil mesafesi nedeniyle şehir içi park zorluğu",
+        "S-Serisi'ne göre daha yatık arka koltuk oturma pozisyonu"
+      ],
+      "advice": "Uzun yol elektrikli lüks arayanlar için EQS 450+ menzil kralıdır."
+    },
+    {
+      "id": "audi-a1",
+      "brand": "Audi",
+      "model": "A1 Sportback (GB)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2019 – Güncel",
+      "summary": "Keskin hatları ve sanal kokpitiyle Audi'nin kompakt şehir içi modeli.",
+      "image": "assets/images/cars/audi-a1.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "25 TFSI 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TFSI 3 Silindir",
+          "guc": "95 HP / 175 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "30 TFSI 110/116 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TFSI Turbo",
+          "guc": "110 – 116 HP / 200 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "35 TFSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TFSI Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "5.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TFSI 3 Silindir",
+        "guc": "95 HP / 175 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "5.3 L / 100 km"
+      },
+      "pros": [
+        "Kompakt boyutlara rağmen 335 L bagaj ve dijital gösterge",
+        "30 ve 35 TFSI ile çok seri şehir içi performans",
+        "Keskin ve sportif tasarım"
+      ],
+      "chronics": [
+        "Polo/Ibiza ile aynı platformda olmasına rağmen sert plastik kapı içleri",
+        "Yüksek satış fiyatı (A3'e yakın)",
+        "DQ200 S-Tronic trafik hassasiyeti"
+      ],
+      "advice": "Şehir içi şık bir ikinci araç olarak 30 TFSI S-Tronic idealdir."
+    },
+    {
+      "id": "audi-a3",
+      "brand": "Audi",
+      "model": "A3 (8V / 8Y Sportback & Sedan)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2016 – Güncel",
+      "summary": "Minimalist iç tasarım, sağlam montaj kalitesi ve net sürüş hissi.",
+      "image": "assets/images/cars/audi-a3.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "30 TFSI 110 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TFSI Turbo",
+          "guc": "110 HP / 200 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "35 TFSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TFSI Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "30 TDI 116 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Dizel",
+          "guc": "116 HP / 250 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "4.4 L / 100 km"
+        },
+        {
+          "label": "35 TDI 150 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Dizel",
+          "guc": "150 HP / 360 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "4.7 L / 100 km"
+        },
+        {
+          "label": "S3 Quattro 310/333 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 TFSI Quattro",
+          "guc": "310 – 333 HP",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "8.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TFSI Turbo",
+        "guc": "110 HP / 200 Nm",
+        "sanziman": "7 İleri S-Tronic",
+        "tuketim": "5.3 L / 100 km"
+      },
+      "pros": [
+        "Sınıfının en kaliteli düğme/malzeme hissi",
+        "Sessiz kabin yalıtımı ve yüksek hız stabilitesi",
+        "Hem Sedan hem Sportback gövde seçeneği"
+      ],
+      "chronics": [
+        "7 ileri kuru kavrama S-Tronic (DQ200) mekatronik ve kavrama aşınması",
+        "Su devirdaim pompası sızıntıları",
+        "8V kasada geri görüş kamerası kablo temassızlığı"
+      ],
+      "advice": "Premium C sınıfında trim sesi en az olan araçlardandır; 35 TFSI (150 HP) en ideal motordur."
+    },
+    {
+      "id": "audi-a4",
+      "brand": "Audi",
+      "model": "A4 (B9 Sedan & Avant)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2016 – Güncel",
+      "summary": "Islak kavrama S-Tronic ve Quattro seçeneğiyle sessiz ve sağlam D-Sedan/Station.",
+      "image": "assets/images/cars/audi-a4.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "35 TFSI 150 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI Mild Hybrid",
+          "guc": "150 HP / 270 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "6.6 L / 100 km"
+        },
+        {
+          "label": "40 TFSI 204 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI Mild Hybrid",
+          "guc": "204 HP / 320 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "6.9 L / 100 km"
+        },
+        {
+          "label": "40 TDI 190/204 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Dizel",
+          "guc": "190 – 204 HP / 400 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "5.1 L / 100 km"
+        },
+        {
+          "label": "45 TFSI Quattro 265 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI Quattro",
+          "guc": "265 HP / 370 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "7.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 TFSI Mild Hybrid",
+        "guc": "150 HP / 270 Nm",
+        "sanziman": "7 İleri Islak S-Tronic",
+        "tuketim": "6.6 L / 100 km"
+      },
+      "pros": [
+        "Islak kavrama DL382 S-Tronic şanzımanın yüksek tork dayanıklılığı",
+        "Quattro dört çeker ile kusursuz yol tutuşu",
+        "Sınıfının en sessiz kabinlerinden biri"
+      ],
+      "chronics": [
+        "AdBlue pompa/ısıtıcı ve NOx sensörü arızaları",
+        "Yüksek kilometrede çift kütleli volan sesi",
+        "Yetkili servis parça maliyetleri"
+      ],
+      "advice": "60.000 km'de bir S-Tronic yağı değişmiş 40 TDI Quattro veya 40 TFSI çok uzun ömürlüdür."
+    },
+    {
+      "id": "audi-a5",
+      "brand": "Audi",
+      "model": "A5 (Sportback & Coupe)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2017 – Güncel",
+      "summary": "Çerçevesiz kapıları ve liftback bagajıyla zarafet ile işlevselliği birleştirir.",
+      "image": "assets/images/cars/audi-a5.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "40 TFSI 204 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI Mild Hybrid",
+          "guc": "204 HP / 320 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "7.0 L / 100 km"
+        },
+        {
+          "label": "40 TDI 190/204 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Quattro",
+          "guc": "190 – 204 HP / 400 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "45 TFSI Quattro 265 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI Quattro",
+          "guc": "265 HP / 370 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "7.8 L / 100 km"
+        },
+        {
+          "label": "S5 3.0 TDI/TFSI 341–354 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 V6 Turbo",
+          "guc": "341 – 354 HP",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "7.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 TFSI Mild Hybrid",
+        "guc": "204 HP / 320 Nm",
+        "sanziman": "7 İleri Islak S-Tronic",
+        "tuketim": "7.0 L / 100 km"
+      },
+      "pros": [
+        "Sportback gövdede 465 L pratik liftback bagaj ve çerçevesiz kapılar",
+        "Islak kavrama DL382 S-Tronic sağlamlığı",
+        "Yüksek ikinci el prestiji ve şık tasarım"
+      ],
+      "chronics": [
+        "Alçak tavan çizgisi nedeniyle arka baş mesafesinin A4'ten dar olması",
+        "AdBlue ve NOx sensörü arızaları",
+        "Büyük jantlarda sert darbe hissi"
+      ],
+      "advice": "4 kapılı coupe estetiği ve geniş bagajı bir arada isteyenler için A5 Sportback rakipsizdir."
+    },
+    {
+      "id": "audi-a6",
+      "brand": "Audi",
+      "model": "A6 (C8 Sedan & Avant)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2018 – Güncel",
+      "summary": "Çift dokunmatik MMI ekranı, Quattro sürüşü ve sessizliğiyle üst düzey E-Sedan.",
+      "image": "assets/images/cars/audi-a6.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "40 TDI 204 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Mild Hybrid",
+          "guc": "204 HP / 400 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "5.4 L / 100 km"
+        },
+        {
+          "label": "45 TFSI Quattro 265 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI Mild Hybrid",
+          "guc": "265 HP / 370 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "7.8 L / 100 km"
+        },
+        {
+          "label": "50 TDI Quattro 286 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 V6 TDI",
+          "guc": "286 HP / 620 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "6.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 TDI Mild Hybrid",
+        "guc": "204 HP / 400 Nm",
+        "sanziman": "7 İleri Islak S-Tronic",
+        "tuketim": "5.4 L / 100 km"
+      },
+      "pros": [
+        "Üstün otoyol sessizliği ve Matrix LED aydınlatma kalitesi",
+        "40 TDI ve 45 TFSI'da yüksek verimlilik",
+        "530 L geniş bagaj ve ferah arka koltuklar"
+      ],
+      "chronics": [
+        "Çift dokunmatik klima ekranının parmak izi tutması ve alışma süresi",
+        "48V Mild Hybrid alternatör/marş jeneratörü (BSG) arızaları",
+        "Yüksek bakım maliyeti"
+      ],
+      "advice": "48V BSG alternatör aksiyonu yetkili serviste kontrol edilmiş 40 TDI veya 45 TFSI Quattro harikadır."
+    },
+    {
+      "id": "audi-a7",
+      "brand": "Audi",
+      "model": "A7 Sportback (4K)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2018 – Güncel",
+      "summary": "535 L liftback bagajlı, arkadan boydan boya LED imzalı lüks Gran Turismo.",
+      "image": "assets/images/cars/audi-a7.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "40 TDI 204 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Mild Hybrid",
+          "guc": "204 HP / 400 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "45 TFSI Quattro 265 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI Mild Hybrid",
+          "guc": "265 HP / 370 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "8.0 L / 100 km"
+        },
+        {
+          "label": "50 TDI Quattro 286 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 V6 TDI",
+          "guc": "286 HP / 620 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "55 TFSI Quattro 340 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 V6 TFSI",
+          "guc": "340 HP / 500 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "8.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 TDI Mild Hybrid",
+        "guc": "204 HP / 400 Nm",
+        "sanziman": "7 İleri Islak S-Tronic",
+        "tuketim": "5.5 L / 100 km"
+      },
+      "pros": [
+        "Çerçevesiz kapılar, açılır arka spoiler ve 535 L dev bagaj",
+        "A6'dan daha sportif ve özel tasarım",
+        "3.0 V6 motorlarda üstün uzun yol performansı"
+      ],
+      "chronics": [
+        "48V Mild Hybrid alternatör (BSG) hassasiyeti",
+        "Arka tavan eğimi nedeniyle uzun boylular için sınırlı baş mesafesi",
+        "Yüksek parça ve kasko giderleri"
+      ],
+      "advice": "Hem spor coupe görünümü hem 535 L bagaj pratikliği arayanlar için 50 TDI Quattro mükemmeldir."
+    },
+    {
+      "id": "audi-a8",
+      "brand": "Audi",
+      "model": "A8 (D5 / L)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2018 – Güncel",
+      "summary": "Standart Quattro, alüminyum uzay kafes şasi ve öngörülü havalı süspansiyonla amiral gemisi.",
+      "image": "assets/images/cars/audi-a8.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "50 TDI Quattro 286 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 V6 TDI",
+          "guc": "286 HP / 600 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "6.9 L / 100 km"
+        },
+        {
+          "label": "55 TFSI Quattro 340 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 V6 TFSI",
+          "guc": "340 HP / 500 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "9.1 L / 100 km"
+        },
+        {
+          "label": "60 TFSI e Hybrid 462 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 V6 + Elektrik PHEV",
+          "guc": "462 HP / 700 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "3.0 L (PHEV)"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 V6 TDI",
+        "guc": "286 HP / 600 Nm",
+        "sanziman": "8 İleri Tiptronic",
+        "tuketim": "6.9 L / 100 km"
+      },
+      "pros": [
+        "Standart havalı süspansiyon ve Quattro dört çeker",
+        "Arka aks yönlendirme ile şaşırtıcı manevra kabiliyeti",
+        "Üst düzey kabin işçiliği ve sessizlik"
+      ],
+      "chronics": [
+        "S-Serisi'ne göre ikinci el değer kaybının biraz daha hızlı olması",
+        "48V Mild Hybrid sistem hassasiyeti",
+        "Yüksek servis maliyetleri"
+      ],
+      "advice": "Long (L) şasi 50 TDI Quattro makam ve uzun yol konforunda çok dengelidir."
+    },
+    {
+      "id": "audi-q2",
+      "brand": "Audi",
+      "model": "Q2",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "Kompakt boyutları, yüksek işçilik kalitesi ve çevik sürüşüyle premium B-SUV.",
+      "image": "assets/images/cars/audi-q2.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "30 TFSI 110/116 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TFSI Turbo",
+          "guc": "110 – 116 HP",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "35 TFSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TFSI Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "6.1 L / 100 km"
+        },
+        {
+          "label": "30 TDI 116 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 TDI Dizel",
+          "guc": "116 HP / 250 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "4.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TFSI Turbo",
+        "guc": "110 – 116 HP",
+        "sanziman": "7 İleri S-Tronic",
+        "tuketim": "5.6 L / 100 km"
+      },
+      "pros": [
+        "Kompakt ölçülerle çok kolay şehir içi park",
+        "Sınıfına göre kaliteli iç mekan montajı",
+        "35 TFSI 150 HP ile çok seri hızlanma"
+      ],
+      "chronics": [
+        "Arka diz mesafesi ve 405 L bagajın aileler için sınırlı kalması",
+        "DQ200 kuru kavrama S-Tronic trafik hassasiyeti",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Şehir içi kullanım için 30 TFSI veya 35 TFSI S-Tronic çok pratiktir."
+    },
+    {
+      "id": "audi-q3",
+      "brand": "Audi",
+      "model": "Q3 & Q3 Sportback (F3)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "Şık dış tasarım, kızaklı arka koltuk ve kaliteli kabin sunan premium C-SUV.",
+      "image": "assets/images/cars/audi-q3.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "35 TFSI 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 TFSI Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "35 TDI 150 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Dizel",
+          "guc": "150 HP / 340 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "40 TDI Quattro 193/200 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Quattro",
+          "guc": "193 – 200 HP",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "6.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 TFSI Turbo",
+        "guc": "150 HP / 250 Nm",
+        "sanziman": "7 İleri S-Tronic",
+        "tuketim": "6.8 L / 100 km"
+      },
+      "pros": [
+        "Kızaklı arka koltuklarla 530-675 L arası esnek bagaj",
+        "Yüksek kabin malzeme kalitesi",
+        "Sportback coupe-SUV gövde seçeneği"
+      ],
+      "chronics": [
+        "35 TFSI versiyonda S-Tronic bakım hassasiyeti",
+        "Yüksek donanımlarda artan fiyat",
+        "Şehir içi yakıt tüketimi"
+      ],
+      "advice": "Kabin kalitesi ve pratiklik açısından premium C-SUV sınıfında çok dengelidir."
+    },
+    {
+      "id": "audi-q5",
+      "brand": "Audi",
+      "model": "Q5 & Q5 Sportback (FY)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "Quattro Ultra sistemi ve sessiz kabiniyle dengeli premium D-SUV.",
+      "image": "assets/images/cars/audi-q5.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "40 TDI Quattro 204 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 TDI Mild Hybrid",
+          "guc": "204 HP / 400 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "45 TFSI Quattro 265 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI Mild Hybrid",
+          "guc": "265 HP / 370 Nm",
+          "sanziman": "7 İleri Islak S-Tronic",
+          "tuketim": "8.4 L / 100 km"
+        },
+        {
+          "label": "50 TFSI e Hybrid 299 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 TFSI + Elektrik PHEV",
+          "guc": "299 HP / 450 Nm",
+          "sanziman": "7 İleri S-Tronic",
+          "tuketim": "2.4 L (PHEV)"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 TDI Mild Hybrid",
+        "guc": "204 HP / 400 Nm",
+        "sanziman": "7 İleri Islak S-Tronic",
+        "tuketim": "6.2 L / 100 km"
+      },
+      "pros": [
+        "Çok sessiz ve konforlu uzun yol sürüşü",
+        "Islak kavrama DL382 S-Tronic + Quattro güvenliği",
+        "520 L pratik bagaj ve Sportback seçeneği"
+      ],
+      "chronics": [
+        "AdBlue ve NOx sensörü arızaları",
+        "Tasarımının rakiplerine göre sade kalması",
+        "Yüksek bakım ve lastik giderleri"
+      ],
+      "advice": "Uzun yol yapan aileler için 40 TDI Quattro çok dengeli ve sorunsuzdur."
+    },
+    {
+      "id": "audi-q7",
+      "brand": "Audi",
+      "model": "Q7 (4M)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2016 – Güncel",
+      "summary": "7 kişilik koltuk kapasitesi, havalı süspansiyon ve V6 motorlarıyla lüks büyük SUV.",
+      "image": "assets/images/cars/audi-q7.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "45 TDI Quattro 231 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 V6 TDI",
+          "guc": "231 HP / 500 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "7.8 L / 100 km"
+        },
+        {
+          "label": "50 TDI Quattro 286 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 V6 TDI",
+          "guc": "286 HP / 600 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "8.0 L / 100 km"
+        },
+        {
+          "label": "55 TFSI Quattro 340 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 V6 TFSI",
+          "guc": "340 HP / 500 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "10.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 V6 TDI",
+        "guc": "231 HP / 500 Nm",
+        "sanziman": "8 İleri Tiptronic",
+        "tuketim": "7.8 L / 100 km"
+      },
+      "pros": [
+        "3.0 V6 motorların tüm versiyonlarda standart olması ve ZF8 Tiptronic sağlamlığı",
+        "7 kişilik ferah kabin ve 740 L+ bagaj",
+        "Adaptif havalı süspansiyon konforu"
+      ],
+      "chronics": [
+        "48V Mild Hybrid alternatör (BSG) arızaları",
+        "Yüksek ağırlık nedeniyle fren/lastik masrafları",
+        "Büyük gövde nedeniyle şehir içi park zorluğu"
+      ],
+      "advice": "50 TDI Quattro 286 HP hem çekiş hem tüketim açısından en ideal Q7 versiyonudur."
+    },
+    {
+      "id": "audi-q8",
+      "brand": "Audi",
+      "model": "Q8",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit",
+        "Benzinli"
+      ],
+      "fuelType": "Dizel / Hibrit / Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "Çerçevesiz kapıları ve coupe-SUV duruşuyla Audi'nin en prestijli SUV modeli.",
+      "image": "assets/images/cars/audi-q8.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "50 TDI Quattro 286 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 V6 TDI",
+          "guc": "286 HP / 600 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "8.2 L / 100 km"
+        },
+        {
+          "label": "55 TFSI Quattro 340 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 V6 TFSI",
+          "guc": "340 HP / 500 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "10.4 L / 100 km"
+        },
+        {
+          "label": "SQ8 507 HP",
+          "fuel": "Benzinli",
+          "motor": "4.0 V8 TFSI",
+          "guc": "507 HP / 770 Nm",
+          "sanziman": "8 İleri Tiptronic",
+          "tuketim": "12.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 V6 TDI",
+        "guc": "286 HP / 600 Nm",
+        "sanziman": "8 İleri Tiptronic",
+        "tuketim": "8.2 L / 100 km"
+      },
+      "pros": [
+        "Çok dikkat çekici kaslı tasarım ve çerçevesiz kapılar",
+        "605 L geniş bagaj ve arka aks yönlendirme",
+        "V6 + 8 ileri Tiptronic uyumu"
+      ],
+      "chronics": [
+        "48V BSG alternatör arızaları",
+        "21-22 inç büyük jant lastik maliyetleri",
+        "Yüksek MTV ve sigorta giderleri"
+      ],
+      "advice": "Hem görsel prestij hem uzun yol konforu için 50 TDI Quattro öne çıkar."
+    },
+    {
+      "id": "audi-q4-etron",
+      "brand": "Audi",
+      "model": "Q4 e-tron & Sportback (Elektrikli)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "MEB platformunda geniş iç mekanı ve Audi kalitesini sunan elektrikli C-SUV.",
+      "image": "assets/images/cars/audi-q4-etron.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "40 e-tron 204 HP",
+          "fuel": "Elektrikli",
+          "motor": "77 kWh Batarya RWD",
+          "guc": "204 HP / 310 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "520 km WLTP"
+        },
+        {
+          "label": "45 e-tron 286 HP",
+          "fuel": "Elektrikli",
+          "motor": "77 kWh Yeni Nesil Motor",
+          "guc": "286 HP / 545 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "540 km WLTP"
+        },
+        {
+          "label": "55 e-tron Quattro 340 HP",
+          "fuel": "Elektrikli",
+          "motor": "77 kWh Çift Motor AWD",
+          "guc": "340 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "510 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "77 kWh Batarya RWD",
+        "guc": "204 HP / 310 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "520 km WLTP"
+      },
+      "pros": [
+        "520 L bagaj ve düz zeminli çok ferah arka koltuklar",
+        "2024+ 45 e-tron'da 286 HP güç ve 175 kW hızlı şarj",
+        "Klasik fiziksel klima düğmelerinin korunması"
+      ],
+      "chronics": [
+        "İç mekanda bazı sert plastik yüzeylerin Q3'ün gerisinde hissedilmesi",
+        "Arka frenlerin kampana olması (günlük sürüşte sorun yaratmasa da eleştirilir)",
+        "2024 öncesi 40 e-tron'da ortalama otoyol hızlanması"
+      ],
+      "advice": "2024 sonrası güncellenmiş 286 HP'lik Q4 45 e-tron menzil ve performans açısından çok daha iyidir."
+    },
+    {
+      "id": "audi-etron-gt",
+      "brand": "Audi",
+      "model": "e-tron GT (Elektrikli)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2021 – Güncel",
+      "summary": "Porsche Taycan ile paylaşılan 800V J1 platformunda süper spor elektrikli GT.",
+      "image": "assets/images/cars/audi-etron-gt.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "e-tron GT Quattro 476/530 HP",
+          "fuel": "Elektrikli",
+          "motor": "93.4 kWh 800V Çift Motor",
+          "guc": "476 – 530 HP",
+          "sanziman": "2 İleri Otomatik",
+          "tuketim": "488 km WLTP"
+        },
+        {
+          "label": "RS e-tron GT 598/646 HP",
+          "fuel": "Elektrikli",
+          "motor": "93.4 kWh 800V Çift Motor",
+          "guc": "598 – 646 HP / 830 Nm",
+          "sanziman": "2 İleri Otomatik",
+          "tuketim": "472 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "93.4 kWh 800V Çift Motor",
+        "guc": "476 – 530 HP",
+        "sanziman": "2 İleri Otomatik",
+        "tuketim": "488 km WLTP"
+      },
+      "pros": [
+        "800V mimarisi sayesinde 270 kW ultra hızlı şarj (22 dk %5-80)",
+        "Olağanüstü yol tutuşu ve 2.5-3.3 sn 0-100 km/s ivmelenme",
+        "Konforlu havalı süspansiyon"
+      ],
+      "chronics": [
+        "Alçak sürüş ve geniş gövde nedeniyle kasis/otopark hassasiyeti",
+        "Arka koltuk ve bagaj hacminin (405 L) GT sınıfıyla sınırlı olması",
+        "Yüksek lastik ve kasko maliyetleri"
+      ],
+      "advice": "Hızlı şarj altyapısı ve sürüş keyfi açısından piyasadaki en özel elektrikli sedanlardandır."
+    },
+    {
+      "id": "opel-corsa",
+      "brand": "Opel",
+      "model": "Corsa (F)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2020 – Güncel",
+      "summary": "Alman şasi sertliğini 8 ileri EAT8 otomatik ve elektrikli seçenekle sunar.",
+      "image": "assets/images/cars/opel-corsa.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.2 75 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 Atmosferik Benzin",
+          "guc": "75 HP / 118 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.4 L / 100 km"
+        },
+        {
+          "label": "1.2 Turbo 100/130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 Turbo Benzin",
+          "guc": "100 – 130 HP",
+          "sanziman": "6 Manuel / 8 EAT8",
+          "tuketim": "5.7 L / 100 km"
+        },
+        {
+          "label": "Corsa-e 136 HP",
+          "fuel": "Elektrikli",
+          "motor": "Elektrikli Motor",
+          "guc": "136 HP / 260 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "15.8 kWh / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Atmosferik Benzin",
+        "guc": "75 HP / 118 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "5.4 L / 100 km"
+      },
+      "pros": [
+        "EAT8 tam otomatik şanzımanla akıcı şehir içi sürüş",
+        "IntelliLux LED Matrix far opsiyonu",
+        "Yüksek hızlarda oturaklı Alman şasi hissi"
+      ],
+      "chronics": [
+        "1.2 Turbo motorda yağ içi triger kayışı aşınma hassasiyeti",
+        "Arka kapı açıklığının ve arka diz mesafesinin dar olması",
+        "Multimedya ekranında nadiren CarPlay kopması"
+      ],
+      "advice": "1.2 Turbo alırken yağ değişimlerinin 10.000 km'de bir onaylı yağla yapıldığından emin olun."
+    },
+    {
+      "id": "opel-astra",
+      "brand": "Opel",
+      "model": "Astra (L)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2022 – Güncel",
+      "summary": "Keskin 'Vizor' ön tasarım ve AGR onaylı ergonomik koltuklarla modern C-Hatchback.",
+      "image": "assets/images/cars/opel-astra.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.2 Turbo 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 Turbo Benzin",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "5.9 L / 100 km"
+        },
+        {
+          "label": "1.5 Dizel 130 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Turbo Benzin",
+        "guc": "130 HP / 230 Nm",
+        "sanziman": "8 İleri EAT8 Tam Otomatik",
+        "tuketim": "5.9 L / 100 km"
+      },
+      "pros": [
+        "AGR onaylı çok rahat ön koltuklar",
+        "EAT8 şanzıman ve Pure Panel dijital kokpit",
+        "422 L kullanışlı bagaj ve iyi yol tutuş"
+      ],
+      "chronics": [
+        "1.2 Turbo triger kayışı bakım hassasiyeti",
+        "1.5 Dizel eksantrik zinciri (erken seriler)",
+        "Arka süspansiyonun bozuk zeminde sert kalması"
+      ],
+      "advice": "Tasarımı ve AGR koltukları çok başarılıdır; motor bakım geçmişini kontrol ederek alın."
+    },
+    {
+      "id": "opel-mokka",
+      "brand": "Opel",
+      "model": "Mokka (B)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "Dikkat çekici Opel Vizor tasarımı ve kompakt şehir içi B-SUV boyutları.",
+      "image": "assets/images/cars/opel-mokka.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 Turbo 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 Turbo Benzin",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "Mokka-e 136 HP",
+          "fuel": "Elektrikli",
+          "motor": "Elektrikli Motor",
+          "guc": "136 HP / 260 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "16.2 kWh / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Turbo Benzin",
+        "guc": "130 HP / 230 Nm",
+        "sanziman": "8 İleri EAT8 Tam Otomatik",
+        "tuketim": "6.0 L / 100 km"
+      },
+      "pros": [
+        "Sportif ve modern dış tasarım",
+        "8 ileri EAT8 tam otomatik şanzıman",
+        "Şehir içinde kolay manevra"
+      ],
+      "chronics": [
+        "350 L bagaj ve dar arka koltuk alanı",
+        "1.2 Turbo yağ içi triger kayışı hassasiyeti",
+        "Sert süspansiyon"
+      ],
+      "advice": "Arka koltuğu sık kullanmayacak sürücüler için şık ve pratik bir şehir B-SUV'udur."
+    },
+    {
+      "id": "honda-jazz",
+      "brand": "Honda",
+      "model": "Jazz / e:HEV (Crosstar)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2020 – Güncel",
+      "summary": "Sihirli arka koltukları (Magic Seats) ve düşük tüketimli e:HEV hibrit sistemiyle çok pratik B-MPV/Hatchback.",
+      "image": "assets/images/cars/honda-jazz.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.3 i-VTEC 102 HP",
+          "fuel": "Benzinli",
+          "motor": "1.3 Atmosferik Benzin",
+          "guc": "102 HP / 123 Nm",
+          "sanziman": "6 Manuel / CVT",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "1.5 e:HEV Hybrid 109/122 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 i-MMD Full Hybrid",
+          "guc": "109 – 122 HP / 253 Nm",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "4.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 Atmosferik Benzin",
+        "guc": "102 HP / 123 Nm",
+        "sanziman": "6 Manuel / CVT",
+        "tuketim": "5.5 L / 100 km"
+      },
+      "pros": [
+        "Yukarı katlanabilen Magic Seats arka koltuklarla sınıf üstü pratiklik",
+        "Şehir içinde 4.0-4.5 L gerçekçi hibrit tüketim",
+        "Çok geniş ön cam görüş açısı ve yüksek Honda sorunsuzluğu"
+      ],
+      "chronics": [
+        "304 L bagajın kağıt üzerinde ortalama kalması",
+        "Tam gazda e-CVT motor sesi",
+        "Fiyatının B sınıfı rakiplerine göre yüksek olması"
+      ],
+      "advice": "Şehir içi pratiklik, görüş açısı ve uzun ömür arayanlar için 1.5 e:HEV Executive/Crosstar mükemmeldir."
+    },
+    {
+      "id": "honda-city",
+      "brand": "Honda",
+      "model": "City",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2021 – Güncel",
+      "summary": "519 L geniş bagajı, sorunsuz atmosferik motoru ve CVT şanzımanıyla ekonomik B-Sedan.",
+      "image": "assets/images/cars/honda-city.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.5 i-VTEC 121 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Atmosferik Benzin",
+          "guc": "121 HP / 145 Nm",
+          "sanziman": "CVT Otomatik",
+          "tuketim": "6.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Atmosferik Benzin",
+        "guc": "121 HP / 145 Nm",
+        "sanziman": "CVT Otomatik",
+        "tuketim": "6.2 L / 100 km"
+      },
+      "pros": [
+        "519 L sınıfının en büyüklerinden biri olan bagaj hacmi",
+        "Turbosuz 1.5 i-VTEC motorun düşük bakım ve yüksek dayanıklılığı",
+        "Geniş arka diz mesafesi"
+      ],
+      "chronics": [
+        "Yüksek hızlarda yol ve rüzgar sesi yalıtımı",
+        "Kabin içinde sert plastik malzemeler",
+        "Sadece tek motor/şanzıman seçeneğiyle sunulması"
+      ],
+      "advice": "Bütçe dostu, masrafsız ve geniş bagajlı otomatik sedan arayanlar için çok sağlamdır."
+    },
+    {
+      "id": "honda-civic",
+      "brand": "Honda",
+      "model": "Civic (FC5 / FE1 / Type R)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2017 – Güncel",
+      "summary": "182 HP gücü, e:HEV hibrit, fabrika LPG ve efsanevi Type R seçenekleriyle performanslı C-Sedan.",
+      "image": "assets/images/cars/honda-civic.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.6 i-VTEC Eco 125 HP",
+          "fuel": "Benzinli",
+          "motor": "1.6 Atmosferik + Fabrika LPG",
+          "guc": "125 HP / 152 Nm",
+          "sanziman": "CVT Otomatik",
+          "tuketim": "6.7 L (LPG ~8.5 L)"
+        },
+        {
+          "label": "1.5 VTEC Turbo 182 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Turbo Benzin (FE1/FC5)",
+          "guc": "182 HP / 240 Nm",
+          "sanziman": "CVT Otomatik",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "2.0 e:HEV Hybrid 184 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 i-MMD Full Hybrid",
+          "guc": "184 HP / 315 Nm",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        },
+        {
+          "label": "Type R 320/329 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 VTEC Turbo (FL5/FK8)",
+          "guc": "320 – 329 HP / 420 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "8.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 Atmosferik + Fabrika LPG",
+        "guc": "125 HP / 152 Nm",
+        "sanziman": "CVT Otomatik",
+        "tuketim": "6.7 L (LPG ~8.5 L)"
+      },
+      "pros": [
+        "1.5 VTEC Turbo 182 HP ile sınıfının en seri sedanlarından",
+        "Çok geniş arka yaşam alanı ve yüksek mekanik güvenilirlik",
+        "Yüksek ikinci el değer koruma"
+      ],
+      "chronics": [
+        "FC5 kasada yüksek hızlarda yol ve lastik sesi yalıtımının zayıf olması",
+        "Fabrikasyon LPG olmayan 1.5 Turbo'da şehir içi yüksek tüketim",
+        "FC5 direksiyon kutusu tıkırtısı (erken seriler)"
+      ],
+      "advice": "Ses yalıtımı ve iç mekan kalitesi için FE1 (2022+) yeni kasa FC5'e göre çok daha iyidir."
+    },
+    {
+      "id": "honda-accord",
+      "brand": "Honda",
+      "model": "Accord (10. / 11. Nesil)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2020 – Güncel",
+      "summary": "Geniş kabini, 570 L bagajı ve sessiz sürüşüyle Honda'nın D segmenti amiral sedanı.",
+      "image": "assets/images/cars/honda-accord.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "1.5 VTEC Turbo 190 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Turbo Benzin",
+          "guc": "190 HP / 260 Nm",
+          "sanziman": "CVT Otomatik",
+          "tuketim": "7.3 L / 100 km"
+        },
+        {
+          "label": "2.0 e:HEV Hybrid 204 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 i-MMD Full Hybrid",
+          "guc": "204 HP / 335 Nm",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "5.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Turbo Benzin",
+        "guc": "190 HP / 260 Nm",
+        "sanziman": "CVT Otomatik",
+        "tuketim": "7.3 L / 100 km"
+      },
+      "pros": [
+        "570 L büyük bagaj ve makam aracı seviyesinde arka diz mesafesi",
+        "190 HP motorla zahmetsiz uzun yol performansı",
+        "Zengin standart güvenlik donanımları"
+      ],
+      "chronics": [
+        "İkinci el bulunurluğunun Passat/Superb kadar yaygın olmaması",
+        "Büyük gövde nedeniyle şehir içi park hassasiyeti",
+        "CVT şanzımanın sportif sürüşte yüksek devirde kalması"
+      ],
+      "advice": "Sorunsuz, geniş ve güçlü bir D segmenti sedan arayanlar için çok başarılıdır."
+    },
+    {
+      "id": "honda-hrv",
+      "brand": "Honda",
+      "model": "HR-V (e:HEV)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2016 – Güncel",
+      "summary": "Magic Seats arka koltukları ve e:HEV hibrit teknolojisiyle şehir içi B/C-SUV.",
+      "image": "assets/images/cars/honda-hrv.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 i-VTEC 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Atmosferik Benzin",
+          "guc": "130 HP / 155 Nm",
+          "sanziman": "6 Manuel / CVT",
+          "tuketim": "6.5 L / 100 km"
+        },
+        {
+          "label": "1.5 e:HEV Hybrid 131 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 i-MMD Full Hybrid",
+          "guc": "131 HP / 253 Nm",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "5.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Atmosferik Benzin",
+        "guc": "130 HP / 155 Nm",
+        "sanziman": "6 Manuel / CVT",
+        "tuketim": "6.5 L / 100 km"
+      },
+      "pros": [
+        "Magic Seats arka koltuklar ve düz zeminli çok geniş arka diz mesafesi",
+        "Şehir içi hibrit kullanımda sessiz ve düşük tüketim",
+        "Sade, kaliteli ve fiziksel düğmeli kokpit"
+      ],
+      "chronics": [
+        "335 L bagaj hacminin (yeni kasada) sınıfının biraz gerisinde kalması",
+        "Tam gazda e-CVT motor sesinin yükselmesi",
+        "131 HP ile otoyol sollamalarının sakin kalması"
+      ],
+      "advice": "Şehir içi odaklı, arka koltuk genişliği yüksek ve sorunsuz bir hibrit SUV'dur."
+    },
+    {
+      "id": "honda-zrv",
+      "brand": "Honda",
+      "model": "ZR-V (e:HEV)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2023 – Güncel",
+      "summary": "Civic e:HEV altyapısı üzerine kurulu, sportif sürüşlü modern C-SUV.",
+      "image": "assets/images/cars/honda-zrv.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "2.0 e:HEV Hybrid 184 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 i-MMD Full Hybrid",
+          "guc": "184 HP / 315 Nm",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 i-MMD Full Hybrid",
+        "guc": "184 HP / 315 Nm",
+        "sanziman": "e-CVT Otomatik",
+        "tuketim": "5.8 L / 100 km"
+      },
+      "pros": [
+        "184 HP güç ve 315 Nm torkla çok seri ve sessiz hibrit sürüş",
+        "SUV formunda Civic'e yakın keskin yol tutuşu",
+        "Yüksek iç mekan kalitesi ve Bose ses sistemi (üst pakette)"
+      ],
+      "chronics": [
+        "380 L bagaj hacminin C-SUV rakiplerinin (Tucson/3008) gerisinde kalması",
+        "2.0 L motor hacmi nedeniyle yüksek ÖTV/MTV vergisi",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Vergi dezavantajı dışında sürüş keyfi ve malzeme kalitesi en yüksek hibrit C-SUV'lardandır."
+    },
+    {
+      "id": "honda-crv",
+      "brand": "Honda",
+      "model": "CR-V (RW / RS)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "Geniş aile kabini, yüksek sorunsuzluk, e:HEV ve Plug-in Hybrid (e:PHEV) seçenekleriyle D-SUV.",
+      "image": "assets/images/cars/honda-crv.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 VTEC Turbo 193 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 Turbo AWD",
+          "guc": "193 HP / 243 Nm",
+          "sanziman": "CVT Otomatik",
+          "tuketim": "8.4 L / 100 km"
+        },
+        {
+          "label": "2.0 e:HEV Hybrid 184 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0L i-MMD Hibrit",
+          "guc": "184 HP / 315 Nm",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "2.0 e:PHEV 184 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 Plug-in Hybrid",
+          "guc": "184 HP / 335 Nm",
+          "sanziman": "e-CVT Otomatik",
+          "tuketim": "1.0 L (82 km EV)"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Turbo AWD",
+        "guc": "193 HP / 243 Nm",
+        "sanziman": "CVT Otomatik",
+        "tuketim": "8.4 L / 100 km"
+      },
+      "pros": [
+        "Çok geniş iç hacim, 587 L+ bagaj ve düz arka zemin",
+        "e:HEV ve e:PHEV hibrit sistemlerin pürüzsüz ve ekonomik sürüşü",
+        "Yüksek mekanik dayanıklılık"
+      ],
+      "chronics": [
+        "1.5 Turbo AWD versiyonda şehir içi 10 L+ yakıt tüketimi",
+        "2.0 L hibritlerde yüksek MTV vergisi",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Şehir içi ve uzun yol karışık kullanımda 2.0 e:HEV Hybrid çok dengelidir."
+    },
+    {
+      "id": "honda-eny1",
+      "brand": "Honda",
+      "model": "e:Ny1 (%100 Elektrikli)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2023 – Güncel",
+      "summary": "HR-V boyutlarında 412 km menzilli Honda'nın tam elektrikli kompakt SUV modeli.",
+      "image": "assets/images/cars/honda-eny1.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "68.8 kWh 204 HP",
+          "fuel": "Elektrikli",
+          "motor": "68.8 kWh Batarya FWD",
+          "guc": "204 HP / 310 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "412 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "68.8 kWh Batarya FWD",
+        "guc": "204 HP / 310 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "412 km WLTP"
+      },
+      "pros": [
+        "15.1 inç büyük dikey multimedya ekranı ve ferah kabin",
+        "204 HP güç ve 412 km WLTP menzil",
+        "Konforlu süspansiyon"
+      ],
+      "chronics": [
+        "78 kW DC hızlı şarj hızının rakiplerinin (130-180 kW) gerisinde kalması",
+        "361 L sınırlı bagaj hacmi",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Evden AC şarjla günlük şehir içi kullanacak Honda severler için konforlu bir elektriklidir."
+    },
+    {
+      "id": "honda-e",
+      "brand": "Honda",
+      "model": "Honda e (%100 Elektrikli)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2020 – 2024",
+      "summary": "Kamera yan aynaları ve retro-fütüristik tasarımıyla ikonik şehir içi elektrikli.",
+      "image": "assets/images/cars/honda-e.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "Advance 136/154 HP",
+          "fuel": "Elektrikli",
+          "motor": "35.5 kWh Batarya RWD",
+          "guc": "136 – 154 HP / 315 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "222 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "35.5 kWh Batarya RWD",
+        "guc": "136 – 154 HP / 315 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "222 km WLTP"
+      },
+      "pros": [
+        "Arkadan itişli çok dar dönüş çapı (4.3 m) ve benzersiz retro tasarım",
+        "Boydan boya 5 ekranlı fütüristik kokpit",
+        "Kamera tabanlı dijital yan aynalar"
+      ],
+      "chronics": [
+        "35.5 kWh batarya ile 222 km WLTP kısa menzil",
+        "171 L çok küçük bagaj hacmi",
+        "Sadece şehir içi kullanıma uygun olması"
+      ],
+      "advice": "Koleksiyonluk tasarıma sahip tam bir şehir içi ikinci araçtır."
+    },
+    {
+      "id": "dacia-sandero",
+      "brand": "Dacia",
+      "model": "Sandero Stepway",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "Uygun bütçeyle yerden yüksek, ekonomik ve pratik B-Crossover.",
+      "image": "assets/images/cars/dacia-sandero.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 TCe 90 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TCe Turbo",
+          "guc": "90 HP / 142 Nm",
+          "sanziman": "X-Tronic CVT",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "1.0 Eco-G 100 HP (LPG)",
+          "fuel": "Benzinli",
+          "motor": "1.0 Turbo + Fabrika LPG",
+          "guc": "100 HP / 170 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "5.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TCe Turbo",
+        "guc": "90 HP / 142 Nm",
+        "sanziman": "X-Tronic CVT",
+        "tuketim": "6.0 L / 100 km"
+      },
+      "pros": [
+        "En ulaşılabilir sıfır/ikinci el yerden yüksek otomobil",
+        "Fabrika çıkışlı Eco-G LPG ile çok düşük yakıt maliyeti",
+        "Yüksek alt açıklık sayesinde bozuk yol dayanıklılığı"
+      ],
+      "chronics": [
+        "Kabin içi sert plastik malzemeler ve rüzgar sesi",
+        "Euro NCAP aktif güvenlik puanının düşük kalması",
+        "X-Tronic'in otoyol sollamalarında sakin kalması"
+      ],
+      "advice": "Ekonomi ve bütçe odaklı kullanımda 1.0 Eco-G veya 1.0 TCe CVT çok mantıklıdır."
+    },
+    {
+      "id": "dacia-duster",
+      "brand": "Dacia",
+      "model": "Duster",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "Gerçek 4x4 arazi kabiliyeti, yüksek alt açıklık ve uygun bakım maliyeti.",
+      "image": "assets/images/cars/dacia-duster.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 Eco-G 100 HP (LPG)",
+          "fuel": "Benzinli",
+          "motor": "1.0 Turbo + LPG",
+          "guc": "100 HP / 170 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.5 L"
+        },
+        {
+          "label": "1.3 TCe 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.3 TCe Turbo",
+          "guc": "150 HP / 250 Nm",
+          "sanziman": "6 İleri EDC Otomatik",
+          "tuketim": "6.6 L / 100 km"
+        },
+        {
+          "label": "1.5 Blue dCi 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Blue dCi 4x4",
+          "guc": "115 HP / 260 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "5.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 Turbo + LPG",
+        "guc": "100 HP / 170 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "6.5 L"
+      },
+      "pros": [
+        "4x4 versiyonlarda sınıfının en gerçekçi arazi kabiliyeti",
+        "Uygun yedek parça ve bozuk yol dayanıklılığı",
+        "1.3 TCe EDC'de güçlü asfalt performansı"
+      ],
+      "chronics": [
+        "Kabin içi sert plastik ve yüksek hızda rüzgar sesi",
+        "Blue dCi AdBlue enjektör/sensör uyarıları",
+        "2024 öncesi güvenlik donanımlarının sınırlı olması"
+      ],
+      "advice": "Arazi ve kış için 1.5 Blue dCi 4x4; asfalt ve otomatik konforu için 1.3 TCe EDC seçin."
+    },
+    {
+      "id": "kia-sportage",
+      "brand": "Kia",
+      "model": "Sportage (NQ5)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2022 – Güncel",
+      "summary": "Kavisli çift ekranı, zengin donanımı ve güçlü hibrit seçenekleriyle modern C-SUV.",
+      "image": "assets/images/cars/kia-sportage.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.6 T-GDI 150/160 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Turbo 48V mHEV",
+          "guc": "150 – 160 HP",
+          "sanziman": "7 İleri DCT",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "1.6 CRDi 136 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 CRDi 48V mHEV",
+          "guc": "136 HP / 320 Nm",
+          "sanziman": "7 İleri DCT",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.6 T-GDI HEV 230 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Turbo Full Hybrid",
+          "guc": "230 HP",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 Turbo 48V mHEV",
+        "guc": "150 – 160 HP",
+        "sanziman": "7 İleri DCT",
+        "tuketim": "6.8 L / 100 km"
+      },
+      "pros": [
+        "Çok şık kavisli dijital ekran ve zengin donanım",
+        "587 L geniş bagaj ve ferah arka koltuklar",
+        "HEV versiyonda tam otomatik şanzıman avantajı"
+      ],
+      "chronics": [
+        "7 ileri kuru kavrama DCT dur-kalk trafikte ısınma",
+        "1.6 CRDi kısa mesafe kullanımda DPF dolması",
+        "Parlak siyah konsol yüzeyinde çizilme"
+      ],
+      "advice": "Tucson ile aynı platformu paylaşır; tasarım ve hibrit donanım açısından çok güçlüdür."
+    },
+    {
+      "id": "volvo-xc60",
+      "brand": "Volvo",
+      "model": "XC60 (SPA)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "İskandinav güvenliği, konforlu koltukları ve şık minimalist kabiniyle premium D-SUV.",
+      "image": "assets/images/cars/volvo-xc60.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "B4 / D4 190/197 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 Dizel Mild Hybrid AWD",
+          "guc": "190 – 197 HP / 420 Nm",
+          "sanziman": "8 İleri Geartronic Tam Oto.",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "B5 / T5 250 HP",
+          "fuel": "Hibrit",
+          "motor": "2.0 Benzin Mild Hybrid AWD",
+          "guc": "250 HP / 350 Nm",
+          "sanziman": "8 İleri Geartronic Tam Oto.",
+          "tuketim": "8.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 Dizel Mild Hybrid AWD",
+        "guc": "190 – 197 HP / 420 Nm",
+        "sanziman": "8 İleri Geartronic Tam Oto.",
+        "tuketim": "6.2 L / 100 km"
+      },
+      "pros": [
+        "Sınıfının en yüksek güvenlik standartları ve ergonomik koltukları",
+        "Sade, huzurlu İskandinav iç mekan tasarımı",
+        "8 ileri Aisin Geartronic tam otomatik şanzıman sağlamlığı"
+      ],
+      "chronics": [
+        "Tüm klima ayarlarının dokunmatik ekrana bağlı olması",
+        "Yüksek yetkili servis bakım maliyetleri",
+        "2018-2020 modellerde Sensus ekranının yavaş açılması"
+      ],
+      "advice": "Güvenlik ve uzun yol konforu önceliğinizse B4/D4 veya B5 AWD mükemmel bir seçimdir."
+    },
+    {
+      "id": "nissan-micra",
+      "brand": "Nissan",
+      "model": "Micra (K14)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2017 – 2023",
+      "summary": "Keskin tasarımı, Bose koltuk hoparlörleri ve ekonomik motorlarıyla B-Hatchback.",
+      "image": "assets/images/cars/nissan-micra.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "0.9 / 1.0 IG-T 90–100 HP",
+          "fuel": "Benzinli",
+          "motor": "0.9 / 1.0 Turbo Benzin",
+          "guc": "90 – 100 HP",
+          "sanziman": "5 Manuel / X-Tronic CVT",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.5 dCi 90 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 dCi Dizel",
+          "guc": "90 HP / 220 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "4.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "0.9 / 1.0 Turbo Benzin",
+        "guc": "90 – 100 HP",
+        "sanziman": "5 Manuel / X-Tronic CVT",
+        "tuketim": "5.6 L / 100 km"
+      },
+      "pros": [
+        "Clio/Corsa rakiplerine göre şık iç mekan ve iyi ses yalıtımı",
+        "1.0 IG-T X-Tronic ile rahat şehir içi sürüş",
+        "Bose Personal ses sistemi opsiyonu"
+      ],
+      "chronics": [
+        "Arka kapı camlarının manuel olması (bazı paketlerde) ve dar arka diz mesafesi",
+        "300 L ortalama bagaj hacmi",
+        "İkinci elde Clio kadar yaygın olmaması"
+      ],
+      "advice": "Şehir içi otomatik arayanlar için 1.0 IG-T X-Tronic çok pratik ve şıktır."
+    },
+    {
+      "id": "nissan-note",
+      "brand": "Nissan",
+      "model": "Note (e-POWER)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2014 – Güncel",
+      "summary": "Yüksek tavanlı ferah kabini ve e-POWER hibrit seçeneğiyle pratik şehir içi MPV.",
+      "image": "assets/images/cars/nissan-note.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.2 Benzinli 80/98 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 Atmosferik / DIG-S",
+          "guc": "80 – 98 HP",
+          "sanziman": "5 Manuel / CVT",
+          "tuketim": "5.5 L / 100 km"
+        },
+        {
+          "label": "1.2 e-POWER 109/116 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 Jeneratör + Elektrik Çekiş",
+          "guc": "109 – 116 HP / 254 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "4.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Atmosferik / DIG-S",
+        "guc": "80 – 98 HP",
+        "sanziman": "5 Manuel / CVT",
+        "tuketim": "5.5 L / 100 km"
+      },
+      "pros": [
+        "Sınıfına göre çok geniş arka diz mesafesi ve 90 derece açılan arka kapılar",
+        "e-POWER ile elektrikli sürüş tepkisi ve düşük şehir içi tüketim",
+        "Kompakt dış boyutlarla kolay park"
+      ],
+      "chronics": [
+        "Kabin içinde sert plastik malzemeler",
+        "1.2 80 HP atmosferik versiyonun otoyolda zayıf kalması",
+        "Yüksek hızlarda rüzgar sesi"
+      ],
+      "advice": "Şehir içi aile kullanımı ve geniş arka alan için çok işlevseldir."
+    },
+    {
+      "id": "nissan-juke",
+      "brand": "Nissan",
+      "model": "Juke (F16)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Hibrit / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "Özgün crossover tasarımı, 422 L büyüyen bagajı ve hibrit seçeneğiyle B-SUV.",
+      "image": "assets/images/cars/nissan-juke.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 DIG-T 114/117 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 Turbo Benzin",
+          "guc": "114 – 117 HP / 200 Nm",
+          "sanziman": "6 Manuel / 7 DCT",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "1.6 Hybrid 143 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Benzin + Elektrik Full Hybrid",
+          "guc": "143 HP",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "5.0 L / 100 km"
+        },
+        {
+          "label": "1.5 dCi 110 HP (F15)",
+          "fuel": "Dizel",
+          "motor": "1.5 dCi Dizel",
+          "guc": "110 HP / 260 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 Turbo Benzin",
+        "guc": "114 – 117 HP / 200 Nm",
+        "sanziman": "6 Manuel / 7 DCT",
+        "tuketim": "6.0 L / 100 km"
+      },
+      "pros": [
+        "F16 yeni kasada 422 L'ye çıkan bagaj ve belirgin artan arka diz mesafesi",
+        "Kaliteli Bose koltuk başlığı hoparlörleri ve şık iç mekan",
+        "1.6 Hybrid ile düşük şehir içi tüketim"
+      ],
+      "chronics": [
+        "7 DCT şanzımanda dur-kalk trafikte hafif tereddüt",
+        "Kalın C sütunu nedeniyle çapraz arka görüşün kısıtlı olması",
+        "1.0 motorun tam yüklü yokuşlarda devir istemesi"
+      ],
+      "advice": "F15 yerine kesinlikle çok daha geniş ve modern olan F16 (2020+) kasayı tercih edin."
+    },
+    {
+      "id": "nissan-qashqai",
+      "brand": "Nissan",
+      "model": "Qashqai (J11 / J12)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Hibrit / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2014 – Güncel",
+      "summary": "C-SUV sınıfının öncüsü; benzinli, dizel ve jeneratörlü e-POWER elektrikli sürüş seçenekleriyle.",
+      "image": "assets/images/cars/nissan-qashqai.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "1.2 DIG-T 115 HP (J11)",
+          "fuel": "Benzinli",
+          "motor": "1.2 Turbo Benzin",
+          "guc": "115 HP / 190 Nm",
+          "sanziman": "6 Manuel / X-Tronic CVT",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "1.3 DIG-T 140/158 HP",
+          "fuel": "Hibrit",
+          "motor": "1.3 Turbo / Mild Hybrid",
+          "guc": "140 – 158 HP / 270 Nm",
+          "sanziman": "6 Manuel / 7 DCT / X-Tronic",
+          "tuketim": "6.5 L / 100 km"
+        },
+        {
+          "label": "1.5 dCi / Blue dCi 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 dCi Dizel",
+          "guc": "115 HP / 260 Nm",
+          "sanziman": "6 Manuel / 7 DCT",
+          "tuketim": "4.5 L / 100 km"
+        },
+        {
+          "label": "1.6 dCi 130 HP (J11)",
+          "fuel": "Dizel",
+          "motor": "1.6 dCi Dizel (4x2/4x4)",
+          "guc": "130 HP / 320 Nm",
+          "sanziman": "X-Tronic CVT / Manuel",
+          "tuketim": "5.0 L / 100 km"
+        },
+        {
+          "label": "1.5 e-POWER 190 HP (J12)",
+          "fuel": "Hibrit",
+          "motor": "1.5 Benzin Jeneratör + Elektrik Çekiş",
+          "guc": "190 HP / 330 Nm",
+          "sanziman": "Tek Oranlı Elektrikli",
+          "tuketim": "5.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Turbo Benzin",
+        "guc": "115 HP / 190 Nm",
+        "sanziman": "6 Manuel / X-Tronic CVT",
+        "tuketim": "6.4 L / 100 km"
+      },
+      "pros": [
+        "e-POWER sisteminde şarja takmadan %100 elektrikli sürüş tepkisi",
+        "J12'de 90 derece açılan arka kapılar ve konforlu kabin",
+        "Çok güçlü ikinci el tanınırlığı"
+      ],
+      "chronics": [
+        "J11 1.2 DIG-T motorlarda yağ eksiltme ve zincir hassasiyeti",
+        "e-POWER otoyolda 120+ km/s hızlarda tüketimin artması",
+        "J11 1.6 dCi X-Tronic şanzıman bakım hassasiyeti"
+      ],
+      "advice": "J11'de 1.5 dCi veya 1.3 DIG-T; J12'de ise e-POWER 190 HP en başarılı seçeneklerdir."
+    },
+    {
+      "id": "nissan-xtrail",
+      "brand": "Nissan",
+      "model": "X-Trail (T32 / T33)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2015 – Güncel",
+      "summary": "7 kişilik koltuk opsiyonu, e-4ORCE dört çeker ve e-POWER teknolojisiyle aile D-SUV'u.",
+      "image": "assets/images/cars/nissan-xtrail.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.3 DIG-T 160 HP (T32)",
+          "fuel": "Benzinli",
+          "motor": "1.3 Turbo Benzin",
+          "guc": "160 HP / 270 Nm",
+          "sanziman": "7 İleri DCT",
+          "tuketim": "7.1 L / 100 km"
+        },
+        {
+          "label": "1.6 / 1.7 dCi 130–150 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 / 1.7 dCi Dizel",
+          "guc": "130 – 150 HP",
+          "sanziman": "X-Tronic CVT / Manuel",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.5 e-POWER 204 HP (T33)",
+          "fuel": "Hibrit",
+          "motor": "1.5 Jeneratör + Elektrik FWD",
+          "guc": "204 HP / 330 Nm",
+          "sanziman": "Tek Oranlı Elektrikli",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.5 e-POWER e-4ORCE 213 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 Jeneratör + Çift Elektrik AWD",
+          "guc": "213 HP / 525 Nm",
+          "sanziman": "Tek Oranlı 4x4",
+          "tuketim": "6.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 Turbo Benzin",
+        "guc": "160 HP / 270 Nm",
+        "sanziman": "7 İleri DCT",
+        "tuketim": "7.1 L / 100 km"
+      },
+      "pros": [
+        "5 veya 7 koltuk opsiyonu ve 585 L geniş aile bagajı",
+        "T33 e-4ORCE'ta 525 Nm torkla çok akıcı ve sessiz 4x4 sürüş",
+        "Geniş arka yaşam alanı ve kızaklı koltuklar"
+      ],
+      "chronics": [
+        "T32 1.6 dCi X-Tronic şanzıman hassasiyeti",
+        "T33 e-POWER'da 120+ km/s otoyol hızlarında yükselen yakıt tüketimi",
+        "3. sıra koltukların yetişkinler için dar olması"
+      ],
+      "advice": "T33 e-POWER e-4ORCE hem sessizlik hem 4x4 kış güvenliği açısından çok başarılıdır."
+    },
+    {
+      "id": "nissan-ariya",
+      "brand": "Nissan",
+      "model": "Ariya (%100 Elektrikli)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2022 – Güncel",
+      "summary": "Japon minimalist salon tasarımı ve e-4ORCE elektrikli dört çeker sistemiyle D-SUV.",
+      "image": "assets/images/cars/nissan-ariya.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "63 kWh 218 HP",
+          "fuel": "Elektrikli",
+          "motor": "63 kWh Batarya FWD",
+          "guc": "218 HP / 300 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "404 km WLTP"
+        },
+        {
+          "label": "87 kWh 242 HP",
+          "fuel": "Elektrikli",
+          "motor": "87 kWh Batarya FWD",
+          "guc": "242 HP / 300 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "536 km WLTP"
+        },
+        {
+          "label": "87 kWh e-4ORCE 306/394 HP",
+          "fuel": "Elektrikli",
+          "motor": "87 kWh Çift Motor AWD",
+          "guc": "306 – 394 HP / 600 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "515 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "63 kWh Batarya FWD",
+        "guc": "218 HP / 300 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "404 km WLTP"
+      },
+      "pros": [
+        "87 kWh ile 536 km WLTP menzil ve çok düz, ferah zemin",
+        "Ahşap görünümlü dokunmatik konsol ve üst düzey kabin kalitesi",
+        "130 kW stabil şarj eğrisi ve 22 kW AC şarj seçeneği"
+      ],
+      "chronics": [
+        "468 L (e-4ORCE'ta 415 L) bagajın sınıfına göre ortalama kalması",
+        "Ön bagaj (frunk) bulunmaması",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Uzun menzil için 87 kWh 242 HP Advance/Evolve versiyonu çok dengelidir."
+    },
+    {
+      "id": "nissan-leaf",
+      "brand": "Nissan",
+      "model": "Leaf (%100 Elektrikli)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2018 – 2024",
+      "summary": "Dünyanın en yaygın ilk seri elektrikli otomobillerinden; şehir içi e-Pedal konforuyla.",
+      "image": "assets/images/cars/nissan-leaf.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "40 kWh 150 HP",
+          "fuel": "Elektrikli",
+          "motor": "40 kWh Batarya FWD",
+          "guc": "150 HP / 320 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "270 km WLTP"
+        },
+        {
+          "label": "62 kWh e+ 217 HP",
+          "fuel": "Elektrikli",
+          "motor": "62 kWh Batarya FWD",
+          "guc": "217 HP / 340 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "385 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "40 kWh Batarya FWD",
+        "guc": "150 HP / 320 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "270 km WLTP"
+      },
+      "pros": [
+        "435 L geniş hatchback bagajı ve konforlu süspansiyon",
+        "e-Pedal tek pedallı sürüş kolaylığı",
+        "62 kWh e+ versiyonda 217 HP güçlü ivmelenme"
+      ],
+      "chronics": [
+        "Avrupa'da azalan CHAdeMO hızlı şarj soketi (CCS değil)",
+        "Pasif soğutmalı batarya nedeniyle art arda hızlı şarjda (Rapidgate) hız düşüşü",
+        "Eski nesil iç mekan"
+      ],
+      "advice": "Evden AC şarjla günlük şehir içi kullanımlar için uygun fiyatlı elektrikli alternatiftir."
+    },
+    {
+      "id": "nissan-navara",
+      "brand": "Nissan",
+      "model": "Navara (D23 / NP300)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel"
+      ],
+      "fuelType": "Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2016 – 2023",
+      "summary": "5 bağlantılı helezon arka süspansiyonuyla SUV konforuna yaklaşan güçlü 4x4 pick-up.",
+      "image": "assets/images/cars/nissan-navara.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "2.3 dCi 163 HP",
+          "fuel": "Dizel",
+          "motor": "2.3 Turbo Dizel",
+          "guc": "163 HP / 403 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "7.4 L / 100 km"
+        },
+        {
+          "label": "2.3 dCi Twin-Turbo 190 HP",
+          "fuel": "Dizel",
+          "motor": "2.3 Çift Turbo Dizel 4x4",
+          "guc": "190 HP / 450 Nm",
+          "sanziman": "6 Manuel / 7 Oto.",
+          "tuketim": "8.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.3 Turbo Dizel",
+        "guc": "163 HP / 403 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "7.4 L / 100 km"
+      },
+      "pros": [
+        "Helezon yaylı arka aks sayesinde makaslı pick-up'lardan çok daha konforlu sürüş",
+        "3.5 ton çekme kapasitesi ve gerçek 4x4 arazi kilidi",
+        "190 HP Twin-Turbo + 7 ileri tam otomatik uyumu"
+      ],
+      "chronics": [
+        "AdBlue ve DPF sensör arızaları",
+        "Arka koltuk sırtlığının pick-up doğası gereği dik olması",
+        "Şehir içi park ve manevra zorluğu"
+      ],
+      "advice": "Hem iş hem aile için kullanılacaksa 2.3 dCi 190 HP 4x4 7 ileri otomatik öne çıkar."
+    },
+    {
+      "id": "nissan-gtr",
+      "brand": "Nissan",
+      "model": "GT-R (R35)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2009 – 2024",
+      "summary": "El yapımı 3.8 V6 çift turbo motoru ve ATTESA E-TS dört çeker sistemiyle süper spor efsanesi.",
+      "image": "assets/images/cars/nissan-gtr.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "3.8 V6 Twin-Turbo 570 HP",
+          "fuel": "Benzinli",
+          "motor": "3.8 V6 VR38DETT Biturbo",
+          "guc": "570 HP / 637 Nm",
+          "sanziman": "6 İleri Çift Kavrama AWD",
+          "tuketim": "11.8 L / 100 km"
+        },
+        {
+          "label": "NISMO 600 HP",
+          "fuel": "Benzinli",
+          "motor": "3.8 V6 GT3 Turbolu",
+          "guc": "600 HP / 652 Nm",
+          "sanziman": "6 İleri Çift Kavrama AWD",
+          "tuketim": "12.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.8 V6 VR38DETT Biturbo",
+        "guc": "570 HP / 637 Nm",
+        "sanziman": "6 İleri Çift Kavrama AWD",
+        "tuketim": "11.8 L / 100 km"
+      },
+      "pros": [
+        "Her hava koşulunda 2.7 saniyelik 0-100 km/s kalkış performansı",
+        "Her biri tek bir Takumi ustası tarafından el montajlı VR38DETT motor",
+        "Yüksek modifiye ve pist dayanıklılığı"
+      ],
+      "chronics": [
+        "Şanzıman ve diferansiyel yağ bakım maliyetlerinin çok yüksek olması",
+        "Sert sürüş ve kabin içi mekanik şanzıman sesi",
+        "Yüksek vergi, yakıt ve lastik giderleri"
+      ],
+      "advice": "Satın alırken şanzıman kavrama/volan sağlığı ve Launch Control geçmişi mutlaka uzman kontrolünden geçmelidir."
+    },
+    {
+      "id": "togg-t10x",
+      "brand": "Togg & Tesla",
+      "model": "Togg T10X (V1 / V2)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2023 – Güncel",
+      "summary": "Geniş iç mekanı, sessiz sürüşü ve uçtan uca dijital kokpitiyle yerli C-SUV.",
+      "image": "assets/images/cars/togg-t10x.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "V1/V2 Standart Menzil 218 HP",
+          "fuel": "Elektrikli",
+          "motor": "52.4 kWh Batarya RWD",
+          "guc": "218 HP / 350 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "314 km WLTP"
+        },
+        {
+          "label": "V2 Uzun Menzil 218 HP",
+          "fuel": "Elektrikli",
+          "motor": "88.5 kWh Batarya RWD",
+          "guc": "218 HP / 350 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "523 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "52.4 kWh Batarya RWD",
+        "guc": "218 HP / 350 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "314 km WLTP"
+      },
+      "pros": [
+        "523 km WLTP uzun menzil ve 180 kW DC hızlı şarj",
+        "Çok geniş arka diz mesafesi, düz zemin ve sessiz kabin",
+        "Uçtan uca dijital ekran ve OTA yazılım güncellemeleri"
+      ],
+      "chronics": [
+        "Yazılım güncellemeleri öncesi bazı araçlarda ekran donması/sensör uyarısı",
+        "120+ km/s otoyol hızlarında artan enerji tüketimi",
+        "Yetkili servis randevu yoğunluğu"
+      ],
+      "advice": "Sık şehir dışı yapıyorsanız mutlaka 88.5 kWh Uzun Menzil versiyonunu tercih edin."
+    },
+    {
+      "id": "tesla-model-y",
+      "brand": "Togg & Tesla",
+      "model": "Tesla Model Y",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2023 – Güncel",
+      "summary": "Verimlilik, Supercharger ağı ve yazılım olgunluğuyla elektrikli SUV standardı.",
+      "image": "assets/images/cars/tesla-model-y.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "RWD Standart 299 HP",
+          "fuel": "Elektrikli",
+          "motor": "60 kWh LFP Batarya RWD",
+          "guc": "299 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "455 km WLTP"
+        },
+        {
+          "label": "Long Range AWD 514 HP",
+          "fuel": "Elektrikli",
+          "motor": "78 kWh NMC Çift Motor",
+          "guc": "514 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "533 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "60 kWh LFP Batarya RWD",
+        "guc": "299 HP",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "455 km WLTP"
+      },
+      "pros": [
+        "Sınıfının en verimli enerji tüketimi ve gelişmiş ısı pompası",
+        "854 L+ ön (frunk) ve arka toplam bagaj hacmi",
+        "Sorunsuz Supercharger ağı ve akıcı mobil uygulama"
+      ],
+      "chronics": [
+        "Sert süspansiyon karakteri (2024 öncesi serilerde bozuk zeminde hissedilir)",
+        "Tüm kontrollerin tek ekranda toplanması",
+        "Kamera tabanlı Tesla Vision'ın dar parklarda mesafe sapması"
+      ],
+      "advice": "Şehir içi ve günlük kullanım için LFP bataryalı RWD (%100 şarj edilebilir) çok avantajlıdır."
+    }
+  ],
+  "about": {
+    "eyebrow": "OtoRehber Hakkında",
+    "title": "Veriye dayalı, sade ve tarafsız otomobil rehberliği.",
+    "textPrimary": "OtoRehber; benzinli, dizel, hibrit veya elektrikli araç satın almak isteyen, farklı motor ve beygir seçenekleri arasında kararsız kalan ve ikinci el piyasasında kronik sürprizlerle karşılaşmak istemeyen sürücüler için hazırlanmış bağımsız bir bilgi platformudur.",
+    "textSecondary": "Her marka ve model sayfasında yalnızca katalog verilerini değil; aynı aracın farklı motor/şanzıman kombinasyonlarını, gerçek kullanıcı geri bildirimlerini, yetkili ve özel servislerden derlenen kronik arıza noktalarını ve avantaj-dezavantaj dengesini şeffaf biçimde sunarız.",
+    "highlights": [
+      "18+ marka ve 49+ modelde bütün kasa tipleri ve motor/beygir seçenekleri",
+      "Her araç için doğrulanmış Teknik Özellikler, Avantajlar ve Dezavantajlar",
+      "OtoBot asistanı ve üye hesabında favori araç & soru-cevap takibi"
+    ],
+    "ctaLabel": "Bütün Marka & Modelleri Gör",
+    "ctaHref": "#brands",
+    "image": "assets/images/about.jpg",
+    "imageAlt": "Kırmızı dikişli siyah deri direksiyon ve modern dijital kokpit"
+  },
+  "featuredSection": {
+    "eyebrow": "Editör Seçkisi",
+    "title": "Öne Çıkan Rehberler",
+    "subtitle": "Detaylı özeti ve kontrol noktalarını görmek için kartlara tıklayın."
+  },
+  "featured": [
+    {
+      "id": "feat-1",
+      "tag": "Benzin vs. Dizel",
+      "title": "Yıllık Kilometreye Göre Benzinli mi Dizel mi Seçilmeli?",
+      "summary": "Şehir içi kısa mesafe DPF riski, bakım farkları ve yakıt başa baş noktası.",
+      "detailText": "Yılda 15.000 km altında ve çoğunlukla kısa mesafe şehir içi kullanıyorsanız modern turbo benzinli veya hibrit araçlar DPF ve AdBlue riskini ortadan kaldırır. Yılda 20.000 km üzeri uzun yol yapanlar içinse dizel hala güçlü tork ve menzil avantajı sunar.",
+      "image": "assets/images/cars/vw-passat.jpg",
+      "imageAlt": "Uzun yol odaklı dizel ve benzinli sedan"
+    },
+    {
+      "id": "feat-2",
+      "tag": "Elektrikli",
+      "title": "Elektrikli Araç Almadan Önce Bilmeniz Gereken 7 Kriter",
+      "summary": "WLTP vs. gerçek menzil, ısı pompası önemi ve ev tipi AC/DC şarj dengesi.",
+      "detailText": "Katalog menzilleri ile kış aylarındaki gerçek otoyol menzili arasındaki farkı hesaplayın. Batarya kimyası (LFP vs. NMC), rejeneratif frenleme seviyeleri ve şarj ağı uyumluluğu alım kararında belirleyicidir.",
+      "image": "assets/images/cars/tesla-model-y.jpg",
+      "imageAlt": "Elektrikli SUV"
+    },
+    {
+      "id": "feat-3",
+      "tag": "Bakım",
+      "title": "DSG, EDC, EAT8 ve ZF8 Şanzımanların Bakım Farkları",
+      "summary": "Kuru kavrama, ıslak kavrama ve tam otomatik şanzımanlarda dikkat edilmesi gerekenler.",
+      "detailText": "Kuru kavrama DSG ve EDC şanzımanlar yoğun dur-kalk trafikte ısınmaya daha duyarlıdır. Tam otomatik tork konvertörlü ZF8 ve EAT8 şanzımanlar ise düzenli yağ değişimiyle çok yüksek kilometrelere ulaşır.",
+      "image": "assets/images/item-3.jpg",
+      "imageAlt": "Alaşım jant ve kırmızı fren kaliperi detayı"
+    },
+    {
+      "id": "feat-4",
+      "tag": "İkinci El",
+      "title": "İkinci El Ekspertizinde Gözden Kaçmayan Detaylar",
+      "summary": "Boya-değişen dışında şasi, elektronik beyin ve şanzıman testinin önemi.",
+      "detailText": "Sadece dış kaporta raporuna bakmak yeterli değildir. Soğuk motor çalıştırma sesi, şanzıman vites geçişleri ve OBD-II arıza geçmişi mutlaka incelenmelidir.",
+      "image": "assets/images/item-4.jpg",
+      "imageAlt": "LED matrix far ve ön tasarım detayı"
+    }
+  ],
+  "statsSection": {
+    "eyebrow": "Göstergeler",
+    "title": "Ölçülebilir Veri Alanı",
+    "subtitle": "Aşağıdaki sayaçlar, OtoRehber yayın verileriniz oluştukça yalnızca gerçek sayılarla güncellenmek üzere hazırlanmıştır."
+  },
+  "stats": [
+    {
+      "value": 0,
+      "suffix": "+",
+      "label": "Yayınlanan Araç Testi",
+      "note": "Doğrulanmış test sayısı js/data.js üzerinden girilir"
+    },
+    {
+      "value": 0,
+      "suffix": "",
+      "label": "Aktif Rehber Kategorisi",
+      "note": "Yayındaki otomobil rehber başlıkları"
+    },
+    {
+      "value": 0,
+      "suffix": "",
+      "label": "Karşılaştırılan Model",
+      "note": "Teknik veri tablosu eklenen araçlar"
+    },
+    {
+      "value": 0,
+      "suffix": "+",
+      "label": "Kayıtlı Üye",
+      "note": "Gerçek üye sayısı ile güncellenebilir"
+    }
+  ],
+  "gallerySection": {
+    "eyebrow": "Galeri",
+    "title": "Otomobil Detay Seçkisi",
+    "subtitle": "Büyütmek ve görseller arasında gezinmek için herhangi bir kareye tıklayın."
+  },
+  "gallery": [
+    {
+      "src": "assets/images/cars/bmw-3.jpg",
+      "alt": "BMW 3 Serisi Sedan",
+      "caption": "BMW 3 Serisi Sürüş Dinamiği",
+      "size": "tall"
+    },
+    {
+      "src": "assets/images/cars/vw-golf.jpg",
+      "alt": "Volkswagen Golf Hatchback",
+      "caption": "VW Golf Kompakt Referans",
+      "size": "square"
+    },
+    {
+      "src": "assets/images/cars/seat-leon.jpg",
+      "alt": "Seat Leon Hatchback",
+      "caption": "Seat Leon Sportif Çizgiler",
+      "size": "tall"
+    },
+    {
+      "src": "assets/images/cars/skoda-octavia.jpg",
+      "alt": "Skoda Octavia Liftback",
+      "caption": "Skoda Octavia İşlevselliği",
+      "size": "square"
+    },
+    {
+      "src": "assets/images/cars/ford-puma.jpg",
+      "alt": "Ford Puma Crossover",
+      "caption": "Ford Puma & Kuga SUV Serisi",
+      "size": "wide"
+    },
+    {
+      "src": "assets/images/cars/togg-t10x.jpg",
+      "alt": "Togg T10X Elektrikli SUV",
+      "caption": "Togg T10X Elektrikli Tasarım",
+      "size": "square"
+    }
+  ],
+  "faqSection": {
+    "eyebrow": "Sıkça Sorulan Sorular",
+    "title": "Merak Edilenler",
+    "subtitle": "OtoRehber içerikleri, motor seçenekleri ve üyelik hakkında temel bilgiler."
+  },
+  "faq": [
+    {
+      "question": "Aynı aracın farklı motor ve beygir seçeneklerini nasıl görebilirim?",
+      "answer": "Herhangi bir aracın kartına tıkladığınızda açılan pencerenin üst kısmında o modele ait bütün motor ve beygir seçenekleri (ör. 1.0 TSI 110 HP, 1.5 TSI 150 HP, 1.6 TDI 115 HP) buton olarak listelenir. Seçtiğiniz motora göre teknik özellikler anında güncellenir."
+    },
+    {
+      "question": "Kategorilerden girdiğimde ilgili araçları nasıl görebilirim?",
+      "answer": "Kategoriler sayfasından Benzinli, Dizel, Hibrit, Elektrikli veya SUV & Crossover kartına tıkladığınızda otomatik olarak o filtre uygulanmış tüm marka ve modeller açılır."
+    },
+    {
+      "question": "Bir aracı favorilere eklemek için hesap açmak zorunlu mu?",
+      "answer": "Evet. Favori araçlarınızı kaydetmek ve sorduğunuz soruların cevaplarını takip etmek için ücretsiz olarak Kayıt Ol / Giriş Yap yapmanız gerekir."
+    },
+    {
+      "question": "Sorduğum soruların cevaplarını nerede görebilirim?",
+      "answer": "Giriş yaptıktan sonra üst menüdeki Hesabım butonuna tıklayıp 'Sorularım & Cevaplar' sekmesine geçerek sorduğunuz tüm soruları ve cevaplarını hemen altında görebilirsiniz."
+    },
+    {
+      "question": "Tema değiştirme özelliği kullanıcı tercihini hatırlıyor mu?",
+      "answer": "Evet. Sağ üstteki tema butonu Siyah ve Kırmızı temalar arasında geçiş yapar ve tercihinizi localStorage üzerinde saklar."
+    }
+  ],
+  "cta": {
+    "eyebrow": "OtoRehber Topluluğu",
+    "title": "Rehberleri keşfedin veya inceleme talebi gönderin.",
+    "description": "Kararsız kaldığınız iki model arasında kıyaslama istemek, ikinci el ekspertiz sorusu sormak veya yeni bir model ekletmek için bize ulaşabilirsiniz.",
+    "exploreLabel": "Modelleri Keşfet",
+    "exploreHref": "#brands",
+    "contactLabel": "İletişime Geç"
+  },
+  "footer": {
+    "quickLinks": [
+      {
+        "label": "Ana Sayfa",
+        "href": "#hero"
+      },
+      {
+        "label": "Kategoriler",
+        "href": "#categories"
+      },
+      {
+        "label": "Bütün Marka & Modeller",
+        "href": "#brands"
+      },
+      {
+        "label": "OtoRehber Hakkında",
+        "href": "#about"
+      },
+      {
+        "label": "SSS",
+        "href": "#faq"
+      }
+    ],
+    "contact": [
+      {
+        "label": "berat_yazicioglu25@erdogan.edu.tr",
+        "href": "mailto:berat_yazicioglu25@erdogan.edu.tr"
+      },
+      {
+        "label": "+90 (212) 000 00 00",
+        "href": "tel:+902120000000"
+      },
+      {
+        "label": "İstanbul, Türkiye",
+        "href": "#cta"
+      }
+    ],
+    "socials": [
+      {
+        "name": "Instagram",
+        "href": "https://instagram.com",
+        "icon": "instagram"
+      },
+      {
+        "name": "LinkedIn",
+        "href": "https://linkedin.com",
+        "icon": "linkedin"
+      },
+      {
+        "name": "X / Twitter",
+        "href": "https://x.com",
+        "icon": "x"
+      }
+    ]
+  }
+};
