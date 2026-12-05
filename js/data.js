@@ -4031,6 +4031,795 @@ window.SITE_DATA = {
       "advice": "İkinci şehir içi araç olarak veya günlük 50-100 km şehir içi kullanım için harikadır."
     },
     {
+      "id": "fiat-egea-cross",
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "Yerden yükseltilmiş gövde, 440 L bagaj ve ekonomik MultiJet/Hybrid motorlarıyla Türkiye'nin en çok satan Crossover'ı.",
+      "image": "assets/images/cars/fiat-egea-cross.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.4 Fire 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 L Atmosferik 16V",
+          "guc": "95 HP / 127 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "1.3 MultiJet 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet II Turbo Dizel",
+          "guc": "95 HP / 200 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "4.5 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 130 HP DCT",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet II Turbo Dizel",
+          "guc": "130 HP / 320 Nm",
+          "sanziman": "6 İleri DCT Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "1.5 T4 Hybrid 130 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 L Turbo + 48V e-Motor",
+          "guc": "130 HP / 240 Nm",
+          "sanziman": "7 İleri Çift Kavrama Otomatik",
+          "tuketim": "5.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 MultiJet II / 1.5 Hybrid",
+        "guc": "130 HP / 320 Nm",
+        "sanziman": "6 DCT / 7 Otomatik",
+        "tuketim": "4.8 L / 100 km"
+      },
+      "pros": [
+        "Yüksek yerden açıklık (195 mm) ile bozuk yollarda rahatlık",
+        "1.6 MultiJet DCT kombinasyonunun güçlü torku ve ekonomisi",
+        "Yaygın servis ağı ve uygun yedek parça"
+      ],
+      "chronics": [
+        "1.4 Fire atmosferik motorda yağ eksiltme takibi ve yüksek devir ihtiyacı",
+        "Yüksek hızda rüzgar ve yol sesi",
+        "Temel donanımlarda iç mekan plastik kalitesi"
+      ],
+      "advice": "Performans ve otomatik konforu için 1.6 MultiJet 130 HP DCT veya 1.5 T4 Hybrid tercih edilmelidir."
+    },
+    {
+      "id": "fiat-egea-hb",
+      "brand": "Fiat",
+      "model": "Egea Hatchback / SW",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2016 – Güncel",
+      "summary": "Sedan kardeşine göre daha sportif arka tasarım, 440 L (SW'de 550 L) bagaj ve zengin motor seçenekleri.",
+      "image": "assets/images/cars/fiat-egea-hb.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.4 Fire 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 L Atmosferik 16V",
+          "guc": "95 HP / 127 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.6 L / 100 km"
+        },
+        {
+          "label": "1.0 Firefly Turbo 100 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 L 3 Silindir Turbo",
+          "guc": "100 HP / 190 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.7 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 130 HP DCT",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet II Turbo Dizel",
+          "guc": "130 HP / 320 Nm",
+          "sanziman": "6 İleri DCT Otomatik",
+          "tuketim": "4.6 L / 100 km"
+        },
+        {
+          "label": "1.5 T4 Hybrid 130 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 L Turbo + 48V e-Motor",
+          "guc": "130 HP / 240 Nm",
+          "sanziman": "7 İleri Otomatik",
+          "tuketim": "5.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 MultiJet II Turbo Dizel",
+        "guc": "130 HP / 320 Nm",
+        "sanziman": "6 İleri DCT Otomatik",
+        "tuketim": "4.6 L / 100 km"
+      },
+      "pros": [
+        "C-Hatchback sınıfında 440 litrelik lider bagaj hacmi",
+        "Sedan'a göre daha kaliteli yumuşak üst konsol malzemesi",
+        "Sport ve Lounge donanımlarda zengin güvenlik ekipmanları"
+      ],
+      "chronics": [
+        "1.4 Fire'da periyodik yağ seviyesi kontrolü gerekliliği",
+        "DCT şanzımanda yoğun trafikte kavrama ısınması",
+        "İkinci elde Sedan kadar hızlı el değiştirmemesi"
+      ],
+      "advice": "Hem geniş bagaj hem kompakt şehir içi park arayanlar için 1.6 MultiJet DCT çok dengelidir."
+    },
+    {
+      "id": "fiat-linea",
+      "brand": "Fiat",
+      "model": "Linea",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "LPG",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2007 – 2018",
+      "summary": "500 litrelik geniş bagajı, ölümsüz 1.3 MultiJet dizeli ve ekonomik yedek parçasıyla tam bir aile/filo sedanı.",
+      "image": "assets/images/cars/fiat-linea.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.4 Fire 77 HP + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L 8V Atmosferik + LPG",
+          "guc": "77 HP / 115 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "8.0 L LPG / 100 km"
+        },
+        {
+          "label": "1.3 MultiJet 90 / 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet Zincirli Turbo Dizel",
+          "guc": "95 HP / 200 Nm",
+          "sanziman": "5 İleri Manuel / Dualogic",
+          "tuketim": "4.5 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 105 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet Turbo Dizel",
+          "guc": "105 HP / 290 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 L MultiJet Turbo Dizel",
+        "guc": "95 HP / 200 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "4.5 L / 100 km"
+      },
+      "pros": [
+        "1.3 MultiJet motorun 400.000+ km dayanıklılığı ve çok düşük tüketimi",
+        "500 litre bagaj hacmi",
+        "Türkiye'nin her yerinde en ucuz yedek parça"
+      ],
+      "chronics": [
+        "Dualogic yarı otomatik şanzıman robotu ve baskı balata masrafları",
+        "İç mekanda tıkırtılar ve zayıf ses yalıtımı",
+        "Yüksek kilometrede enjektör ve triger zinciri sesi"
+      ],
+      "advice": "İkinci elde kesinlikle manuel şanzımanlı 1.3 MultiJet 95 HP (Yeni Linea / Urban) tercih edin."
+    },
+    {
+      "id": "fiat-punto",
+      "brand": "Fiat",
+      "model": "Punto / Grande Punto / Evo",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "LPG",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2006 – 2018",
+      "summary": "Giugiaro tasarımı, City direksiyon modu ve ekonomik 1.3 MultiJet / 1.4 Fire motorlarıyla sevilen B-Hatchback.",
+      "image": "assets/images/cars/fiat-punto.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.4 Fire 77 HP + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L 8V Atmosferik + LPG",
+          "guc": "77 HP / 115 Nm",
+          "sanziman": "5 İleri Manuel / Dualogic",
+          "tuketim": "7.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.3 MultiJet 75 / 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet Turbo Dizel",
+          "guc": "75 - 95 HP / 200 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "4.2 L / 100 km"
+        },
+        {
+          "label": "1.4 MultiAir 105 / 135 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 L MultiAir Turbo",
+          "guc": "135 HP / 206 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 L MultiJet Turbo Dizel",
+        "guc": "95 HP / 200 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "4.2 L / 100 km"
+      },
+      "pros": [
+        "City modu ile tek parmakla dönen şehir içi elektrikli direksiyon",
+        "1.3 MultiJet ve 1.4 Fire LPG'de çok düşük yakıt gideri",
+        "Evo ve makyajlı kasalarda şık iç konsol"
+      ],
+      "chronics": [
+        "Elektrikli direksiyon açı sensörü (City arızası)",
+        "Dualogic şanzıman basınç tüpü ve robot arızaları",
+        "Blue&Me multimedya modülü ve akü tüketim sorunu"
+      ],
+      "advice": "Şehir içi ekonomi için 1.3 MultiJet Manuel veya 1.4 Fire LPG Manuel modelleri çok mantıklıdır."
+    },
+    {
+      "id": "fiat-panda",
+      "brand": "Fiat",
+      "model": "Panda / Grande Panda",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Hibrit / Elektrikli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2012 – Güncel",
+      "summary": "Ultra kompakt boyutları, yüksek tavanlı ferah kabini ve yeni Grande Panda Electric seçeneğiyle pratik şehir aracı.",
+      "image": "assets/images/cars/fiat-panda.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.2 Fire 69 HP",
+          "fuel": "Benzinli",
+          "motor": "1.2 L 8V Atmosferik",
+          "guc": "69 HP / 102 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.0 Hybrid 70 HP",
+          "fuel": "Hibrit",
+          "motor": "1.0 L FireFly Mild Hybrid",
+          "guc": "70 HP / 92 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "Grande Panda Electric 113 HP",
+          "fuel": "Elektrikli",
+          "motor": "44 kWh LFP Elektrik Motoru",
+          "guc": "113 HP / 122 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "16.8 kWh / 100 km (~320 km)"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Fire / 1.0 Hybrid",
+        "guc": "70 HP / 92 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "4.8 L / 100 km"
+      },
+      "pros": [
+        "3.65 metrelik gövdeyle her dar sokağa sığma kolaylığı",
+        "4x4 Cross versiyonlarında şaşırtıcı kar ve arazi kabiliyeti",
+        "Basit ve sorunsuz mekanik yapı"
+      ],
+      "chronics": [
+        "Otoyolda düşük performans ve yan rüzgardan etkilenme",
+        "225 litrelik küçük bagaj",
+        "Arka koltuk diz mesafesinin sınırlı olması"
+      ],
+      "advice": "Şehir içi günlük işler ve dar sokaklar için 1.2 Fire veya 1.0 Hybrid çok ekonomiktir."
+    },
+    {
+      "id": "fiat-500x",
+      "brand": "Fiat",
+      "model": "500X",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2015 – 2024",
+      "summary": "İtalyan retro tasarımını B-SUV formuna taşıyan; kaliteli iç mekanı ve güçlü MultiJet/FireFly motorlarıyla 500X.",
+      "image": "assets/images/cars/fiat-500x.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 Firefly 120 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 L Turbo 3 Silindir",
+          "guc": "120 HP / 190 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 120 / 130 HP DCT",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet II Turbo Dizel",
+          "guc": "120 HP / 320 Nm",
+          "sanziman": "6 İleri DCT Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        },
+        {
+          "label": "1.5 Hybrid 130 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 L Turbo + 48V e-Motor",
+          "guc": "130 HP / 240 Nm",
+          "sanziman": "7 İleri DCT Otomatik",
+          "tuketim": "5.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 L MultiJet II Turbo Dizel",
+        "guc": "120 HP / 320 Nm",
+        "sanziman": "6 İleri DCT Otomatik",
+        "tuketim": "4.7 L / 100 km"
+      },
+      "pros": [
+        "Egea'ya göre çok daha kaliteli iç mekan malzemeleri ve yalıtım",
+        "Sağlam şasi ve tok yol tutuş",
+        "Cross ve Sport donanımlarda çekici tasarım"
+      ],
+      "chronics": [
+        "350 litrelik bagaj hacminin aileler için küçük kalması",
+        "1.4 MultiAir 140 HP versiyonlarda aktüatör (MultiAir ünitesi) hassasiyeti",
+        "Sert süspansiyon ayarları"
+      ],
+      "advice": "Uzun ömür ve ekonomi için 1.6 MultiJet 120 HP DCT veya 1.5 Hybrid tercih edilmelidir."
+    },
+    {
+      "id": "fiat-500l",
+      "brand": "Fiat",
+      "model": "500L (MPV)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "MPV",
+      "years": "2013 – 2022",
+      "summary": "Geniş cam tavanı, yüksek oturma pozisyonu ve 455 L bagajıyla ferah aile MPV'si.",
+      "image": "assets/images/cars/fiat-500l.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.4 Fire 95 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 L 16V Atmosferik",
+          "guc": "95 HP / 127 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "1.3 MultiJet 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet Turbo Dizel",
+          "guc": "95 HP / 200 Nm",
+          "sanziman": "5 Manuel / Dualogic",
+          "tuketim": "4.4 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 120 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet II Turbo Dizel",
+          "guc": "120 HP / 320 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 L MultiJet II Turbo Dizel",
+        "guc": "120 HP / 320 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "4.6 L / 100 km"
+      },
+      "pros": [
+        "Çok ferah baş ve diz mesafesi, mükemmel görüş açısı",
+        "Kaydırılabilir arka koltuklar ve 455 L bagaj",
+        "1.6 MultiJet'te yüksek çekiş gücü"
+      ],
+      "chronics": [
+        "1.4 Fire motorun ağır gövdede hantal kalması",
+        "Dualogic şanzıman robotu arızaları",
+        "Yüksek gövde nedeniyle virajlarda yatma eğilimi"
+      ],
+      "advice": "Aile kullanımı için 1.6 MultiJet 120 HP manuel veya 1.3 MultiJet manuel en sorunsuzudur."
+    },
+    {
+      "id": "fiat-600",
+      "brand": "Fiat",
+      "model": "600 / 600e",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Hibrit / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2024 – Güncel",
+      "summary": "Yeni nesil Stellantis platformunda yükselen modern B-SUV; 409 km menzilli 600e ve 1.2 Hybrid seçenekleriyle.",
+      "image": "assets/images/cars/fiat-600.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "1.2 Hybrid 100 / 136 HP e-DCT6",
+          "fuel": "Hibrit",
+          "motor": "1.2 L Turbo 48V Mild Hybrid",
+          "guc": "136 HP / 230 Nm",
+          "sanziman": "6 İleri e-DCT Otomatik",
+          "tuketim": "4.9 L / 100 km"
+        },
+        {
+          "label": "600e Elektrikli 156 HP (54 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "Elektrik Motoru (54 kWh Batarya)",
+          "guc": "156 HP / 260 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "15.1 kWh / 100 km (~409 km)"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Hybrid / 54 kWh Elektrik",
+        "guc": "156 HP / 260 Nm",
+        "sanziman": "Otomatik / e-DCT6",
+        "tuketim": "15.1 kWh / 4.9 L"
+      },
+      "pros": [
+        "600e'de 409 km karma (şehir içi 600 km+) menzil ve 100 kW hızlı şarj",
+        "Masajlı sürücü koltuğu ve şık İtalyan iç mekan detayları",
+        "Yeni zincirli 1.2 Hybrid motorun yüksek verimliliği"
+      ],
+      "chronics": [
+        "Arka koltuk diz mesafesinin kompakt kalması",
+        "360 - 385 L arası orta düzey bagaj",
+        "Üst donanımlarda fiyatının C-SUV sınırına yaklaşması"
+      ],
+      "advice": "Şehir içi ve orta mesafe için 600e elektrikli; yakıt esnekliği için 1.2 Hybrid 136 HP e-DCT6 seçin."
+    },
+    {
+      "id": "fiat-doblo",
+      "brand": "Fiat",
+      "model": "Doblo (Combi / E-Doblo)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Dizel / Elektrikli",
+      "isSuv": true,
+      "segment": "MPV / Hafif Ticari",
+      "years": "2010 – Güncel",
+      "summary": "Türkiye'nin efsane aile ve ticari MPV'si; bağımsız arka süspansiyonlu (D3/D4) ve yeni E-Doblo nesilleriyle.",
+      "image": "assets/images/cars/fiat-doblo.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.3 MultiJet 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet II Turbo Dizel",
+          "guc": "95 HP / 200 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "4.9 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 105 / 120 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet II Turbo Dizel",
+          "guc": "120 HP / 320 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "5.2 L / 100 km"
+        },
+        {
+          "label": "1.5 BlueHDi 130 HP EAT8 (Yeni Kasa)",
+          "fuel": "Dizel",
+          "motor": "1.5 L Turbo Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri Tam Otomatik",
+          "tuketim": "5.4 L / 100 km"
+        },
+        {
+          "label": "E-Doblo Elektrikli 136 HP",
+          "fuel": "Elektrikli",
+          "motor": "50 kWh Elektrik Motoru",
+          "guc": "136 HP / 260 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "18.5 kWh / 100 km (~285 km)"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 MultiJet II / 1.5 BlueHDi",
+        "guc": "120 - 130 HP / 320 Nm",
+        "sanziman": "6 Manuel / 8 Otomatik",
+        "tuketim": "5.2 L / 100 km"
+      },
+      "pros": [
+        "790 litreye ulaşan dev bagaj ve çift sürgülü kapı konforu",
+        "Bi-link bağımsız arka süspansiyon (Bursa üretimi D3/D4 kasalar) ile otomobil konforu",
+        "1.6 MultiJet'te ağır yükte bile güçlü çekiş"
+      ],
+      "chronics": [
+        "Şehir içi kısa mesafede DPF ve EGR kurumlanması",
+        "Yüksek gövde nedeniyle rüzgar sesi",
+        "Ticari ruhsatlı araçlarda yıllık muayene ve hız sınırı farkı"
+      ],
+      "advice": "Hem aile hem iş için 1.6 MultiJet 120 HP Premio Plus (D4 kasa) veya yeni kasada 1.5 130 HP EAT8 seçin."
+    },
+    {
+      "id": "fiat-fiorino",
+      "brand": "Fiat",
+      "model": "Fiorino (Combi / Panorama)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Dizel / Benzin / LPG",
+      "isSuv": false,
+      "segment": "MPV / Hafif Ticari",
+      "years": "2008 – 2024",
+      "summary": "Kompakt boyutlarıyla şehir içinde her yere park edebilen, ekonomik 1.3 MultiJet ve 1.4 EKO LPG'li pratik MPV.",
+      "image": "assets/images/cars/fiat-fiorino.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.4 Fire 77 HP EKO (LPG)",
+          "fuel": "LPG",
+          "motor": "1.4 L 8V + Fabrika LPG",
+          "guc": "77 HP / 115 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "8.2 L LPG / 100 km"
+        },
+        {
+          "label": "1.3 MultiJet 75 / 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet Turbo Dizel",
+          "guc": "95 HP / 200 Nm",
+          "sanziman": "5 İleri Manuel / Dualogic",
+          "tuketim": "4.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 L MultiJet Turbo Dizel",
+        "guc": "95 HP / 200 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "4.5 L / 100 km"
+      },
+      "pros": [
+        "3.95 m uzunlukla hatchback kadar kolay park, 356 - 2500 L yükleme",
+        "1.3 MultiJet ve 1.4 EKO LPG ile çok düşük işletme gideri",
+        "Sürgülü arka kapılar sayesinde dar alanlarda iniş-biniş kolaylığı"
+      ],
+      "chronics": [
+        "Arka süspansiyonun bozuk yolda sert vurması",
+        "1.4 EKO versiyonun yüklü halde yokuşta zayıf kalması",
+        "Yüksek hızda kabin içi rüzgar sesi"
+      ],
+      "advice": "Yüklü ve uzun yol kullanımı için kesinlikle 1.3 MultiJet 95 HP manuel seçilmelidir."
+    },
+    {
+      "id": "fiat-albea",
+      "brand": "Fiat",
+      "model": "Albea (Sole)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2002 – 2012",
+      "summary": "Taksi ve aile kullanımında milyon kilometreleri devirmiş, 515 L bagajlı ekonomik Bursa üretimi sedan.",
+      "image": "assets/images/cars/fiat-albea.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.2 16V 80 HP + LPG",
+          "fuel": "LPG",
+          "motor": "1.2 L 16V Fire + LPG",
+          "guc": "80 HP / 114 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "7.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.4 Fire 77 HP + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L 8V Fire + LPG",
+          "guc": "77 HP / 115 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "7.8 L LPG / 100 km"
+        },
+        {
+          "label": "1.3 MultiJet 70 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet Turbo Dizel",
+          "guc": "70 HP / 180 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "4.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 MultiJet / 1.4 Fire + LPG",
+        "guc": "70 - 77 HP / 180 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "4.4 L / 7.8 L LPG"
+      },
+      "pros": [
+        "515 litre büyük sedan bagajı",
+        "Bakım ve parça maliyetlerinin minimum düzeyde olması",
+        "1.3 MultiJet ve 1.4 Fire motorların basit ve dayanıklı yapısı"
+      ],
+      "chronics": [
+        "Taksi çıkması araçlarda aşırı kilometre yorgunluğu",
+        "Sade kabin plastiği ve sınırlı güvenlik donanımı",
+        "Ön takım burç ve amortisör sesleri"
+      ],
+      "advice": "Alırken ticari geçmişi (taksi çıkması) olmamasına dikkat edin; 1.3 MultiJet Sole veya 1.4 Fire Premio idealdir."
+    },
+    {
+      "id": "fiat-palio",
+      "brand": "Fiat",
+      "model": "Palio",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "1998 – 2011",
+      "summary": "Bütçe dostu, pratik şehir içi hatchback; 1.2 16V, 1.4 Fire LPG ve 1.3 MultiJet seçenekleriyle.",
+      "image": "assets/images/cars/fiat-palio.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.2 16V 80 HP + LPG",
+          "fuel": "LPG",
+          "motor": "1.2 L 16V Fire + LPG",
+          "guc": "80 HP / 114 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "7.2 L LPG / 100 km"
+        },
+        {
+          "label": "1.4 Fire 77 HP + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L 8V Fire + LPG",
+          "guc": "77 HP / 115 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "7.6 L LPG / 100 km"
+        },
+        {
+          "label": "1.3 MultiJet 70 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet Turbo Dizel",
+          "guc": "70 HP / 180 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "4.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 Fire + LPG / 1.3 MultiJet",
+        "guc": "77 HP / 115 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "7.6 L LPG / 100 km"
+      },
+      "pros": [
+        "Çok uygun alım ve bakım bütçesi",
+        "Şehir içi manevra ve park kolaylığı",
+        "LPG ile uyumlu Fire motorlar"
+      ],
+      "chronics": [
+        "İç mekan trim sesleri ve yaşa bağlı kaporta paslanmaları",
+        "1.2 8V temel motorların yokuşta zayıf kalması",
+        "Klima performansının sıcak havalarda orta düzeyde olması"
+      ],
+      "advice": "İlk araba veya ekonomik şehir içi için 2006 sonrası Sole kasa 1.4 Fire LPG veya 1.3 MultiJet tercih edin."
+    },
+    {
+      "id": "fiat-bravo",
+      "brand": "Fiat",
+      "model": "Bravo (Type 198)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2007 – 2014",
+      "summary": "İtalyan tasarımı, kaliteli kokpiti ve güçlü 1.4 T-Jet / 1.6 MultiJet motorlarıyla dikkat çeken C-Hatchback.",
+      "image": "assets/images/cars/fiat-bravo.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.4 T-Jet 120 / 150 HP",
+          "fuel": "Benzinli",
+          "motor": "1.4 L T-Jet Turbo",
+          "guc": "120 - 150 HP / 206 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.7 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet 105 / 120 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet Turbo Dizel",
+          "guc": "120 HP / 300 Nm",
+          "sanziman": "6 İleri Manuel / Dualogic",
+          "tuketim": "4.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 L MultiJet / 1.4 T-Jet",
+        "guc": "120 HP / 300 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "4.7 L / 100 km"
+      },
+      "pros": [
+        "Döneminin rakiplerine göre şık İtalyan tasarımı ve 400 L bagaj",
+        "1.4 T-Jet (120/150 HP) motorun yüksek modifiye/performans potansiyeli ve LPG uyumu",
+        "1.6 MultiJet ile güçlü ara hızlanma"
+      ],
+      "chronics": [
+        "Dualogic yarı otomatik şanzıman arızaları",
+        "Çift bölgeli dijital klima klepe (yönlendirme motoru) kırılması",
+        "Arka diz mesafesinin sınıf ortalamasının biraz altında kalması"
+      ],
+      "advice": "Sportif ve sorunsuz sürüş için 6 ileri manuel 1.4 T-Jet veya 1.6 MultiJet Sport Style paketleri çok keyiflidir."
+    },
+    {
       "id": "toyota-corolla",
       "brand": "Toyota",
       "model": "Corolla (E210)",
