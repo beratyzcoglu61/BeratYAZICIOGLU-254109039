@@ -7557,6 +7557,460 @@ window.SITE_DATA = {
       "advice": "Arazi ve kış için 1.5 Blue dCi 4x4; asfalt ve otomatik konforu için 1.3 TCe EDC seçin."
     },
     {
+      "id": "dacia-sandero-hb",
+      "brand": "Dacia",
+      "model": "Sandero (III)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2021 – Güncel",
+      "summary": "CMF-B platformuyla yenilenen, şehir içi ekonomisi ve geniş iç hacmiyle öne çıkan B-Hatchback.",
+      "image": "assets/images/cars/dacia-sandero-hatchback.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 SCe 65 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 Atmosferik 3 Silindir",
+          "guc": "65 HP / 95 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.0 TCe 90 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TCe Turbo",
+          "guc": "90 HP / 160 Nm",
+          "sanziman": "5 İleri Manuel / X-Tronic CVT",
+          "tuketim": "5.4 L / 100 km"
+        },
+        {
+          "label": "1.0 ECO-G 100 HP (LPG)",
+          "fuel": "Benzinli",
+          "motor": "1.0 Turbo + Fabrika LPG",
+          "guc": "100 HP / 170 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "5.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TCe Turbo",
+        "guc": "90 HP / 160 Nm",
+        "sanziman": "5 İleri Manuel / X-Tronic CVT",
+        "tuketim": "5.4 L / 100 km"
+      },
+      "pros": [
+        "Sınıfına göre çok geniş arka diz mesafesi ve 328 L bagaj",
+        "Fabrika çıkışlı ECO-G LPG ile düşük yakıt gideri",
+        "Basit ve ekonomik bakım maliyetleri"
+      ],
+      "chronics": [
+        "1.0 SCe 65 HP versiyonunun yokuş ve uzun yolda yetersiz kalması",
+        "Kabin içi sert plastik trimler ve yol sesi",
+        "Temel donanımlarda arka camların manuel olması"
+      ],
+      "advice": "Şehir dışı da kullanacaksanız atmosferik 65 HP yerine 1.0 TCe 90 HP veya ECO-G 100 HP seçin."
+    },
+    {
+      "id": "dacia-duster-3",
+      "brand": "Dacia",
+      "model": "Yeni Duster (3. Nesil)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2024 – Güncel",
+      "summary": "Tamamen yeni CMF-B platformu, hibrit motorlar ve modern tasarımıyla 3. nesil Duster.",
+      "image": "assets/images/cars/dacia-duster-3.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 ECO-G 100 HP (LPG)",
+          "fuel": "Benzinli",
+          "motor": "1.0 Turbo + Fabrika LPG",
+          "guc": "100 HP / 170 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.2 TCe 130 HP Mild Hybrid 4x4",
+          "fuel": "Hibrit",
+          "motor": "1.2 TCe 48V Mild Hybrid",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "6 İleri Manuel (4x4)",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "1.6 Hybrid 140 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Atmosferik + Çift Elektrik Motoru",
+          "guc": "140 HP / 205 Nm",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "5.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 TCe 48V Mild Hybrid",
+        "guc": "130 HP / 230 Nm",
+        "sanziman": "6 İleri Manuel (4x4)",
+        "tuketim": "6.0 L / 100 km"
+      },
+      "pros": [
+        "217 mm yerden yükseklik (4x4) ile gerçek arazi kabiliyeti",
+        "1.6 Hybrid 140 HP ile şehir içinde %80'e varan elektrikli sürüş",
+        "Önceki nesle göre çok daha modern kokpit ve YouClip pratikliği"
+      ],
+      "chronics": [
+        "Multi-Mode hibrit şanzımanın yüksek devirde vites geçiş gecikmesi",
+        "Dizel seçeneğinin artık sunulmaması",
+        "İç mekanda hala ağırlıklı sert plastik kullanımı"
+      ],
+      "advice": "Otomatik ve şehir içi ekonomi için 1.6 Hybrid 140 HP; arazi ve kış için 1.2 TCe 130 HP 4x4 idealdir."
+    },
+    {
+      "id": "dacia-bigster",
+      "brand": "Dacia",
+      "model": "Bigster",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2025 – Güncel",
+      "summary": "Dacia'nın 4.57 metrelik en büyük C-SUV modeli; 667 L bagaj ve yeni 1.8 Hybrid 155 HP.",
+      "image": "assets/images/cars/dacia-bigster.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 TCe 140 HP Mild Hybrid",
+          "fuel": "Hibrit",
+          "motor": "1.2 TCe 48V Mild Hybrid",
+          "guc": "140 HP / 230 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.2 ECO-G 140 HP (LPG)",
+          "fuel": "Benzinli",
+          "motor": "1.2 Turbo Mild Hybrid + LPG",
+          "guc": "140 HP / 230 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.1 L / 100 km"
+        },
+        {
+          "label": "1.8 Hybrid 155 HP",
+          "fuel": "Hibrit",
+          "motor": "1.8 Atkinson + Çift Elektrik Motoru",
+          "guc": "155 HP / 205 Nm",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "4.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.8 Atkinson + Çift Elektrik Motoru",
+        "guc": "155 HP / 205 Nm",
+        "sanziman": "Multi-Mode Otomatik",
+        "tuketim": "4.7 L / 100 km"
+      },
+      "pros": [
+        "667 litrelik devasa bagaj hacmi ve geniş arka yaşam alanı",
+        "Yeni 1.8 Hybrid 155 HP ile yüksek verimlilik",
+        "Panoramik açılır cam tavan, elektrikli bagaj ve çift bölgeli klima gibi yeni donanımlar"
+      ],
+      "chronics": [
+        "Hibrit dışındaki versiyonlarda otomatik şanzıman seçeneğinin sınırlı olması",
+        "Büyük gövdeye rağmen kabin yalıtımının orta düzeyde kalması",
+        "4x4 versiyonun yalnızca manuel şanzımanla sunulması"
+      ],
+      "advice": "Geniş aileler için C-SUV fiyat/performans lideridir; otomatik isteyenler 1.8 Hybrid 155 HP'yi tercih etmelidir."
+    },
+    {
+      "id": "dacia-jogger",
+      "brand": "Dacia",
+      "model": "Jogger (5 / 7 Kişilik)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2022 – Güncel",
+      "summary": "7 kişiye kadar oturma kapasitesi, 200 mm yerden yüksekliği ve hibrit seçeneğiyle çok yönlü aile aracı.",
+      "image": "assets/images/cars/dacia-jogger.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 TCe 110 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TCe Direkt Enjeksiyon Turbo",
+          "guc": "110 HP / 200 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "5.7 L / 100 km"
+        },
+        {
+          "label": "1.0 ECO-G 100 HP (LPG)",
+          "fuel": "Benzinli",
+          "motor": "1.0 Turbo + Fabrika LPG",
+          "guc": "100 HP / 170 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "1.6 Hybrid 140 HP",
+          "fuel": "Hibrit",
+          "motor": "1.6 Atmosferik + Çift Elektrik Motoru",
+          "guc": "140 HP / 205 Nm",
+          "sanziman": "Multi-Mode Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TCe Direkt Enjeksiyon Turbo",
+        "guc": "110 HP / 200 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "5.7 L / 100 km"
+      },
+      "pros": [
+        "5 koltuklu düzende 708 L'ye varan muazzam bagaj",
+        "Gerçek yetişkinlerin sığabildiği 3. sıra koltuklar",
+        "ECO-G LPG ile 1000+ km karma menzil"
+      ],
+      "chronics": [
+        "Euro NCAP çarpışma testinden 1 yıldız almış olması",
+        "Tam yüklü 7 kişiyle 1.0 motorun yokuşlarda zorlanması",
+        "Arka camlarda sadece kelebek açılım olması"
+      ],
+      "advice": "Kalabalık aileler için en ekonomik 7 kişilik çözümdür; otomatik gerekiyorsa 1.6 Hybrid 140 HP seçin."
+    },
+    {
+      "id": "dacia-spring",
+      "brand": "Dacia",
+      "model": "Spring Electric",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Elektrikli",
+      "years": "2021 – Güncel",
+      "summary": "Avrupa'nın ve Türkiye'nin en ulaşılabilir şehir içi elektrikli otomobili; hafif gövde, ultra düşük tüketim.",
+      "image": "assets/images/cars/dacia-spring.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Electric 45 HP (26.8 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "Sabit Mıknatıslı Senkron Elektrik Motoru",
+          "guc": "45 HP / 125 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "13.9 kWh / 100 km (~225 km)"
+        },
+        {
+          "label": "Electric 65 HP Extreme (26.8 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "Sabit Mıknatıslı Senkron Elektrik Motoru",
+          "guc": "65 HP / 113 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "14.1 kWh / 100 km (~220 km)"
+        }
+      ],
+      "specs": {
+        "motor": "Sabit Mıknatıslı Senkron Elektrik Motoru",
+        "guc": "65 HP / 113 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "14.1 kWh / 100 km (~220 km)"
+      },
+      "pros": [
+        "975 kg hafiflik sayesinde çok düşük elektrik tüketimi",
+        "308 L bagaj hacmi ve kompakt park kolaylığı",
+        "2024 makyajıyla V2L (araçtan elektrik çıkışı) ve modern kokpit"
+      ],
+      "chronics": [
+        "45 HP versiyonun 0-100 km/s süresinin 19.1 sn olması",
+        "DC hızlı şarjın 30 kW ile sınırlı kalması",
+        "Uzun yol ve otoyol hızları (125 km/s limit) için uygun olmaması"
+      ],
+      "advice": "Tam bir şehir içi ikinci araç veya evden şarjlı günlük işe gidiş-geliş otomobilidir; 65 HP tercih edilmelidir."
+    },
+    {
+      "id": "dacia-logan",
+      "brand": "Dacia",
+      "model": "Logan",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2013 – Güncel",
+      "summary": "528 litreye ulaşan dev bagajı, sağlam süspansiyonu ve düşük bakım giderleriyle ekonomik aile sedanı.",
+      "image": "assets/images/cars/dacia-logan.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.0 SCe 65 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 Atmosferik 3 Silindir",
+          "guc": "65 HP / 95 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.4 L / 100 km"
+        },
+        {
+          "label": "1.0 TCe 90 / ECO-G 100 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 TCe Turbo / Fabrika LPG",
+          "guc": "100 HP / 170 Nm",
+          "sanziman": "6 İleri Manuel / X-Tronic CVT",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.5 dCi 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 dCi Turbo Dizel",
+          "guc": "95 HP / 220 Nm",
+          "sanziman": "5 İleri Manuel / Easy-R",
+          "tuketim": "4.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 TCe Turbo / Fabrika LPG",
+        "guc": "100 HP / 170 Nm",
+        "sanziman": "6 İleri Manuel / X-Tronic CVT",
+        "tuketim": "5.3 L / 100 km"
+      },
+      "pros": [
+        "528 L devasa sedan bagaj hacmi",
+        "1.5 dCi ve 1.0 ECO-G motorlarda çok düşük yakıt tüketimi",
+        "Ucuz yedek parça ve yüksek yerden açıklık"
+      ],
+      "chronics": [
+        "Easy-R yarı otomatik şanzımanın sarsıntılı geçişleri",
+        "Ses yalıtımının ve koltuk yan desteğinin zayıf olması",
+        "Yüksek hızda rüzgar sesi"
+      ],
+      "advice": "İkinci elde 1.5 dCi manuel veya yeni nesilde 1.0 ECO-G LPG en mantıklı seçeneklerdir."
+    },
+    {
+      "id": "dacia-dokker",
+      "brand": "Dacia",
+      "model": "Dokker (Combi / Stepway)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2012 – 2021",
+      "summary": "Çift sürgülü kapılı, 800 litre bagaj hacimli dayanıklı aile ve ticari MPV.",
+      "image": "assets/images/cars/dacia-dokker.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 Blue dCi 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 dCi Turbo Dizel",
+          "guc": "95 HP / 220 Nm",
+          "sanziman": "5 / 6 İleri Manuel",
+          "tuketim": "4.5 L / 100 km"
+        },
+        {
+          "label": "1.3 TCe 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.3 TCe Turbo",
+          "guc": "130 HP / 240 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 dCi Turbo Dizel",
+        "guc": "95 HP / 220 Nm",
+        "sanziman": "5 / 6 İleri Manuel",
+        "tuketim": "4.5 L / 100 km"
+      },
+      "pros": [
+        "800 litre (koltuklar katlanınca 3000 L) dev yükleme alanı",
+        "1.5 dCi motorun ömürlük sağlamlığı ve düşük yakıtı",
+        "Hem iş hem aile kullanımına uygun yüksek tavan"
+      ],
+      "chronics": [
+        "Ticari kökenli süspansiyon nedeniyle arka koltukta sertlik",
+        "Yüksek hızda rüzgar ve motor sesi",
+        "Kelebek arka yan camlar"
+      ],
+      "advice": "Geniş bagaj ve uygun maliyetli dizel arayanlar için 1.5 dCi 90/95 HP en sorunsuz seçenektir."
+    },
+    {
+      "id": "dacia-lodgy",
+      "brand": "Dacia",
+      "model": "Lodgy (7 Kişilik MPV)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2012 – 2022",
+      "summary": "Gerçek 7 kişilik aile MPV'si; düşük yakıtlı 1.5 dCi motoru ve geniş iç hacmiyle tanınır.",
+      "image": "assets/images/cars/dacia-lodgy.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 dCi / Blue dCi 115 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 dCi Turbo Dizel",
+          "guc": "115 HP / 260 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.4 L / 100 km"
+        },
+        {
+          "label": "1.3 TCe 130 HP",
+          "fuel": "Benzinli",
+          "motor": "1.3 TCe Turbo",
+          "guc": "130 HP / 240 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 dCi Turbo Dizel",
+        "guc": "115 HP / 260 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "4.4 L / 100 km"
+      },
+      "pros": [
+        "5 koltuklu kullanımda 827 L, 7 koltukta bile kullanışlı bagaj",
+        "1.5 dCi 110/115 HP ile tam yüklü halde bile ekonomik sürüş",
+        "Stepway versiyonunda daha şık dış görünüm"
+      ],
+      "chronics": [
+        "Euro NCAP puanının düşük olması",
+        "Otomatik şanzıman seçeneğinin bulunmaması",
+        "Yüksek rüzgar sesi ve basit kabin plastiği"
+      ],
+      "advice": "7 kişilik dizel aile aracı arayanlar için 1.5 dCi 110 veya 115 HP Stepway versiyonları en idealidir."
+    },
+    {
       "id": "kia-sportage",
       "brand": "Kia",
       "model": "Sportage (NQ5)",

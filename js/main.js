@@ -512,33 +512,39 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. THEME TOGGLE (Black / Red with localStorage)
+     2. THEME TOGGLE (Bordo-Mavi / Black / Red with localStorage)
      ------------------------------------------------------------------------ */
   function initTheme() {
     const root = document.documentElement;
     const btn = $("#theme-toggle-btn");
-    const saved = localStorage.getItem("aura-theme");
-    const initial = saved === "red" || saved === "black" ? saved : "black";
+    const themes = ["bordo-mavi", "black", "red"];
+    const themeLabels = {
+      "bordo-mavi": "Bordo-Mavi",
+      black: "Siyah",
+      red: "Kırmızı"
+    };
+    const saved = localStorage.getItem("otorehber-theme");
+    const initial = themes.includes(saved) ? saved : "bordo-mavi";
 
     const applyTheme = (theme) => {
+      const nextTheme = themes[(themes.indexOf(theme) + 1) % themes.length];
       root.setAttribute("data-theme", theme);
-      btn.setAttribute("aria-pressed", String(theme === "red"));
-      btn.setAttribute(
-        "aria-label",
-        theme === "red" ? "Siyah temaya geç" : "Kırmızı temaya geç"
-      );
+      btn.setAttribute("aria-pressed", String(theme !== "bordo-mavi"));
+      btn.setAttribute("aria-label", `${themeLabels[nextTheme]} temaya geç`);
       btn.setAttribute(
         "title",
-        theme === "red" ? "Aktif Tema: Kırmızı (Siyah için tıkla)" : "Aktif Tema: Siyah (Kırmızı için tıkla)"
+        `Aktif Tema: ${themeLabels[theme]} (${themeLabels[nextTheme]} için tıkla)`
       );
     };
 
     applyTheme(initial);
 
     btn.addEventListener("click", () => {
-      const next = root.getAttribute("data-theme") === "red" ? "black" : "red";
+      const current = root.getAttribute("data-theme");
+      const idx = themes.indexOf(current);
+      const next = themes[(idx + 1) % themes.length];
       applyTheme(next);
-      localStorage.setItem("aura-theme", next);
+      localStorage.setItem("otorehber-theme", next);
     });
   }
 
