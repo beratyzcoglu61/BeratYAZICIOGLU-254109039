@@ -458,6 +458,144 @@ window.SITE_DATA = {
       "advice": "Cam tavan fitillerini ve soğutma suyu devirdaimini kontrol ettirin."
     },
     {
+      "id": "bmw-1",
+      "brand": "BMW",
+      "model": "1 Serisi (F20 / F40 / F70)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2012 – Güncel",
+      "summary": "F20'de arkadan itiş, F40/F70'te ise geniş kabin ve M135i performansıyla premium C-Hatchback.",
+      "image": "assets/images/cars/bmw-1.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "116i / 118i 136–140 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 3 Silindir Turbo",
+          "guc": "136 – 140 HP / 220 Nm",
+          "sanziman": "7 Çift Kavrama / 8 ZF",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "116d / 118d 116–150 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 / 2.0 Dizel",
+          "guc": "116 – 150 HP",
+          "sanziman": "7 Çift Kavrama / 8 ZF",
+          "tuketim": "4.5 L / 100 km"
+        },
+        {
+          "label": "120i 170 HP (F70)",
+          "fuel": "Hibrit",
+          "motor": "1.5 Mild Hybrid",
+          "guc": "170 HP / 280 Nm",
+          "sanziman": "7 İleri Steptronic",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "M135i xDrive 306 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 B48 Turbo AWD",
+          "guc": "306 HP / 450 Nm",
+          "sanziman": "8 İleri Aisin Otomatik",
+          "tuketim": "7.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 3 Silindir Turbo",
+        "guc": "136 – 140 HP / 220 Nm",
+        "sanziman": "7 Çift Kavrama / 8 ZF",
+        "tuketim": "6.2 L / 100 km"
+      },
+      "pros": [
+        "F20 kasada sınıfındaki tek arkadan itişli hatchback sürüş keyfi",
+        "F40/F70 kasada çok artan arka diz mesafesi ve 380 L bagaj",
+        "M135i'de 4.8 sn 0-100 km/s performansı"
+      ],
+      "chronics": [
+        "F20 116i (N13) motorlarda su kaçağı, vanos ve zincir hassasiyeti",
+        "F40'ta önden çekişli karakter ve sert M Sport süspansiyon",
+        "Arka kapı açıklığının ortalama kalması"
+      ],
+      "advice": "F20 alacaksanız 2015+ makyajlı 118i/116d; güncel teknoloji için F40/F70 118i veya 120i tercih edin."
+    },
+    {
+      "id": "bmw-2",
+      "brand": "BMW",
+      "model": "2 Serisi (Coupe / Gran Coupe / AT)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2014 – Güncel",
+      "summary": "Çerçevesiz kapılı 4 kapılı Gran Coupe, arkadan itişli Coupe ve aile odaklı Active Tourer.",
+      "image": "assets/images/cars/bmw-2.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "218i 136/140 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 3 Silindir Turbo",
+          "guc": "136 – 140 HP / 220 Nm",
+          "sanziman": "7 İleri Steptronic",
+          "tuketim": "6.3 L / 100 km"
+        },
+        {
+          "label": "216d / 218d 116–150 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 / 2.0 Dizel",
+          "guc": "116 – 150 HP",
+          "sanziman": "7/8 İleri Otomatik",
+          "tuketim": "4.6 L / 100 km"
+        },
+        {
+          "label": "220i 170–184 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 mHEV / 2.0 Turbo",
+          "guc": "170 – 184 HP",
+          "sanziman": "7/8 İleri Otomatik",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "M240i xDrive 374 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 B58 Sıralı 6 AWD",
+          "guc": "374 HP / 500 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "8.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 3 Silindir Turbo",
+        "guc": "136 – 140 HP / 220 Nm",
+        "sanziman": "7 İleri Steptronic",
+        "tuketim": "6.3 L / 100 km"
+      },
+      "pros": [
+        "Gran Coupe'de çerçevesiz kapılar ve 430 L bagaj hacmi",
+        "2 Serisi Coupe (G42) safkan arkadan itiş ve M240i 6 silindir keyfi",
+        "Active Tourer'da yüksek tavanlı aile pratikliği"
+      ],
+      "chronics": [
+        "Gran Coupe'de eğimli tavan nedeniyle arka baş mesafesinin dar olması",
+        "M Sport paketlerde sert süspansiyon",
+        "3 silindirli 218i'de tam gazda motor sesi"
+      ],
+      "advice": "Hem şık hem pratik kullanım için 218i Gran Coupe; safkan sürüş için G42 Coupe öne çıkar."
+    },
+    {
       "id": "bmw-3",
       "brand": "BMW",
       "model": "3 Serisi (F30 / G20)",
@@ -800,6 +938,855 @@ window.SITE_DATA = {
         "Şehir içi dar sokaklarda büyük gövde boyutları"
       ],
       "advice": "B57 30d veya B58 40i motorları BMW tarihinin en sağlam üniteleri arasındadır."
+    },
+    {
+      "id": "bmw-7",
+      "brand": "BMW",
+      "model": "7 Serisi (G11 / G70 & i7)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Dizel / Hibrit / Elektrikli",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2016 – Güncel",
+      "summary": "Executive arka koltuk konforu, 31.3 inç Theatre Screen ve elektrikli i7 seçeneğiyle amiral gemisi.",
+      "image": "assets/images/cars/bmw-7.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "730d / 740d xDrive 265–300 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 Sıralı 6 Dizel",
+          "guc": "265 – 300 HP / 670 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "740i / 750e xDrive 381–489 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 Sıralı 6 / PHEV",
+          "guc": "381 – 489 HP",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.8 L / 100 km"
+        },
+        {
+          "label": "i7 xDrive60 544 HP",
+          "fuel": "Elektrikli",
+          "motor": "101.7 kWh Çift Motor AWD",
+          "guc": "544 HP / 745 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "625 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 Sıralı 6 Dizel",
+        "guc": "265 – 300 HP / 670 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "6.4 L / 100 km"
+      },
+      "pros": [
+        "Standart iki akslı havalı süspansiyonla rakipsiz yol konforu",
+        "B57 3.0 sıralı 6 dizel motorun sessizliği ve uzun ömrü",
+        "G70 kasada arka Theatre Screen ve otomatik açılan kapılar"
+      ],
+      "chronics": [
+        "Havalı süspansiyon körüklerinin yüksek kilometrede değişim maliyeti",
+        "5.39 m uzunluk nedeniyle şehir içi park zorluğu",
+        "İkinci el değer kaybının SUV'lara göre hızlı olması"
+      ],
+      "advice": "Uzun yol ve makam konforu için B57 730d/740d xDrive veya elektrikli i7 öne çıkar."
+    },
+    {
+      "id": "bmw-8",
+      "brand": "BMW",
+      "model": "8 Serisi (Coupe / Gran Coupe)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2018 – Güncel",
+      "summary": "BMW'nin en prestijli Gran Tourer coupe modeli; 6 silindir ve V8 motorlarıyla.",
+      "image": "assets/images/cars/bmw-8.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "840i 333 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 B58 Sıralı 6 Turbo",
+          "guc": "333 HP / 500 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "8.5 L / 100 km"
+        },
+        {
+          "label": "840d xDrive 320/340 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 Sıralı 6 Dizel",
+          "guc": "320 – 340 HP / 700 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "6.5 L / 100 km"
+        },
+        {
+          "label": "M850i xDrive 530 HP",
+          "fuel": "Benzinli",
+          "motor": "4.4 V8 Biturbo AWD",
+          "guc": "530 HP / 750 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "10.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 B58 Sıralı 6 Turbo",
+        "guc": "333 HP / 500 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "8.5 L / 100 km"
+      },
+      "pros": [
+        "Alçak, kaslı GT silüeti ve merino deri lüks kabin",
+        "B58 840i ve B57 840d motorların yüksek sağlamlığı",
+        "Gran Coupe'de 4 kapılı pratik erişim"
+      ],
+      "chronics": [
+        "2 kapılı Coupe versiyonda arka koltukların sadece çocuklar/kısa mesafe için uygun olması",
+        "Yüksek kasko, lastik ve bakım maliyetleri",
+        "Geniş gövde boyutları"
+      ],
+      "advice": "Günlük GT kullanımı için 840i veya 840d xDrive Gran Coupe çok dengelidir."
+    },
+    {
+      "id": "bmw-x2",
+      "brand": "BMW",
+      "model": "X2 (F39 / U10)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel",
+        "Benzinli"
+      ],
+      "fuelType": "Hibrit / Dizel / Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "X1 altyapısı üzerinde sportif coupe-SUV tasarımı ve U10'da iX2 elektrikli seçeneği.",
+      "image": "assets/images/cars/bmw-x2.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "sDrive18i / 20i 136–170 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 3 Silindir Turbo / mHEV",
+          "guc": "136 – 170 HP",
+          "sanziman": "7 İleri Steptronic",
+          "tuketim": "6.3 L / 100 km"
+        },
+        {
+          "label": "sDrive16d / 18d 116–150 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 / 2.0 Dizel",
+          "guc": "116 – 150 HP",
+          "sanziman": "7/8 İleri Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "M35i xDrive 300 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 Turbo AWD",
+          "guc": "300 HP / 400 Nm",
+          "sanziman": "7 İleri Steptronic",
+          "tuketim": "7.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 3 Silindir Turbo / mHEV",
+        "guc": "136 – 170 HP",
+        "sanziman": "7 İleri Steptronic",
+        "tuketim": "6.3 L / 100 km"
+      },
+      "pros": [
+        "U10 yeni kasada 560 L'ye büyüyen bagaj ve kavisli OS9 ekran",
+        "Sportif coupe-SUV görünümü ve çevik sürüş",
+        "Pratik şehir içi boyutlar"
+      ],
+      "chronics": [
+        "F39 eski kasada sınırlı arka görüş ve 470 L bagaj",
+        "Sert süspansiyon karakteri",
+        "Yüksek satış fiyatı"
+      ],
+      "advice": "Hem coupe-SUV görünümü hem geniş bagaj için yeni U10 kasa (2024+) çok daha iyidir."
+    },
+    {
+      "id": "bmw-x4",
+      "brand": "BMW",
+      "model": "X4 (G02)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Dizel / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "X3'ün mekanik sağlamlığını sportif coupe-SUV tasarımıyla birleştirir.",
+      "image": "assets/images/cars/bmw-x4.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "xDrive20i 184 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 Turbo Benzin AWD",
+          "guc": "184 HP / 300 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "8.4 L / 100 km"
+        },
+        {
+          "label": "xDrive20d 190 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 B47 Dizel AWD",
+          "guc": "190 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "5.9 L / 100 km"
+        },
+        {
+          "label": "M40i / M40d 340–360 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 Sıralı 6 mHEV AWD",
+          "guc": "340 – 360 HP",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 Turbo Benzin AWD",
+        "guc": "184 HP / 300 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "8.4 L / 100 km"
+      },
+      "pros": [
+        "525 L pratik liftback bagaj ve keskin yol tutuşu",
+        "ZF8 + xDrive kombinasyonunun yüksek dayanıklılığı",
+        "Sportif M Sport duruşu"
+      ],
+      "chronics": [
+        "Eğimli arka tavan nedeniyle arka baş mesafesinin X3'ten dar olması",
+        "Küçük arka cam nedeniyle kısıtlı arka görüş",
+        "Sert süspansiyon"
+      ],
+      "advice": "Tasarım önceliğinizse X4 xDrive20d; arka koltuk ferahlığı önceliğinizse X3 seçin."
+    },
+    {
+      "id": "bmw-x6",
+      "brand": "BMW",
+      "model": "X6 (G06)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit",
+        "Benzinli"
+      ],
+      "fuelType": "Dizel / Hibrit / Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "Coupe-SUV sınıfının yaratıcısı; ışıklı böbrek ızgara ve güçlü 6/8 silindirli motorlarla.",
+      "image": "assets/images/cars/bmw-x6.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "xDrive30d 286/298 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 Sıralı 6 Dizel mHEV",
+          "guc": "286 – 298 HP / 670 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.6 L / 100 km"
+        },
+        {
+          "label": "xDrive40i 381 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 B58 Sıralı 6 mHEV",
+          "guc": "381 HP / 540 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "9.4 L / 100 km"
+        },
+        {
+          "label": "M60i xDrive 530 HP",
+          "fuel": "Benzinli",
+          "motor": "4.4 V8 Biturbo AWD",
+          "guc": "530 HP / 750 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "11.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 Sıralı 6 Dizel mHEV",
+        "guc": "286 – 298 HP / 670 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "7.6 L / 100 km"
+      },
+      "pros": [
+        "Çok iddialı coupe-SUV tasarımı ve 580 L bagaj",
+        "B57 30d ve B58 40i motorların yüksek performansı",
+        "İkinci elde yüksek prestij"
+      ],
+      "chronics": [
+        "Arka baş mesafesi ve arka cam görüşünün X5'e göre dar olması",
+        "21-22 inç jant lastik ve bakım maliyetleri",
+        "Geniş gövde boyutları"
+      ],
+      "advice": "30d mHEV 298 HP motoru hem yüksek tork hem makul tüketim sunar."
+    },
+    {
+      "id": "bmw-x7",
+      "brand": "BMW",
+      "model": "X7 (G07)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Hibrit",
+        "Benzinli"
+      ],
+      "fuelType": "Dizel / Hibrit / Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "Gerçek 6 veya 7 kişilik lüks yaşam alanı sunan BMW'nin en büyük SUV'u.",
+      "image": "assets/images/cars/bmw-x7.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "xDrive40d 340/352 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 Sıralı 6 Dizel mHEV",
+          "guc": "340 – 352 HP / 720 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "8.2 L / 100 km"
+        },
+        {
+          "label": "xDrive40i 381 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 B58 Sıralı 6 mHEV",
+          "guc": "381 HP / 540 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "10.2 L / 100 km"
+        },
+        {
+          "label": "M60i xDrive 530 HP",
+          "fuel": "Benzinli",
+          "motor": "4.4 V8 Biturbo AWD",
+          "guc": "530 HP / 750 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "12.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 Sıralı 6 Dizel mHEV",
+        "guc": "340 – 352 HP / 720 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "8.2 L / 100 km"
+      },
+      "pros": [
+        "3. sıra koltuklarda bile yetişkinlerin rahat oturabildiği gerçek 7 kişilik hacim",
+        "Standart havalı süspansiyon ve üst düzey sessizlik",
+        "340 HP+ 6 silindirli güçlü motorlar"
+      ],
+      "chronics": [
+        "5.18 m uzunluk ve 2 m genişlik nedeniyle şehir içi park zorluğu",
+        "Çok yüksek lastik, fren ve sigorta giderleri",
+        "3. sıra açıkken bagajın 326 L'ye düşmesi"
+      ],
+      "advice": "Kalabalık ve lüks odaklı aileler için xDrive40d 352 HP en dengeli seçenektir."
+    },
+    {
+      "id": "bmw-z4",
+      "brand": "BMW",
+      "model": "Z4 (G29 Roadster)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2019 – Güncel",
+      "summary": "Kumaş tavanlı, arkadan itişli ve safkan roadster sürüş keyfi sunan 2 kişilik spor model.",
+      "image": "assets/images/cars/bmw-z4.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "sDrive20i 197 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 B48 Turbo Benzin",
+          "guc": "197 HP / 320 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.1 L / 100 km"
+        },
+        {
+          "label": "sDrive30i 258 HP",
+          "fuel": "Benzinli",
+          "motor": "2.0 B48 Turbo Benzin",
+          "guc": "258 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "7.4 L / 100 km"
+        },
+        {
+          "label": "M40i 340 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 B58 Sıralı 6 Turbo",
+          "guc": "340 HP / 500 Nm",
+          "sanziman": "8 İleri ZF Tam Otomatik",
+          "tuketim": "8.3 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 B48 Turbo Benzin",
+        "guc": "197 HP / 320 Nm",
+        "sanziman": "8 İleri ZF Tam Otomatik",
+        "tuketim": "7.1 L / 100 km"
+      },
+      "pros": [
+        "10 saniyede açılan kumaş tavan ve 50:50 ağırlık dağılımı",
+        "B48 ve B58 motor + ZF8 şanzımanın yüksek dayanıklılığı",
+        "281 L (tavan açıkken bile değişmeyen) kullanışlı bagaj"
+      ],
+      "chronics": [
+        "Sadece 2 kişilik olması",
+        "Alçak oturma pozisyonu nedeniyle iniş-biniş zorluğu",
+        "Tavan kapalıyken arka çapraz görüşün kısıtlı olması"
+      ],
+      "advice": "Hafta sonu keyfi ve günlük kullanım için B48 sDrive30i veya 6 silindirli M40i harikadır."
+    },
+    {
+      "id": "bmw-i4",
+      "brand": "BMW",
+      "model": "i4 (%100 Elektrikli)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2022 – Güncel",
+      "summary": "4 Serisi Gran Coupe gövdesinde 590 km'ye varan menzil ve 544 HP M50 performansı.",
+      "image": "assets/images/cars/bmw-i4.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "eDrive35 286 HP",
+          "fuel": "Elektrikli",
+          "motor": "70.2 kWh Batarya RWD",
+          "guc": "286 HP / 400 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "483 km WLTP"
+        },
+        {
+          "label": "eDrive40 340 HP",
+          "fuel": "Elektrikli",
+          "motor": "83.9 kWh Batarya RWD",
+          "guc": "340 HP / 430 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "590 km WLTP"
+        },
+        {
+          "label": "M50 xDrive 544 HP",
+          "fuel": "Elektrikli",
+          "motor": "83.9 kWh Çift Motor AWD",
+          "guc": "544 HP / 795 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "521 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "70.2 kWh Batarya RWD",
+        "guc": "286 HP / 400 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "483 km WLTP"
+      },
+      "pros": [
+        "590 km WLTP menzil ve 205 kW DC hızlı şarj",
+        "Liftback bagaj kapağı sayesinde 470 L pratik yükleme",
+        "Klasik BMW sürüş hissine en yakın elektrikli sedan"
+      ],
+      "chronics": [
+        "Arka orta şaft tünelinin (CLAR platformu nedeniyle) mevcut olması",
+        "2.1-2.3 ton ağırlığın virajlarda hissedilmesi",
+        "Arka baş ve diz mesafesinin ortalama kalması"
+      ],
+      "advice": "Menzil ve arkadan itiş sürüş keyfi için eDrive40 en ideal i4 versiyonudur."
+    },
+    {
+      "id": "bmw-ix",
+      "brand": "BMW",
+      "model": "iX (%100 Elektrikli)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2022 – Güncel",
+      "summary": "Karbon fiber destekli özel elektrikli platformda 630 km menzilli lüks teknoloji SUV'u.",
+      "image": "assets/images/cars/bmw-ix.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "xDrive40 326 HP",
+          "fuel": "Elektrikli",
+          "motor": "76.6 kWh Çift Motor AWD",
+          "guc": "326 HP / 630 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "425 km WLTP"
+        },
+        {
+          "label": "xDrive50 523 HP",
+          "fuel": "Elektrikli",
+          "motor": "111.5 kWh Çift Motor AWD",
+          "guc": "523 HP / 765 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "630 km WLTP"
+        },
+        {
+          "label": "M60 619 HP",
+          "fuel": "Elektrikli",
+          "motor": "111.5 kWh Çift Motor AWD",
+          "guc": "619 HP / 1100 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "561 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "76.6 kWh Çift Motor AWD",
+        "guc": "326 HP / 630 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "425 km WLTP"
+      },
+      "pros": [
+        "Düz zeminli çok ferah lounge kabin ve Shy Tech gizli tuşlar",
+        "xDrive50'de 111.5 kWh dev batarya ile 630 km WLTP menzil",
+        "Bowers & Wilkins ses sistemi ve üstün ses yalıtımı"
+      ],
+      "chronics": [
+        "Tartışmalı büyük ön böbrek tasarımı",
+        "xDrive40 versiyonda 425 km (gerçek ~330 km) görece kısa menzil",
+        "500 L bagajın dış boyutlara göre ortalama kalması"
+      ],
+      "advice": "Uzun yol yapacaklar için mutlaka 111.5 kWh bataryalı xDrive50 seçilmelidir."
+    },
+    {
+      "id": "bmw-m2",
+      "brand": "BMW",
+      "model": "M2 (F87 / G87 — M Serisi)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2016 – Güncel",
+      "summary": "Kompakt boyutlar, arkadan itiş ve 480 HP'ye ulaşan safkan BMW M sürüş makinesi.",
+      "image": "assets/images/cars/bmw-m2.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "F87 Competition 410 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 S55 Çift Turbo Sıralı 6",
+          "guc": "410 HP / 550 Nm",
+          "sanziman": "6 Manuel / 7 M-DCT",
+          "tuketim": "9.8 L / 100 km"
+        },
+        {
+          "label": "G87 M2 460–480 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 S58 Çift Turbo Sıralı 6",
+          "guc": "460 – 480 HP / 600 Nm",
+          "sanziman": "6 Manuel / 8 M-Steptronic",
+          "tuketim": "9.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 S55 Çift Turbo Sıralı 6",
+        "guc": "410 HP / 550 Nm",
+        "sanziman": "6 Manuel / 7 M-DCT",
+        "tuketim": "9.8 L / 100 km"
+      },
+      "pros": [
+        "Safkan arkadan itiş ve kısa aks mesafesiyle en eğlenceli M modeli",
+        "S55 ve S58 motorların pist dayanıklılığı ve modifiye potansiyeli",
+        "Hem manuel hem otomatik vites seçeneği"
+      ],
+      "chronics": [
+        "F87 N55/S55 motorlarda krank mili göbeği (crank hub) yüksek güçte hassasiyet",
+        "G87'de artan 1.7 ton ağırlık",
+        "Çok sert pist odaklı süspansiyon"
+      ],
+      "advice": "F87 Competition ve yeni G87 (S58 motor) koleksiyon değeri yüksek gerçek M modelleridir."
+    },
+    {
+      "id": "bmw-m3",
+      "brand": "BMW",
+      "model": "M3 (F80 / G80 Sedan & Touring)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2014 – Güncel",
+      "summary": "4 kapılı pratiklik ile süper spor otomobil performansını birleştiren M efsanesi.",
+      "image": "assets/images/cars/bmw-m3.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "F80 Competition 450 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 S55 Biturbo Sıralı 6",
+          "guc": "450 HP / 550 Nm",
+          "sanziman": "7 M-DCT / 6 Manuel",
+          "tuketim": "9.6 L / 100 km"
+        },
+        {
+          "label": "G80 Competition 510–530 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 S58 Biturbo (RWD / M xDrive)",
+          "guc": "510 – 530 HP / 650 Nm",
+          "sanziman": "8 M-Steptronic",
+          "tuketim": "10.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 S55 Biturbo Sıralı 6",
+        "guc": "450 HP / 550 Nm",
+        "sanziman": "7 M-DCT / 6 Manuel",
+        "tuketim": "9.6 L / 100 km"
+      },
+      "pros": [
+        "G80 M xDrive'da 3.5 sn 0-100 km/s ve istenildiğinde %100 arkadan itiş modu",
+        "S58 motorun olağanüstü sağlamlığı ve 500+ HP gücü",
+        "480 L bagajla günlük aile kullanımına uygun olması"
+      ],
+      "chronics": [
+        "G80 dikey büyük ön böbrek tasarımının tartışmalı olması",
+        "Karbon seramik fren ve Michelin Pilot Sport 4S lastik maliyetleri",
+        "F80 S55 motorlarda krank hub ve soğutma bakımı"
+      ],
+      "advice": "G80 M3 Competition M xDrive, her mevsim kullanılabilen en hızlı 4 kapılı spor sedandır."
+    },
+    {
+      "id": "bmw-m4",
+      "brand": "BMW",
+      "model": "M4 (F82 / G82 Coupe & Cabrio)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2014 – Güncel",
+      "summary": "Karbon tavanlı sportif coupe silüeti ve 530 HP'ye varan S58 motor gücü.",
+      "image": "assets/images/cars/bmw-m4.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "F82 Competition 450 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 S55 Biturbo Sıralı 6",
+          "guc": "450 HP / 550 Nm",
+          "sanziman": "7 M-DCT",
+          "tuketim": "9.6 L / 100 km"
+        },
+        {
+          "label": "G82 Competition 510–530 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 S58 Biturbo (RWD / M xDrive)",
+          "guc": "510 – 530 HP / 650 Nm",
+          "sanziman": "8 M-Steptronic",
+          "tuketim": "10.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 S55 Biturbo Sıralı 6",
+        "guc": "450 HP / 550 Nm",
+        "sanziman": "7 M-DCT",
+        "tuketim": "9.6 L / 100 km"
+      },
+      "pros": [
+        "Karbon fiber tavan ile düşük ağırlık merkezi ve keskin viraj dengesi",
+        "S58 motorun yüksek dayanıklılığı ve M xDrive çekişi",
+        "Opsiyonel M Carbon bucket koltuklar"
+      ],
+      "chronics": [
+        "M Carbon koltukların günlük iniş-binişte sert ve zahmetli olması",
+        "Yüksek sigorta, yakıt ve fren/lastik giderleri",
+        "2 kapılı coupe arka erişim zorluğu"
+      ],
+      "advice": "Günlük de kullanacaksanız standart M Sport koltuklu G82 M4 Competition xDrive seçin."
+    },
+    {
+      "id": "bmw-m5",
+      "brand": "BMW",
+      "model": "M5 (F90 / G90 — M Serisi)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2018 – Güncel",
+      "summary": "625 HP V8 gücü, M xDrive dört çeker ve yönetici sedanı konforu tek gövdede.",
+      "image": "assets/images/cars/bmw-m5.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "F90 Competition 625 HP",
+          "fuel": "Benzinli",
+          "motor": "4.4 V8 S63 Biturbo AWD",
+          "guc": "625 HP / 750 Nm",
+          "sanziman": "8 M-Steptronic",
+          "tuketim": "11.3 L / 100 km"
+        },
+        {
+          "label": "F90 M5 CS 635 HP",
+          "fuel": "Benzinli",
+          "motor": "4.4 V8 S63 Biturbo AWD",
+          "guc": "635 HP / 750 Nm",
+          "sanziman": "8 M-Steptronic",
+          "tuketim": "11.3 L / 100 km"
+        },
+        {
+          "label": "G90 M5 PHEV 727 HP",
+          "fuel": "Hibrit",
+          "motor": "4.4 V8 + Elektrik Plug-in Hybrid",
+          "guc": "727 HP / 1000 Nm",
+          "sanziman": "8 M-Steptronic",
+          "tuketim": "2.0 L (69 km EV)"
+        }
+      ],
+      "specs": {
+        "motor": "4.4 V8 S63 Biturbo AWD",
+        "guc": "625 HP / 750 Nm",
+        "sanziman": "8 M-Steptronic",
+        "tuketim": "11.3 L / 100 km"
+      },
+      "pros": [
+        "3.0–3.3 sn 0-100 km/s süper spor ivmelenme + 5 kişilik konfor",
+        "F90'da %100 arkadan itişe geçebilen M xDrive sistemi",
+        "G90'da 727 HP / 1000 Nm tork ve sessiz elektrikli sürüş modu"
+      ],
+      "chronics": [
+        "F90 S63 V8 motorlarda genleşme tankı sızıntısı ve yüksek ısı yönetimi hassasiyeti",
+        "G90 PHEV'in 2.4 tonu aşan yüksek ağırlığı",
+        "Çok yüksek bakım, yakıt ve fren maliyetleri"
+      ],
+      "advice": "Safkan hafiflik ve V8 sesi için F90 Competition/CS; vergi/EV modu için G90 öne çıkar."
+    },
+    {
+      "id": "bmw-m8",
+      "brand": "BMW",
+      "model": "M8 (Competition Coupe / Gran Coupe)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2019 – Güncel",
+      "summary": "625 HP gücüyle BMW'nin en hızlı ve en lüks grand tourer M modeli.",
+      "image": "assets/images/cars/bmw-m8.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "M8 Competition 625 HP",
+          "fuel": "Benzinli",
+          "motor": "4.4 V8 S63 Biturbo AWD",
+          "guc": "625 HP / 750 Nm",
+          "sanziman": "8 M-Steptronic",
+          "tuketim": "11.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "4.4 V8 S63 Biturbo AWD",
+        "guc": "625 HP / 750 Nm",
+        "sanziman": "8 M-Steptronic",
+        "tuketim": "11.4 L / 100 km"
+      },
+      "pros": [
+        "3.2 sn 0-100 km/s ivmelenme ve 305 km/s (M Driver's Package) son hız",
+        "Gran Coupe'de 4 kapılı lüks ve süper spor performans bir arada",
+        "Çok yüksek iç mekan malzeme ve ses sistemi kalitesi"
+      ],
+      "chronics": [
+        "Uzun ve ağır gövde nedeniyle dar virajlarda M3/M4 kadar kıvrak olmaması",
+        "Yüksek yakıt, lastik ve bakım maliyetleri",
+        "Yüksek ikinci el değer kaybı"
+      ],
+      "advice": "Otoban hızları ve lüks GT konforu için M8 Competition Gran Coupe benzersizdir."
+    },
+    {
+      "id": "bmw-xm",
+      "brand": "BMW",
+      "model": "XM (M Hibrit SUV)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2023 – Güncel",
+      "summary": "748 HP'ye ulaşan Plug-in Hybrid V8 gücüyle yalnızca M departmanı tarafından geliştirilen ilk SUV.",
+      "image": "assets/images/cars/bmw-xm.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "XM 653 HP",
+          "fuel": "Hibrit",
+          "motor": "4.4 V8 + Elektrik Plug-in Hybrid",
+          "guc": "653 HP / 800 Nm",
+          "sanziman": "8 M-Steptronic",
+          "tuketim": "1.6 L (88 km EV)"
+        },
+        {
+          "label": "XM Label Red 748 HP",
+          "fuel": "Hibrit",
+          "motor": "4.4 V8 + Elektrik Plug-in Hybrid",
+          "guc": "748 HP / 1000 Nm",
+          "sanziman": "8 M-Steptronic",
+          "tuketim": "1.7 L (83 km EV)"
+        }
+      ],
+      "specs": {
+        "motor": "4.4 V8 + Elektrik Plug-in Hybrid",
+        "guc": "653 HP / 800 Nm",
+        "sanziman": "8 M-Steptronic",
+        "tuketim": "1.6 L (88 km EV)"
+      },
+      "pros": [
+        "748 HP / 1000 Nm ile seri üretim tarihinin en güçlü BMW modeli",
+        "80+ km saf elektrikli şehir içi menzil",
+        "Arka koltuklarda M Lounge konforu ve 527 L bagaj"
+      ],
+      "chronics": [
+        "2.7 tonun üzerindeki çok yüksek ağırlık",
+        "Çok iddialı ve tartışmalı dış tasarım",
+        "Sert süspansiyon ve yüksek fiyat etiketi"
+      ],
+      "advice": "Dikkat çekici tasarım ve V8 hibrit güç arayanlar için özel üretim bir M SUV'dur."
     },
     {
       "id": "seat-ibiza",
@@ -1370,6 +2357,467 @@ window.SITE_DATA = {
         "Büyük dönüş çapı"
       ],
       "advice": "2.0 TDCi alırken PowerShift şanzıman yağının 60.000 km'de bir değiştiğinden emin olun."
+    },
+    {
+      "id": "ford-ecosport",
+      "brand": "Ford",
+      "model": "EcoSport",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – 2023",
+      "summary": "Kompakt boyutları, yüksek oturma pozisyonu ve yan açılan bagaj kapağıyla şehir B-SUV'u.",
+      "image": "assets/images/cars/ford-ecosport.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 EcoBoost 100/125 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 EcoBoost Turbo",
+          "guc": "100 – 125 HP",
+          "sanziman": "6 Manuel / 6 Otomatik",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.5 TDCi / EcoBlue 100–125 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Dizel",
+          "guc": "100 – 125 HP",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 EcoBoost Turbo",
+        "guc": "100 – 125 HP",
+        "sanziman": "6 Manuel / 6 Otomatik",
+        "tuketim": "6.2 L / 100 km"
+      },
+      "pros": [
+        "Yüksek görüş açısı ve kolay şehir içi park",
+        "6 ileri tork konvertörlü tam otomatik (1.0 EcoBoost) şanzıman",
+        "Uygun ikinci el B-SUV fiyatı"
+      ],
+      "chronics": [
+        "Yan açılan bagaj kapağının dar park yerlerinde açılmasının zor olması",
+        "334 L küçük bagaj ve dar arka diz mesafesi",
+        "Yüksek hızlarda rüzgar ve yol sesi"
+      ],
+      "advice": "Bütçe odaklı şehir içi B-SUV için uygundur; daha geniş bagaj için Puma tercih edin."
+    },
+    {
+      "id": "ford-mustang",
+      "brand": "Ford",
+      "model": "Mustang (S550 / S650)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Coupe / Liftback",
+      "years": "2015 – Güncel",
+      "summary": "Amerikan kaslı spor otomobil ikonu; 2.3 EcoBoost ve efsanevi 5.0 V8 GT motorlarıyla.",
+      "image": "assets/images/cars/ford-mustang.jpg",
+      "fallbackImage": "assets/images/luxury.jpg",
+      "variants": [
+        {
+          "label": "2.3 EcoBoost 290–315 HP",
+          "fuel": "Benzinli",
+          "motor": "2.3 Turbo Benzin",
+          "guc": "290 – 315 HP / 440 Nm",
+          "sanziman": "6 Manuel / 10 Otomatik",
+          "tuketim": "9.2 L / 100 km"
+        },
+        {
+          "label": "5.0 V8 GT 450–480 HP",
+          "fuel": "Benzinli",
+          "motor": "5.0 Atmosferik V8 Coyote",
+          "guc": "450 – 480 HP / 540 Nm",
+          "sanziman": "6 Manuel / 10 Otomatik",
+          "tuketim": "12.4 L / 100 km"
+        },
+        {
+          "label": "Dark Horse 500 HP",
+          "fuel": "Benzinli",
+          "motor": "5.0 V8 Coyote (S650)",
+          "guc": "500 HP / 567 Nm",
+          "sanziman": "6 Tremec Manuel / 10 Oto.",
+          "tuketim": "12.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.3 Turbo Benzin",
+        "guc": "290 – 315 HP / 440 Nm",
+        "sanziman": "6 Manuel / 10 Otomatik",
+        "tuketim": "9.2 L / 100 km"
+      },
+      "pros": [
+        "5.0 V8 Coyote atmosferik motorun benzersiz sesi ve yüksek dayanıklılığı",
+        "10 ileri otomatik veya 6 ileri manuel seçeneği",
+        "Fastback gövdede 408 L şaşırtıcı derecede kullanışlı bagaj"
+      ],
+      "chronics": [
+        "Arka koltukların sadece çocuklar/kısa mesafe için uygun olması",
+        "5.0 V8'de yüksek MTV ve yakıt tüketimi",
+        "Islak zeminde arkadan itişli yüksek tork nedeniyle dikkatli gaz kontrolü gereği"
+      ],
+      "advice": "Ses ve koleksiyon değeri için 5.0 V8 GT; günlük kullanım ve vergi avantajı için 2.3 EcoBoost öne çıkar."
+    },
+    {
+      "id": "ford-mach-e",
+      "brand": "Ford",
+      "model": "Mustang Mach-E (%100 Elektrikli)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "Mustang tasarım genlerini 600 km menzilli sportif elektrikli SUV gövdesiyle sunar.",
+      "image": "assets/images/cars/ford-mach-e.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "Standard Range 269 HP",
+          "fuel": "Elektrikli",
+          "motor": "75.7 kWh Batarya RWD/AWD",
+          "guc": "269 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "440 km WLTP"
+        },
+        {
+          "label": "Extended Range 294/351 HP",
+          "fuel": "Elektrikli",
+          "motor": "98.7 kWh Batarya RWD/AWD",
+          "guc": "294 – 351 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "600 km WLTP"
+        },
+        {
+          "label": "GT 487 HP",
+          "fuel": "Elektrikli",
+          "motor": "98.7 kWh Çift Motor AWD",
+          "guc": "487 HP / 860 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "490 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "75.7 kWh Batarya RWD/AWD",
+        "guc": "269 HP",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "440 km WLTP"
+      },
+      "pros": [
+        "98.7 kWh Extended Range ile 600 km WLTP uzun menzil",
+        "402 L arka + 81 L ön bagaj (frunk) ve 15.5 inç dikey ekran",
+        "GT versiyonunda 3.7 sn 0-100 km/s ivmelenme"
+      ],
+      "chronics": [
+        "Arka süspansiyonun bozuk zeminde sert ve zıplamalı olması",
+        "150 kW DC şarj hızının 800V rakiplerine göre ortalama kalması",
+        "Kapı kollarının butonlu olması (alışma süresi ister)"
+      ],
+      "advice": "Uzun menzil için 98.7 kWh Extended Range RWD (600 km) en mantıklı Mach-E'dir."
+    },
+    {
+      "id": "ford-explorer",
+      "brand": "Ford",
+      "model": "Explorer (PHEV & Explorer EV)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli",
+        "Hibrit"
+      ],
+      "fuelType": "Elektrikli / Hibrit",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2020 – Güncel",
+      "summary": "7 kişilik dev 3.0 V6 PHEV veya Avrupa'ya özel 602 km menzilli yeni Explorer EV.",
+      "image": "assets/images/cars/ford-explorer.jpg",
+      "fallbackImage": "assets/images/ev-suv.jpg",
+      "variants": [
+        {
+          "label": "Explorer EV 286 HP",
+          "fuel": "Elektrikli",
+          "motor": "77 kWh Batarya RWD",
+          "guc": "286 HP / 545 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "602 km WLTP"
+        },
+        {
+          "label": "Explorer EV AWD 340 HP",
+          "fuel": "Elektrikli",
+          "motor": "79 kWh Çift Motor AWD",
+          "guc": "340 HP",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "566 km WLTP"
+        },
+        {
+          "label": "3.0 V6 EcoBoost PHEV 457 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 V6 + Elektrik PHEV AWD",
+          "guc": "457 HP / 825 Nm",
+          "sanziman": "10 İleri Otomatik",
+          "tuketim": "3.1 L (PHEV)"
+        }
+      ],
+      "specs": {
+        "motor": "77 kWh Batarya RWD",
+        "guc": "286 HP / 545 Nm",
+        "sanziman": "Tek Oranlı Otomatik",
+        "tuketim": "602 km WLTP"
+      },
+      "pros": [
+        "Yeni Explorer EV'de 602 km WLTP menzil ve 185 kW hızlı şarj",
+        "3.0 V6 PHEV'de 7 kişilik dev aile kabini ve 825 Nm tork",
+        "14.6 inç kayar ekran (MegaConsole saklama alanı)"
+      ],
+      "chronics": [
+        "3.0 V6 PHEV'in yüksek vergi ve büyük 5.05 m gövde boyutları",
+        "Explorer EV'de 450 L bagajın rakiplerinin biraz altında kalması",
+        "Arka cam kumandalarının tek anahtarla ön/arka geçişli olması"
+      ],
+      "advice": "Günlük kompakt elektrikli SUV için Explorer EV 286 HP; 7 kişilik dev SUV için V6 PHEV öne çıkar."
+    },
+    {
+      "id": "ford-bronco",
+      "brand": "Ford",
+      "model": "Bronco / Bronco Sport",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2021 – Güncel",
+      "summary": "Sökülebilir tavan ve kapılarıyla Wrangler'a rakip gerçek 4x4 arazi efsanesi.",
+      "image": "assets/images/cars/ford-bronco.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 / 2.0 Bronco Sport 181–250 HP",
+          "fuel": "Benzinli",
+          "motor": "1.5 / 2.0 EcoBoost AWD",
+          "guc": "181 – 250 HP",
+          "sanziman": "8 İleri Otomatik",
+          "tuketim": "8.8 L / 100 km"
+        },
+        {
+          "label": "2.3 EcoBoost 300 HP",
+          "fuel": "Benzinli",
+          "motor": "2.3 Turbo Benzin 4x4",
+          "guc": "300 HP / 440 Nm",
+          "sanziman": "7 Manuel / 10 Otomatik",
+          "tuketim": "11.2 L / 100 km"
+        },
+        {
+          "label": "2.7 V6 EcoBoost 335 HP",
+          "fuel": "Benzinli",
+          "motor": "2.7 V6 Biturbo 4x4",
+          "guc": "335 HP / 563 Nm",
+          "sanziman": "10 İleri Otomatik",
+          "tuketim": "12.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 / 2.0 EcoBoost AWD",
+        "guc": "181 – 250 HP",
+        "sanziman": "8 İleri Otomatik",
+        "tuketim": "8.8 L / 100 km"
+      },
+      "pros": [
+        "Gerçek merdiven şasi, ön/arka kilitli diferansiyel ve üstün arazi kabiliyeti",
+        "Sökülebilir tavan panelleri ve kapılarla açık hava sürüş keyfi",
+        "İkonik retro arazi tasarımı"
+      ],
+      "chronics": [
+        "Yüksek hızlarda (110+ km/s) sökülebilir tavan nedeniyle belirgin rüzgar sesi",
+        "Yüksek yakıt tüketimi ve büyük arazi lastiği gürültüsü",
+        "Sınırlı yetkili servis parça bulunurluğu"
+      ],
+      "advice": "Gerçek off-road tutkunları için 2.7 V6 Badlands/Wildtrak, günlük asfalt için Bronco Sport uygundur."
+    },
+    {
+      "id": "ford-ranger",
+      "brand": "Ford",
+      "model": "Ranger / Ranger Raptor (T6)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Benzinli"
+      ],
+      "fuelType": "Dizel / Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2019 – Güncel",
+      "summary": "Avrupa ve Türkiye'nin en çok satan pick-up'ı; Wildtrak ve 292 HP V6 Raptor seçenekleriyle.",
+      "image": "assets/images/cars/ford-ranger.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "2.0 EcoBlue 170/205 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 Tek/Çift Turbo Dizel 4x4",
+          "guc": "170 – 205 HP / 500 Nm",
+          "sanziman": "6/10 İleri Otomatik",
+          "tuketim": "8.4 L / 100 km"
+        },
+        {
+          "label": "3.0 V6 Diesel 240 HP",
+          "fuel": "Dizel",
+          "motor": "3.0 V6 Turbo Dizel 4x4",
+          "guc": "240 HP / 600 Nm",
+          "sanziman": "10 İleri Otomatik",
+          "tuketim": "9.8 L / 100 km"
+        },
+        {
+          "label": "Raptor 3.0 V6 Benzin 292 HP",
+          "fuel": "Benzinli",
+          "motor": "3.0 V6 EcoBoost Twin-Turbo",
+          "guc": "292 HP / 491 Nm",
+          "sanziman": "10 İleri Otomatik",
+          "tuketim": "13.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 Tek/Çift Turbo Dizel 4x4",
+        "guc": "170 – 205 HP / 500 Nm",
+        "sanziman": "6/10 İleri Otomatik",
+        "tuketim": "8.4 L / 100 km"
+      },
+      "pros": [
+        "3.5 ton çekme kapasitesi ve sınıfının en modern dijital kokpiti",
+        "Wildtrak 205 HP ve V6 240 HP ile çok güçlü çekiş",
+        "Raptor'da Fox Live Valve süspansiyonla çöl/arazi performansı"
+      ],
+      "chronics": [
+        "2.0 Bi-Turbo dizelde AdBlue ve yağ içi triger kayışı (eski seriler) hassasiyeti",
+        "Şehir içi dar sokaklarda 5.37 m uzunluk nedeniyle park zorluğu",
+        "Raptor benzinlinin yüksek tüketimi"
+      ],
+      "advice": "Hem iş hem aile için Wildtrak 2.0 EcoBlue 205 HP veya 3.0 V6 Dizel çok güçlüdür."
+    },
+    {
+      "id": "ford-edge",
+      "brand": "Ford",
+      "model": "Edge",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel"
+      ],
+      "fuelType": "Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2016 – 2021",
+      "summary": "Kuga'nın üstünde yer alan geniş, sessiz ve 4x4 donanımlı Amerikan tarzı D-SUV.",
+      "image": "assets/images/cars/ford-edge.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "2.0 TDCi 180/210 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 Dizel AWD",
+          "guc": "180 – 210 HP / 450 Nm",
+          "sanziman": "6 Manuel / 6 PowerShift",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "2.0 EcoBlue 238 HP",
+          "fuel": "Dizel",
+          "motor": "2.0 Bi-Turbo Dizel AWD",
+          "guc": "238 HP / 500 Nm",
+          "sanziman": "8 İleri Tam Otomatik",
+          "tuketim": "6.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 Dizel AWD",
+        "guc": "180 – 210 HP / 450 Nm",
+        "sanziman": "6 Manuel / 6 PowerShift",
+        "tuketim": "6.4 L / 100 km"
+      },
+      "pros": [
+        "Çok geniş iç hacim, 602 L bagaj ve aktif gürültü engelleme (ANC) ile sessiz kabin",
+        "Standart AWD dört çeker sistemi",
+        "Makyajlı 238 HP 8 ileri otomatik versiyonda güçlü performans"
+      ],
+      "chronics": [
+        "2018 öncesi PowerShift şanzıman yağ bakım hassasiyeti",
+        "İkinci elde Kuga kadar hızlı alıcı bulamaması",
+        "Ağır 2.1 ton gövde nedeniyle fren/lastik tüketimi"
+      ],
+      "advice": "Makyajlı 2019+ 2.0 EcoBlue 238 HP 8 ileri tam otomatik versiyonu çok daha sorunsuz ve keyiflidir."
+    },
+    {
+      "id": "ford-tourneo-courier",
+      "brand": "Ford",
+      "model": "Tourneo Courier / E-Tourneo",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Dizel / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2023 – Güncel",
+      "summary": "SUV tarzı yeni köşeli tasarım, geniş yükleme alanı ve elektrikli E-Tourneo seçeneğiyle.",
+      "image": "assets/images/cars/ford-tourneo-courier.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.0 EcoBoost 125 HP",
+          "fuel": "Benzinli",
+          "motor": "1.0 EcoBoost Turbo",
+          "guc": "125 HP / 200 Nm",
+          "sanziman": "6 Manuel / 7 Otomatik",
+          "tuketim": "6.6 L / 100 km"
+        },
+        {
+          "label": "1.5 EcoBlue / TDCi 100 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 Dizel",
+          "guc": "100 HP / 250 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "5.1 L / 100 km"
+        },
+        {
+          "label": "E-Tourneo Courier 136 HP",
+          "fuel": "Elektrikli",
+          "motor": "43 kWh Batarya",
+          "guc": "136 HP / 290 Nm",
+          "sanziman": "Tek Oranlı Otomatik",
+          "tuketim": "300 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 EcoBoost Turbo",
+        "guc": "125 HP / 200 Nm",
+        "sanziman": "6 Manuel / 7 Otomatik",
+        "tuketim": "6.6 L / 100 km"
+      },
+      "pros": [
+        "Yeni kasada %44 büyüyen 570 L+ bagaj ve sürgülü arka kapılar",
+        "SUV'ları andıran modern ön tasarım ve dijital ekran",
+        "1.0 EcoBoost 7 ileri otomatik seçeneği"
+      ],
+      "chronics": [
+        "Ticari/MPV kökenli olması nedeniyle yüksek hızlarda rüzgar sesi",
+        "Kabin içinde sert plastik malzemeler",
+        "1.5 dizelin otomatik vites seçeneğinin olmaması"
+      ],
+      "advice": "Aile ve yüksek bagaj ihtiyacı için 1.0 EcoBoost 125 HP 7 ileri otomatik çok pratiktir."
     },
     {
       "id": "skoda-fabia",
