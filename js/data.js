@@ -9036,6 +9036,135 @@ window.SITE_DATA = {
         "Aktif/pasif güvenlik donanımlarının bulunmaması"
       ],
       "advice": "Şasi ve taban sacı sağlam, 5 ileri şanzımanlı ve ruhsata işli LPG'li Toros SW modellerini tercih edin."
+    },
+    {
+      "id": "renault-19",
+      "brand": "Renault",
+      "model": "19 Europa (Sedan / Chamade)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "1990 – 2001",
+      "summary": "1.4 Energy ve 1.6e motorları, konforlu süspansiyonu ve 463 L bagajıyla 90'ların efsane C-Sedan'ı.",
+      "image": "assets/images/cars/renault-19.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.4 Energy / RNA (80 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L E6J / E7J Energy (1390 cc)",
+          "guc": "80 HP / 107 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "8.0 - 9.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.6e RNE / Alize (90 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 L K7M Enjeksiyon (1598 cc)",
+          "guc": "90 HP / 131 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "8.5 - 9.8 L LPG / 100 km"
+        },
+        {
+          "label": "1.8i RT (95 - 110 HP)",
+          "fuel": "Benzinli",
+          "motor": "1.8 L F3P Enjeksiyon (1794 cc)",
+          "guc": "95 - 110 HP / 142 Nm",
+          "sanziman": "5 İleri Manuel / 4 Otomatik",
+          "tuketim": "8.2 L / 100 km"
+        },
+        {
+          "label": "1.9 D / dT (65 - 93 HP)",
+          "fuel": "Dizel",
+          "motor": "1.9 L F8Q Dizel / Turbo Dizel",
+          "guc": "65 - 93 HP / 175 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "5.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 L K7M Enjeksiyon + LPG",
+        "guc": "90 HP / 131 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "8.5 L LPG / 100 km"
+      },
+      "pros": [
+        "Dönemine göre çok yumuşak süspansiyon ve konforlu koltuklar",
+        "463 litrelik geniş ve kullanışlı sedan bagaj",
+        "1.6e Alize / RNE versiyonlarda klima, hidrolik direksiyon ve enjeksiyonlu sorunsuzluk"
+      ],
+      "chronics": [
+        "Arka torsiyon burçları ve dingil aşınması (tekerlerin içe yatması)",
+        "Kalorifer peteği tıkanması ve radyatör/termostat hararet hassasiyeti",
+        "Yaş kaynaklı marşpiyel/çamurluk paslanmaları ve elektrik soketi oksitlenmesi"
+      ],
+      "advice": "En sorunsuz günlük kullanım için 1998-2000 model 1.6e Alize veya RNE (klimalı, hidrolik direksiyonlu) seçin."
+    },
+    {
+      "id": "renault-19-hb",
+      "brand": "Renault",
+      "model": "19 Hatchback (5 Kapı / 16V)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli"
+      ],
+      "fuelType": "Benzin / LPG",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "1988 – 2000",
+      "summary": "Giorgetto Giugiaro tasarımı, pratik 5 kapılı gövdesi ve 137 HP'lik efsane 16V seçeneğiyle Europa HB.",
+      "image": "assets/images/cars/renault-19-hb.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.4 Energy (80 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L E6J / E7J Energy (1390 cc)",
+          "guc": "80 HP / 107 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "7.8 - 9.2 L LPG / 100 km"
+        },
+        {
+          "label": "1.6e (90 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 L K7M Enjeksiyon (1598 cc)",
+          "guc": "90 HP / 131 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "8.3 - 9.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.8 16V (137 HP)",
+          "fuel": "Benzinli",
+          "motor": "1.8 L F7P DOHC 16V (1764 cc)",
+          "guc": "137 HP / 161 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "8.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 Energy / 1.6e + LPG",
+        "guc": "80 - 90 HP / 131 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "8.3 L LPG / 100 km"
+      },
+      "pros": [
+        "386 L bagaj (koltuklar yatınca 1310 L) ile pratik Hatchback yükleme",
+        "1.8 16V versiyonunda 8.5 sn 0-100 km/s ile döneminin hot-hatch performansı",
+        "Ucuz parça ve kolay LPG uyumu"
+      ],
+      "chronics": [
+        "Arka torsiyon ve ön takım burç aşınmaları",
+        "Sunroof'lu RT/16V versiyonlarda su tahliye kanallarının tıkanması",
+        "Karbüratörlü erken serilerde jikle ve rölanti dalgalanması"
+      ],
+      "advice": "Ekonomik şehir içi için 1.4/1.6e LPG; koleksiyon ve performans için orijinal 1.8 16V çok değerlidir."
     }
   ],
   "about": {
