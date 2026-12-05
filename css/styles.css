@@ -2302,7 +2302,9 @@ main.is-page-mode > section.is-active-page {
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 0.92rem;
-  cursor: pointer;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
   box-shadow: var(--shadow-lg);
   transition: transform var(--transition), background-color var(--transition);
 }
@@ -2310,6 +2312,11 @@ main.is-page-mode > section.is-active-page {
 .bot-launcher:hover {
   transform: translateY(-2px);
   background-color: var(--accent-dark-hover);
+}
+
+.bot-widget.is-dragging .bot-launcher,
+.bot-widget.is-dragging .bot-window__header {
+  cursor: grabbing;
 }
 
 .bot-window {
@@ -2335,6 +2342,9 @@ main.is-page-mode > section.is-active-page {
   padding: 14px 16px;
   background-color: var(--bg-secondary);
   border-bottom: 1px solid var(--border-color);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
 }
 
 .bot-window__identity {

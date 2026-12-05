@@ -1569,7 +1569,113 @@
       }
     };
 
-    launcher.addEventListener("click", () => setOpen(win.hidden));
+    const widget = $("#bot-widget");
+    const header = $(".bot-window__header", win);
+    const POS_KEY = "otorehber-bot-pos";
+    let suppressNextClick = false;
+
+    const updateOpenDirection = (left, top) => {
+      if (!widget) return;
+      const inBottomHalf = top > window.innerHeight * 0.45;
+      const inRightHalf = left > window.innerWidth * 0.45;
+      widget.style.flexDirection = inBottomHalf ? "column" : "column-reverse";
+      widget.style.alignItems = inRightHalf ? "flex-end" : "flex-start";
+    };
+
+    const applyWidgetPos = (left, top) => {
+      if (!widget) return;
+      const margin = 8;
+      const maxLeft = Math.max(margin, window.innerWidth - widget.offsetWidth - margin);
+      const maxTop = Math.max(margin, window.innerHeight - widget.offsetHeight - margin);
+      const clampedLeft = Math.min(Math.max(margin, left), maxLeft);
+      const clampedTop = Math.min(Math.max(margin, top), maxTop);
+      widget.style.left = `${clampedLeft}px`;
+      widget.style.top = `${clampedTop}px`;
+      widget.style.right = "auto";
+      widget.style.bottom = "auto";
+      updateOpenDirection(clampedLeft, clampedTop);
+      return { left: clampedLeft, top: clampedTop };
+    };
+
+    try {
+      const savedPos = JSON.parse(localStorage.getItem(POS_KEY) || "null");
+      if (savedPos && typeof savedPos.left === "number" && typeof savedPos.top === "number") {
+        applyWidgetPos(savedPos.left, savedPos.top);
+      }
+    } catch {
+      // ignore invalid storage
+    }
+
+    const bindDragHandle = (handle) => {
+      if (!handle || !widget) return;
+      handle.addEventListener("pointerdown", (e) => {
+        if (e.button !== 0 && e.pointerType === "mouse") return;
+        if (e.target.closest("#bot-close-btn")) return;
+
+        const rect = widget.getBoundingClientRect();
+        const startX = e.clientX;
+        const startY = e.clientY;
+        const startLeft = rect.left;
+        const startTop = rect.top;
+        let moved = false;
+
+        handle.setPointerCapture?.(e.pointerId);
+
+        const onMove = (ev) => {
+          const dx = ev.clientX - startX;
+          const dy = ev.clientY - startY;
+          if (!moved && Math.hypot(dx, dy) > 5) {
+            moved = true;
+            widget.classList.add("is-dragging");
+          }
+          if (moved) {
+            applyWidgetPos(startLeft + dx, startTop + dy);
+          }
+        };
+
+        const onUp = (ev) => {
+          handle.releasePointerCapture?.(ev.pointerId);
+          window.removeEventListener("pointermove", onMove);
+          window.removeEventListener("pointerup", onUp);
+          window.removeEventListener("pointercancel", onUp);
+          widget.classList.remove("is-dragging");
+
+          if (moved) {
+            suppressNextClick = true;
+            setTimeout(() => {
+              suppressNextClick = false;
+            }, 60);
+            const finalRect = widget.getBoundingClientRect();
+            const saved = applyWidgetPos(finalRect.left, finalRect.top);
+            if (saved) {
+              localStorage.setItem(POS_KEY, JSON.stringify(saved));
+            }
+          }
+        };
+
+        window.addEventListener("pointermove", onMove);
+        window.addEventListener("pointerup", onUp);
+        window.addEventListener("pointercancel", onUp);
+      });
+    };
+
+    bindDragHandle(launcher);
+    bindDragHandle(header);
+
+    window.addEventListener("resize", () => {
+      if (!widget || !widget.style.left) return;
+      const rect = widget.getBoundingClientRect();
+      applyWidgetPos(rect.left, rect.top);
+    });
+
+    launcher.addEventListener("click", () => {
+      if (suppressNextClick) return;
+      setOpen(win.hidden);
+      if (widget && widget.style.left) {
+        const rect = widget.getBoundingClientRect();
+        applyWidgetPos(rect.left, rect.top);
+      }
+    });
     closeBtn.addEventListener("click", () => setOpen(false));
 
     form.addEventListener("submit", (e) => {
