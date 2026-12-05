@@ -132,6 +132,7 @@ window.SITE_DATA = {
   "fuelCategories": [
     "Tümü",
     "Benzinli",
+    "LPG",
     "Dizel",
     "Hibrit",
     "Elektrikli"
@@ -160,6 +161,7 @@ window.SITE_DATA = {
     "Opel",
     "Honda",
     "Dacia",
+    "Tofaş",
     "Kia",
     "Volvo",
     "Nissan",
@@ -8746,6 +8748,294 @@ window.SITE_DATA = {
         "Kamera tabanlı Tesla Vision'ın dar parklarda mesafe sapması"
       ],
       "advice": "Şehir içi ve günlük kullanım için LFP bataryalı RWD (%100 şarj edilebilir) çok avantajlıdır."
+    },
+    {
+      "id": "tofas-dogan-slx",
+      "brand": "Tofaş",
+      "model": "Doğan SLX (1.6 / 1.6 i.e.)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli"
+      ],
+      "fuelType": "Benzin / LPG",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "1993 – 2002",
+      "summary": "Türk otomotiv tarihinin efsanesi; hidrolik direksiyon, ön cam otomatiği ve LPG uyumuyla Doğan SLX.",
+      "image": "assets/images/cars/tofas-dogan-slx.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.6 Karbüratörlü (82 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 L Tempra Motor SOHC (1581 cc)",
+          "guc": "82 HP / 130 Nm",
+          "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+          "tuketim": "9.5 - 11.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.6 i.e. Enjeksiyonlu (83 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 i.e. Tek Nokta Enjeksiyon (1581 cc)",
+          "guc": "83 HP / 127 Nm",
+          "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+          "tuketim": "8.8 - 10.5 L LPG / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 i.e. / Tempra SOHC + LPG",
+        "guc": "83 HP / 127 Nm",
+        "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+        "tuketim": "9.0 L LPG / 100 km"
+      },
+      "pros": [
+        "Yedek parça bulunabilirliği ve tamir/bakım maliyetinin çok düşük olması",
+        "SLX donanımında hidrolik direksiyon, elektrikli ön camlar ve kadife döşeme",
+        "LPG sistemleriyle tam uyum ve mekanik sadelik"
+      ],
+      "chronics": [
+        "Kasa, taban sacı ve çamurluk ağızlarında paslanma/çürüme riski",
+        "Diferansiyel (arka aks) uğultusu ve şaft balansı",
+        "Yüksek hızda yol tutuş ve pasif güvenlik donanımlarının olmaması"
+      ],
+      "advice": "Alırken şasi ve taban sacında çürük olmamasına, motorun hararet yapmamasına ve 1.6 i.e. yüksek torpido serilerinin temizliğine dikkat edin."
+    },
+    {
+      "id": "tofas-sahin",
+      "brand": "Tofaş",
+      "model": "Şahin / Şahin S",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli"
+      ],
+      "fuelType": "Benzin / LPG",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "1981 – 2002",
+      "summary": "Arkadan itişli klasik Tofaş sedanı; mekanik dayanıklılığı ve LPG ekonomisiyle her ustanın bildiği araç.",
+      "image": "assets/images/cars/tofas-sahin.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.4 Karbüratörlü (70 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L OHV/SOHC (1372 cc)",
+          "guc": "70 HP / 106 Nm",
+          "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+          "tuketim": "9.0 - 10.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.6 S / 1.6 i.e. (80 - 83 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 L Tempra Motor + LPG",
+          "guc": "80 - 83 HP / 130 Nm",
+          "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+          "tuketim": "9.5 - 11.0 L LPG / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 L SOHC + LPG",
+        "guc": "80 HP / 130 Nm",
+        "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+        "tuketim": "9.5 L LPG / 100 km"
+      },
+      "pros": [
+        "En ucuz yedek parça ve Türkiye'nin her köyünde tamir imkanı",
+        "Bozuk yol ve yüksek ağırlığa dayanıklı basit mekanik yapı",
+        "LPG ile ekonomik günlük kullanım"
+      ],
+      "chronics": [
+        "Kaporta çürümeleri (özellikle marşpiyel ve bagaj havuzu)",
+        "Karbüratör ve LPG mikseri ayar kaçması, kışın soğukta geç çalışma",
+        "Fren ve çarpışma güvenliğinin günümüz standartlarının çok gerisinde kalması"
+      ],
+      "advice": "1995 sonrası Tempra motorlu (Şahin S) veya 1.6 i.e. versiyonlar çekiş ve parça açısından daha avantajlıdır."
+    },
+    {
+      "id": "tofas-kartal",
+      "brand": "Tofaş",
+      "model": "Kartal / Kartal SLX",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli"
+      ],
+      "fuelType": "Benzin / LPG",
+      "isSuv": false,
+      "segment": "Station Wagon",
+      "years": "1983 – 2002",
+      "summary": "Geniş yükleme alanı, yüksek arka makas/süspansiyon dayanımı ve LPG uyumuyla efsane Station Wagon.",
+      "image": "assets/images/cars/tofas-kartal.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.6 Karbüratörlü (82 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 L Tempra Motor SOHC",
+          "guc": "82 HP / 130 Nm",
+          "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+          "tuketim": "10.0 - 11.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.6 i.e. SLX (83 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 i.e. Enjeksiyon + LPG",
+          "guc": "83 HP / 127 Nm",
+          "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+          "tuketim": "9.5 - 11.0 L LPG / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 i.e. SLX + LPG",
+        "guc": "83 HP / 127 Nm",
+        "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+        "tuketim": "10.0 L LPG / 100 km"
+      },
+      "pros": [
+        "530 L+ (koltuklar yatınca 1500 L+) geniş bagaj ve yük taşıma kapasitesi",
+        "Ağır yüke dayanıklı arka süspansiyon ve yerden yükseklik",
+        "Çok düşük bakım ve LPG işletme maliyeti"
+      ],
+      "chronics": [
+        "Arka bagaj kapağı ve çamurluk içi paslanmalar",
+        "Yüklü kullanımda diferansiyel ve baskı balata aşınması",
+        "Kabin içi ses yalıtımının zayıf olması"
+      ],
+      "advice": "Hem aile hem iş/yük taşıma için hidrolik direksiyonlu Kartal SLX 1.6 i.e. tercih edilmelidir."
+    },
+    {
+      "id": "tofas-serce",
+      "brand": "Tofaş",
+      "model": "Serçe (Murat 124)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli"
+      ],
+      "fuelType": "Benzin / LPG",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "1984 – 1994",
+      "summary": "Murat 124'ün yenilenen yüzü; kompakt boyutları, sade mekaniği ve nostaljik tasarımıyla klasik Tofaş.",
+      "image": "assets/images/cars/tofas-serce.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.3 Karbüratörlü (65 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.3 L OHV 4 Silindir (1297 cc)",
+          "guc": "65 HP / 94 Nm",
+          "sanziman": "4 / 5 İleri Manuel (Arkadan İtiş)",
+          "tuketim": "8.5 - 10.0 L LPG / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.3 L OHV + LPG",
+        "guc": "65 HP / 94 Nm",
+        "sanziman": "5 İleri Manuel (Arkadan İtiş)",
+        "tuketim": "9.0 L LPG / 100 km"
+      },
+      "pros": [
+        "920 kg hafif gövde sayesinde şehir içinde seri ve pratik sürüş",
+        "Klasik ve koleksiyonluk görünüm",
+        "Basit mekanik yapı ve ucuz parça"
+      ],
+      "chronics": [
+        "Yaş kaynaklı kaporta çürümesi ve elektrik tesisatı oksitlenmesi",
+        "4 ileri şanzımanlı eski serilerde uzun yolda yüksek devir",
+        "Hidrolik direksiyon ve klima bulunmaması"
+      ],
+      "advice": "Nostaljik şehir içi kullanım için 5 ileri şanzımanlı, orijinal kaportalı Serçe modelleri aranmalıdır."
+    },
+    {
+      "id": "renault-toros",
+      "brand": "Renault",
+      "model": "12 Toros (Sedan)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli"
+      ],
+      "fuelType": "Benzin / LPG",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "1989 – 2000",
+      "summary": "Anadolu yollarının yenilmez efsanesi; bozuk yol dayanıklılığı, yumuşak süspansiyonu ve LPG uyumuyla Toros.",
+      "image": "assets/images/cars/renault-toros.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.4 Karbüratörlü (61 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L Cléon-Fonte 4 Silindir (1397 cc)",
+          "guc": "61 HP / 101 Nm",
+          "sanziman": "4 / 5 İleri Manuel (Önden Çekiş)",
+          "tuketim": "8.5 - 10.0 L LPG / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 L Cléon-Fonte + LPG",
+        "guc": "61 HP / 101 Nm",
+        "sanziman": "5 İleri Manuel (Önden Çekiş)",
+        "tuketim": "9.0 L LPG / 100 km"
+      },
+      "pros": [
+        "Önden çekiş ve yüksek yerden açıklık sayesinde kar, çamur ve bozuk yolda üstün tutunma",
+        "Çok yumuşak uzun stroklu süspansiyon konforu",
+        "Mekanik ömürlük 1.4 motor ve yaygın parça"
+      ],
+      "chronics": [
+        "Yaşlanan araçlarda ön düzen, aks körüğü ve kaporta paslanmaları",
+        "Hidrolik direksiyon olmaması (park manevralarında ağır)",
+        "Otoyol hızlarında yüksek motor ve rüzgar sesi"
+      ],
+      "advice": "Köy, yayla ve bozuk zemin kullanımı için 5 ileri şanzımanlı 1995-2000 model arası Toros en sağlam tercihtir."
+    },
+    {
+      "id": "renault-toros-sw",
+      "brand": "Renault",
+      "model": "12 Toros SW (Station Wagon)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "LPG",
+        "Benzinli"
+      ],
+      "fuelType": "Benzin / LPG",
+      "isSuv": false,
+      "segment": "Station Wagon",
+      "years": "1989 – 2000",
+      "summary": "Toros'un dev bagajlı Station Wagon gövdesi; dağ, bağ-bahçe ve aile kullanımının klasik iş ortağı.",
+      "image": "assets/images/cars/renault-toros-sw.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.4 Karbüratörlü SW (61 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.4 L Cléon-Fonte (1397 cc) + LPG",
+          "guc": "61 HP / 101 Nm",
+          "sanziman": "5 İleri Manuel (Önden Çekiş)",
+          "tuketim": "9.0 - 10.5 L LPG / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 L Cléon-Fonte + LPG",
+        "guc": "61 HP / 101 Nm",
+        "sanziman": "5 İleri Manuel (Önden Çekiş)",
+        "tuketim": "9.5 L LPG / 100 km"
+      },
+      "pros": [
+        "Geniş ve düz yükleme tabanlı Station Wagon bagaj (1650 L'ye kadar)",
+        "Önden çekiş avantajıyla kışın ve eğimli toprak yollarda yüksek çekiş",
+        "LPG ile çok düşük yakıt ve bakım gideri"
+      ],
+      "chronics": [
+        "Arka bagaj kapağı fitilleri ve çamurluk içlerinde paslanma",
+        "Yüklü kullanımda karbüratör/debriyaj bakımı ihtiyacı",
+        "Aktif/pasif güvenlik donanımlarının bulunmaması"
+      ],
+      "advice": "Şasi ve taban sacı sağlam, 5 ileri şanzımanlı ve ruhsata işli LPG'li Toros SW modellerini tercih edin."
     }
   ],
   "about": {
