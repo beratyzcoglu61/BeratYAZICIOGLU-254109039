@@ -12095,6 +12095,1904 @@ window.SITE_DATA = {
         "Çok sınırlı üretim ve milyon dolarlık bakım"
       ],
       "advice": "Pist rekorları için Jesko Attack, mutlak son hız için Jesko Absolut geliştirilmiştir."
+    },
+    {
+      "id": "volvo-xc90",
+      "brand": "Volvo",
+      "model": "XC90 (II)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel",
+        "Benzinli"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": true,
+      "segment": "Lüks SUV",
+      "years": "2015 – Güncel",
+      "summary": "7 kişilik İskandinav amiral gemisi; güvenlik standardı, B5/B6 Mild Hybrid ve 455 HP T8 Recharge PHEV ile.",
+      "image": "assets/images/cars/volvo-xc90.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "B5 AWD Mild Hybrid (250 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + 48V Mild Hybrid",
+          "guc": "250 HP / 350 Nm",
+          "sanziman": "8 İleri Geartronic Otomatik (AWD)",
+          "tuketim": "8.6 L / 100 km"
+        },
+        {
+          "label": "D5 AWD Dizel (235 HP)",
+          "fuel": "Dizel",
+          "motor": "2.0 L PowerPulse Twin-Turbo Dizel",
+          "guc": "235 HP / 480 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "6.5 L / 100 km"
+        },
+        {
+          "label": "T8 Recharge PHEV (455 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + Arka Elektrik Motoru (18.8 kWh)",
+          "guc": "455 HP / 709 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "1.5 L / 100 km (~70 km EV)"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 B5 / T8 PHEV / D5",
+        "guc": "235 - 455 HP / 709 Nm",
+        "sanziman": "8 İleri Geartronic (AWD)",
+        "tuketim": "1.5 - 8.6 L / 100 km"
+      },
+      "pros": [
+        "Gerçek 7 kişilik koltuk düzeni ve sınıfının en yüksek pasif/aktif güvenlik donanımı",
+        "Bowers & Wilkins ses sistemi ve sakin İskandinav kabin kalitesi",
+        "T8 Recharge'da 70 km elektrikli menzil ve 455 HP performans"
+      ],
+      "chronics": [
+        "2015-2018 ilk D5 motorlarda PowerPulse hava hortumu patlaması",
+        "Havalı süspansiyon kompresörü masrafı (yüksek kilometrede)",
+        "2.2+ ton ağırlık nedeniyle B5 versiyonun yüksek yakıt tüketimi"
+      ],
+      "advice": "Şehir içi elektrikli sürüş ve güç için 2022+ T8 Recharge (18.8 kWh) en başarılı versiyondur."
+    },
+    {
+      "id": "volvo-xc40",
+      "brand": "Volvo",
+      "model": "XC40 / EX40 (Recharge)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzin / Hibrit / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "Avrupa Yılın Otomobili ödüllü kompakt Volvo SUV; B3/B4 benzinli, T5 PHEV ve 408 HP EX40 elektrikli ile.",
+      "image": "assets/images/cars/volvo-xc40.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "B3 / B4 Mild Hybrid (163 - 197 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + 48V Mild Hybrid",
+          "guc": "163 - 197 HP / 300 Nm",
+          "sanziman": "7 İleri DCT Otomatik",
+          "tuketim": "6.8 L / 100 km"
+        },
+        {
+          "label": "T5 Recharge PHEV (262 HP)",
+          "fuel": "Hibrit",
+          "motor": "1.5 L Turbo + Elektrik Motoru",
+          "guc": "262 HP / 425 Nm",
+          "sanziman": "7 İleri DCT Otomatik",
+          "tuketim": "2.1 L / 100 km (~45 km EV)"
+        },
+        {
+          "label": "EX40 Electric (252 / 408 HP)",
+          "fuel": "Elektrikli",
+          "motor": "82 kWh Tek / Çift Elektrik Motoru",
+          "guc": "252 - 408 HP / 670 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "16.8 kWh / 100 km (~570 km WLTP)"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 B4 Hybrid / EX40 82 kWh",
+        "guc": "163 - 408 HP",
+        "sanziman": "7 DCT / Tek Vites Otomatik",
+        "tuketim": "6.8 L / 570 km WLTP"
+      },
+      "pros": [
+        "Yüksek oturma pozisyonu, akıllı kapı içi eşya gözleri ve 452 L bagaj",
+        "Google Automotive işletim sistemli hızlı arayüz (2022+)",
+        "EX40 Single Motor Extended Range'de 570+ km menzil"
+      ],
+      "chronics": [
+        "1.5 T3/T5 3 silindirli eski serilerde şehir içi yakıt tüketiminin yüksek olması",
+        "Arka kapı camlarının biraz küçük ve dik arka sırtlık açısı",
+        "20 inç jantlı R-Design/Plus paketlerde sert süspansiyon"
+      ],
+      "advice": "İçten yanmalıda 4 silindirli B4 Mild Hybrid; elektriklide arkadan itişli EX40 Extended Range seçin."
+    },
+    {
+      "id": "volvo-ex30",
+      "brand": "Volvo",
+      "model": "EX30",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli B-SUV",
+      "years": "2024 – Güncel",
+      "summary": "Volvo'nun en çevik ve en hızlı hızlanan kompakt elektrikli SUV'u; 3.6 sn 0-100 ve 476 km menzil.",
+      "image": "assets/images/cars/volvo-ex30.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Single Motor Extended Range (272 HP)",
+          "fuel": "Elektrikli",
+          "motor": "69 kWh NMC Batarya (RWD)",
+          "guc": "272 HP / 343 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "17.0 kWh / 100 km (~476 km WLTP)"
+        },
+        {
+          "label": "Twin Motor Performance (428 HP)",
+          "fuel": "Elektrikli",
+          "motor": "69 kWh Çift Motor (AWD)",
+          "guc": "428 HP / 543 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "0-100: 3.6 sn | ~450 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "69 kWh Elektrik Motoru",
+        "guc": "272 - 428 HP / 543 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "0-100: 3.6 - 5.3 sn | 476 km"
+      },
+      "pros": [
+        "Twin Motor'da 3.6 sn 0-100 km/s ile süper spor ivmelenme",
+        "Harman Kardon soundbar ses sistemi ve geri dönüştürülmüş şık İskandinav malzemeler",
+        "153 kW DC hızlı şarj (26 dk %10-%80)"
+      ],
+      "chronics": [
+        "Sürücü önünde gösterge paneli olmaması (her şey orta ekranda)",
+        "Arka diz mesafesi ve 318 L bagajın aileler için küçük kalması",
+        "İlk yazılım sürümlerinde dokunmatik ekran tepki hataları"
+      ],
+      "advice": "Şehir içi ve uzun menzil için Single Motor Extended Range (272 HP) fiyat/performans açısından idealdir."
+    },
+    {
+      "id": "volvo-ex90",
+      "brand": "Volvo",
+      "model": "EX90",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli Lüks SUV",
+      "years": "2024 – Güncel",
+      "summary": "Tavan LiDAR sensörü, 111 kWh bataryası ve 600 km menziliyle Volvo'nun elektrikli 7 kişilik amiral gemisi.",
+      "image": "assets/images/cars/volvo-ex90.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Twin Motor (408 HP / 111 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "111 kWh Çift Elektrik Motoru (AWD)",
+          "guc": "408 HP / 770 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "20.9 kWh / 100 km (~600 km WLTP)"
+        },
+        {
+          "label": "Twin Motor Performance (517 HP)",
+          "fuel": "Elektrikli",
+          "motor": "111 kWh Çift Elektrik Motoru (AWD)",
+          "guc": "517 HP / 910 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "0-100: 4.9 sn | ~585 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "111 kWh Çift Elektrik Motoru",
+        "guc": "408 - 517 HP / 910 Nm",
+        "sanziman": "Tek Vites Otomatik (AWD)",
+        "tuketim": "0-100: 4.9 sn | 600 km WLTP"
+      },
+      "pros": [
+        "250 metre ötesini görebilen standart LiDAR güvenlik kalkanı",
+        "Dolby Atmos destekli 25 hoparlörlü Bowers & Wilkins ses sistemi",
+        "250 kW DC hızlı şarj ve 7 kişilik sessiz kabin"
+      ],
+      "chronics": [
+        "2.8 tonun üzerindeki yüksek boş ağırlık",
+        "İlk teslimatlarda bazı otonom yazılım özelliklerinin OTA güncellemeyle açılması",
+        "Yüksek satın alma maliyeti"
+      ],
+      "advice": "7 kişilik tam elektrikli lüks ve güvenlik zirvesi arayanlar için Twin Motor 408 HP yeterlidir."
+    },
+    {
+      "id": "volvo-s60",
+      "brand": "Volvo",
+      "model": "S60",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2019 – Güncel",
+      "summary": "Thor'un Çekici LED farları, sportif D-Sedan silüeti ve 455 HP T8 Recharge seçeneğiyle S60.",
+      "image": "assets/images/cars/volvo-s60.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "B5 AWD Mild Hybrid (250 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + 48V Mild Hybrid",
+          "guc": "250 HP / 350 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "7.5 L / 100 km"
+        },
+        {
+          "label": "T8 Recharge PHEV (455 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + Elektrik Motoru",
+          "guc": "455 HP / 709 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "0-100: 4.6 sn | ~90 km EV"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 B5 Hybrid / T8 PHEV",
+        "guc": "250 - 455 HP / 709 Nm",
+        "sanziman": "8 İleri Geartronic (AWD)",
+        "tuketim": "1.2 - 7.5 L / 100 km"
+      },
+      "pros": [
+        "Ortopedik konforlu Volvo koltukları ve yüksek çarpışma güvenliği",
+        "T8 Recharge'da 4.6 sn 0-100 km/s ile M340i seviyesinde hızlanma",
+        "Sade ve kaliteli İskandinav iç mekan"
+      ],
+      "chronics": [
+        "442 L bagaj hacminin rakiplerinden biraz küçük olması",
+        "2019 sonrası dizel seçeneğinin sunulmaması",
+        "180 km/s elektronik hız limiti (2021+ modellerde)"
+      ],
+      "advice": "Performans ve düşük tüketim bir arada olsun diyorsanız T8 Recharge; klasik kullanım için B5 AWD seçin."
+    },
+    {
+      "id": "volvo-s90",
+      "brand": "Volvo",
+      "model": "S90",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Makam Sedan",
+      "years": "2016 – Güncel",
+      "summary": "Orrefors kristal vites topuzu, dev arka diz mesafesi ve 455 HP T8 PHEV ile E-Segment lüks sedan.",
+      "image": "assets/images/cars/volvo-s90.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "D5 AWD Dizel (235 HP)",
+          "fuel": "Dizel",
+          "motor": "2.0 L PowerPulse Twin-Turbo Dizel",
+          "guc": "235 HP / 480 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "5.4 L / 100 km"
+        },
+        {
+          "label": "B5 / B6 Mild Hybrid (250 - 300 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + 48V Mild Hybrid",
+          "guc": "250 - 300 HP / 420 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "7.8 L / 100 km"
+        },
+        {
+          "label": "T8 Recharge PHEV (455 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + e-Motor (18.8 kWh)",
+          "guc": "455 HP / 709 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "1.0 L / 100 km (~88 km EV)"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 D5 / B6 / T8 Recharge",
+        "guc": "235 - 455 HP / 709 Nm",
+        "sanziman": "8 İleri Geartronic (AWD)",
+        "tuketim": "1.0 - 7.8 L / 100 km"
+      },
+      "pros": [
+        "Arka koltuklarda makam aracı seviyesinde diz mesafesi ve konfor",
+        "Bowers & Wilkins ses sistemi ve gerçek açık gözenekli ahşap trimler",
+        "Pilot Assist yarı otonom sürüşün uzun yoldaki akıcılığı"
+      ],
+      "chronics": [
+        "2016-2019 D5 modellerde PowerPulse hortum arızası",
+        "BMW 5 Serisi'ne göre daha yumuşak ve az sportif direksiyon hissi",
+        "5.0 metrelik gövde nedeniyle dar şehir içi park"
+      ],
+      "advice": "Makam konforu ve uzun yol için D5 Inscription veya yeni nesil T8 Recharge Inscription/Ultimate seçin."
+    },
+    {
+      "id": "volvo-v60",
+      "brand": "Volvo",
+      "model": "V60 / V60 Cross Country",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": true,
+      "segment": "Station Wagon",
+      "years": "2018 – Güncel",
+      "summary": "210 mm yerden yüksekliğiyle (Cross Country) SUV kadar pratik, sedan kadar şık İskandinav Station Wagon.",
+      "image": "assets/images/cars/volvo-v60.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "B4 / B5 AWD Mild Hybrid (197 - 250 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + 48V Mild Hybrid",
+          "guc": "197 - 250 HP / 350 Nm",
+          "sanziman": "8 İleri Geartronic",
+          "tuketim": "7.2 L / 100 km"
+        },
+        {
+          "label": "D4 Dizel (190 HP)",
+          "fuel": "Dizel",
+          "motor": "2.0 L Twin-Turbo Dizel",
+          "guc": "190 HP / 400 Nm",
+          "sanziman": "8 İleri Geartronic",
+          "tuketim": "4.9 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 B4/B5 Hybrid / D4 Dizel",
+        "guc": "190 - 250 HP / 400 Nm",
+        "sanziman": "8 İleri Geartronic",
+        "tuketim": "4.9 - 7.2 L / 100 km"
+      },
+      "pros": [
+        "529 L (yatınca 1441 L) düz yükleme tabanlı geniş bagaj",
+        "Cross Country'de 210 mm yerden yükseklik ve standart AWD",
+        "SUV'lara göre daha düşük ağırlık merkezi ve daha iyi yol tutuş"
+      ],
+      "chronics": [
+        "Türkiye'de ikinci el pazarının XC60'a göre daha dar olması",
+        "Arka orta koltukta şaft tüneli yüksekliği",
+        "Orta ekran üzerinden klima kontrolü"
+      ],
+      "advice": "SUV istemeyen ama 4x4 ve yüksek taban arayan aileler için V60 Cross Country B5 AWD mükemmeldir."
+    },
+    {
+      "id": "volvo-v90",
+      "brand": "Volvo",
+      "model": "V90 Cross Country",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": true,
+      "segment": "Lüks Station Wagon",
+      "years": "2017 – Güncel",
+      "summary": "Zorlu kış koşulları için üretilmiş, 560 L bagajlı, 210 mm yüksekliğinde lüks Cross Country.",
+      "image": "assets/images/cars/volvo-v90.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "B5 / B6 AWD Mild Hybrid (250 - 300 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.0 L Turbo + 48V Mild Hybrid",
+          "guc": "250 - 300 HP / 420 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "8.1 L / 100 km"
+        },
+        {
+          "label": "D5 AWD Dizel (235 HP)",
+          "fuel": "Dizel",
+          "motor": "2.0 L PowerPulse Dizel",
+          "guc": "235 HP / 480 Nm",
+          "sanziman": "8 İleri Geartronic (AWD)",
+          "tuketim": "5.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 B6 Hybrid / D5 Dizel",
+        "guc": "235 - 300 HP / 480 Nm",
+        "sanziman": "8 İleri Geartronic (AWD)",
+        "tuketim": "5.7 - 8.1 L / 100 km"
+      },
+      "pros": [
+        "560 L - 1526 L dev bagaj ve lüks S90 konforu",
+        "Karda ve bozuk yolda yüksek AWD kabiliyeti",
+        "Nadirliği sayesinde yüksek prestij"
+      ],
+      "chronics": [
+        "4.95 metrelik uzunluk nedeniyle dar park yerlerinde zorluk",
+        "D5 PowerPulse hortum hassasiyeti",
+        "Yüksek ikinci el bekleme süresi"
+      ],
+      "advice": "Uzun yol ve kayak/doğa tatilleri için sınıfının en şık lüks SW'sidir."
+    },
+    {
+      "id": "volvo-v40",
+      "brand": "Volvo",
+      "model": "V40 / V40 Cross Country",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2012 – 2019",
+      "summary": "Yaya hava yastığı, sağlam şasisi ve ekonomik 1.5 T3 / 1.6 D2 / 2.0 D2 motorlarıyla kompakt premium Volvo.",
+      "image": "assets/images/cars/volvo-v40.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.5 T3 Benzinli (152 HP)",
+          "fuel": "Benzinli",
+          "motor": "1.5 L Turbo",
+          "guc": "152 HP / 250 Nm",
+          "sanziman": "6 İleri Geartronic Otomatik",
+          "tuketim": "6.3 L / 100 km"
+        },
+        {
+          "label": "1.6 D2 / 2.0 D2 Dizel (115 - 120 HP)",
+          "fuel": "Dizel",
+          "motor": "1.6 / 2.0 L Turbo Dizel",
+          "guc": "115 - 120 HP / 280 Nm",
+          "sanziman": "6 Manuel / 6 Powershift / 6 Geartronic",
+          "tuketim": "3.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 T3 / 2.0 D2",
+        "guc": "120 - 152 HP / 280 Nm",
+        "sanziman": "6 İleri Geartronic",
+        "tuketim": "3.8 - 6.3 L / 100 km"
+      },
+      "pros": [
+        "Sınıfının en yüksek Euro NCAP güvenlik puanı (yaya hava yastığı dahil)",
+        "Kaliteli malzeme ve konforlu ön koltuklar",
+        "Geartronic tam otomatik şanzımanın sorunsuzluğu (2015+)"
+      ],
+      "chronics": [
+        "2013-2015 arası 1.6 D2 Powershift (kuru çift kavrama) şanzıman masrafları",
+        "335 L bagaj ve dar arka cam görüşü",
+        "1.5 T3'ün şehir içi 8-9 L tüketimi"
+      ],
+      "advice": "2016 sonrası Geartronic tam otomatik şanzımanlı 1.5 T3 veya 2.0 D2 seçin; eski Powershift'ten kaçının."
+    },
+    {
+      "id": "ferrari-488",
+      "brand": "Ferrari",
+      "model": "488 GTB / Pista",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2015 – 2020",
+      "summary": "3.9 L Twin-Turbo V8 ile 670 - 720 HP üreten, F1 teknolojili aktif aerodinamik Ferrari.",
+      "image": "assets/images/cars/ferrari-488.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "488 GTB / Spider 3.9 V8 (670 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.9 L F154CB V8 Twin-Turbo",
+          "guc": "670 HP / 760 Nm",
+          "sanziman": "7 İleri F1 DCT (RWD)",
+          "tuketim": "11.4 L / 100 km (0-100: 3.0 sn)"
+        },
+        {
+          "label": "488 Pista (720 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.9 L V8 Twin-Turbo (S-Duct Aero)",
+          "guc": "720 HP / 770 Nm",
+          "sanziman": "7 İleri F1 DCT (RWD)",
+          "tuketim": "0-100: 2.85 sn | 340 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "3.9 L V8 Twin-Turbo",
+        "guc": "670 - 720 HP / 770 Nm",
+        "sanziman": "7 İleri F1 DCT",
+        "tuketim": "0-100: 2.85 - 3.0 sn"
+      },
+      "pros": [
+        "Turbo gecikmesi neredeyse sıfır olan değişken tork yönetimli V8 motor",
+        "Side Slip Control (SSC2) ile kontrollü ve güvenli yanlama/viraj çıkışı",
+        "488 Pista'nın yüksek koleksiyon değeri"
+      ],
+      "chronics": [
+        "Ses seviyesinin atmosferik 458 Italia'ya göre daha tok/kısık kalması",
+        "Yüksek kilometrede turbo ve manifold ısı kalkanı kontrolü",
+        "Dar kapı eşiği ve sınırlı bagaj"
+      ],
+      "advice": "Performans ve tork patlaması için 488 GTB; pist ve koleksiyon için 488 Pista zirvedir."
+    },
+    {
+      "id": "ferrari-f8",
+      "brand": "Ferrari",
+      "model": "F8 Tributo / Spider",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2019 – 2023",
+      "summary": "Ferrari'nin son saf benzinli ortadan V8 modeli; Pista motorlu 720 HP güç ve F40'a selam veren arka cam.",
+      "image": "assets/images/cars/ferrari-f8.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "3.9 V8 Twin-Turbo (720 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.9 L F154CD V8 Twin-Turbo",
+          "guc": "720 HP / 770 Nm",
+          "sanziman": "7 İleri F1 DCT (RWD)",
+          "tuketim": "12.9 L / 100 km (0-100: 2.9 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "3.9 L V8 Twin-Turbo",
+        "guc": "720 HP / 770 Nm",
+        "sanziman": "7 İleri F1 DCT (RWD)",
+        "tuketim": "0-100: 2.9 sn | 340 km/s"
+      },
+      "pros": [
+        "Hibrit olmayan son ortadan V8 Ferrari olması nedeniyle yüksek değer koruması",
+        "488 Pista'nın 720 HP motorunu günlük GTB konforuyla sunması",
+        "F40'ı anımsatan Lexan motor kapağı ve çift yuvarlak stoplar"
+      ],
+      "chronics": [
+        "OPF (partikül filtresi) nedeniyle egzoz sesinin bir miktar törpülenmesi",
+        "Multimedya ekranının yolcu tarafında opsiyonel kalması",
+        "Alçak ön burun (nose lift şart)"
+      ],
+      "advice": "Hibrit istemeyenler için Ferrari'nin en olgunlaşmış son saf V8 ortadan motorlu modelidir."
+    },
+    {
+      "id": "ferrari-458",
+      "brand": "Ferrari",
+      "model": "458 Italia / Speciale",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2009 – 2015",
+      "summary": "Ferrari'nin son atmosferik ortadan V8'i; 9000 devir çeviren 4.5 L motoruyla modern klasik.",
+      "image": "assets/images/cars/ferrari-458.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "458 Italia / Spider 4.5 V8 (570 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.5 L F136FB Atmosferik V8 (9000 rpm)",
+          "guc": "570 HP / 540 Nm",
+          "sanziman": "7 İleri F1 DCT (RWD)",
+          "tuketim": "13.3 L / 100 km (0-100: 3.4 sn)"
+        },
+        {
+          "label": "458 Speciale (605 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.5 L Atmosferik V8",
+          "guc": "605 HP / 540 Nm",
+          "sanziman": "7 İleri F1 DCT",
+          "tuketim": "0-100: 3.0 sn | 325 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "4.5 L Atmosferik V8 (9000 rpm)",
+        "guc": "570 - 605 HP / 540 Nm",
+        "sanziman": "7 İleri F1 DCT",
+        "tuketim": "0-100: 3.0 - 3.4 sn"
+      },
+      "pros": [
+        "9000 devirde çığlık atan son atmosferik V8 Ferrari",
+        "Pininfarina tasarımı ve üçlü orta egzoz çıkışı",
+        "Değeri her yıl yükselen koleksiyon statüsü"
+      ],
+      "chronics": [
+        "2010-2012 erken serilerde Getrag DCT şanzıman sensörü arızası",
+        "İç mekandaki plastik düğmelerin zamanla yapışkanlaşması (sticky buttons)",
+        "Yüksek bakım maliyetleri"
+      ],
+      "advice": "Sadece ses ve analog his için bile 458 Italia / Speciale en çok aranan modern Ferrari'dir."
+    },
+    {
+      "id": "ferrari-laferrari",
+      "brand": "Ferrari",
+      "model": "LaFerrari (Coupe / Aperta)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2013 – 2018",
+      "summary": "6.3 L atmosferik V12 ve F1 HY-KERS sistemiyle 963 HP üreten Ferrari'nin hibrit hiper otomobili.",
+      "image": "assets/images/cars/ferrari-laferrari.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "6.3 V12 HY-KERS (963 HP)",
+          "fuel": "Hibrit",
+          "motor": "6.3 L Atmosferik V12 + Elektrik Motoru",
+          "guc": "963 HP / 900+ Nm",
+          "sanziman": "7 İleri F1 DCT (RWD)",
+          "tuketim": "0-100: 2.6 sn | 350+ km/s"
+        }
+      ],
+      "specs": {
+        "motor": "6.3 L V12 + HY-KERS",
+        "guc": "963 HP / 900+ Nm",
+        "sanziman": "7 İleri F1 DCT (RWD)",
+        "tuketim": "0-100: 2.6 sn | 350+ km/s"
+      },
+      "pros": [
+        "9250 devir çeviren V12 ile elektrik torkunun kusursuz birleşimi",
+        "F1 teknolojisiyle geliştirilen karbon fiber monokok şasi",
+        "499 Coupe + 210 Aperta üretimle çok yüksek müzayede değeri"
+      ],
+      "chronics": [
+        "HY-KERS yüksek voltaj bataryasının yaşa bağlı değişim maliyeti",
+        "Sabit koltuk yapısı (pedal ve direksiyon sürücüye göre ayarlanır)",
+        "Milyon dolarlık bakım ve sigorta"
+      ],
+      "advice": "Ferrari tarihinin en değerli modern hiper otomobillerinden biridir."
+    },
+    {
+      "id": "ferrari-enzo",
+      "brand": "Ferrari",
+      "model": "Enzo Ferrari",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2002 – 2004",
+      "summary": "Michael Schumacher'in geliştirme sürecine katıldığı, F1 burunlu 660 HP atmosferik V12 efsanesi.",
+      "image": "assets/images/cars/ferrari-enzo.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "6.0 V12 Atmosferik (660 HP)",
+          "fuel": "Benzinli",
+          "motor": "6.0 L Tipo F140B V12",
+          "guc": "660 HP / 657 Nm",
+          "sanziman": "6 İleri F1 Elektrohidrolik",
+          "tuketim": "0-100: 3.6 sn | 355 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "6.0 L Atmosferik V12",
+        "guc": "660 HP / 657 Nm",
+        "sanziman": "6 İleri F1 Sıralı",
+        "tuketim": "0-100: 3.6 sn | 355 km/s"
+      },
+      "pros": [
+        "F1 araçlarından doğrudan aktarılan karbon seramik fren ve aktif aero",
+        "Sadece 400 adet üretilmiş efsanevi kurucu adı mirası",
+        "Saf atmosferik V12 motor"
+      ],
+      "chronics": [
+        "Tek kavramalı F1 şanzımanın düşük hızlarda sertliği",
+        "Ön burun altı karbon splitter hassasiyeti",
+        "Çok nadir parça temini"
+      ],
+      "advice": "F40 ve F50'nin mirasçısı olarak Ferrari koleksiyonlarının taç mücevheridir."
+    },
+    {
+      "id": "ferrari-f40",
+      "brand": "Ferrari",
+      "model": "F40",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Klasik Hypercar",
+      "years": "1987 – 1992",
+      "summary": "Enzo Ferrari'nin hayattayken onayladığı son model; 1100 kg ağırlık, 478 HP V8 Twin-Turbo ve safkan analog sürüş.",
+      "image": "assets/images/cars/ferrari-f40.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "2.9 V8 Twin-Turbo (478 HP)",
+          "fuel": "Benzinli",
+          "motor": "2.9 L Tipo F120A V8 Twin-Turbo",
+          "guc": "478 HP / 577 Nm",
+          "sanziman": "5 İleri Açık Mekanizmalı Manuel",
+          "tuketim": "0-100: 4.1 sn | 324 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "2.9 L V8 Twin-Turbo",
+        "guc": "478 HP / 577 Nm",
+        "sanziman": "5 İleri Manuel (1100 kg)",
+        "tuketim": "0-100: 4.1 sn | 324 km/s"
+      },
+      "pros": [
+        "ABS, çekiş kontrolü ve hidrolik direksiyon olmayan safkan mekanik sürüş",
+        "Kevlar ve karbon fiber gövdeyle sadece 1100 kg kuru ağırlık",
+        "320 km/s barajını aşan ilk seri üretim otomobil"
+      ],
+      "chronics": [
+        "Esnek kauçuk yakıt depolarının periyodik değişim zorunluluğu",
+        "Büyük IHI turboların ani güç patlaması (turbo lag)",
+        "İç mekanda halı veya kapı kolu bile olmaması (ip çekme)"
+      ],
+      "advice": "Tüm zamanların en ikonik ve saf süper otomobili olarak kabul edilir."
+    },
+    {
+      "id": "ferrari-portofino",
+      "brand": "Ferrari",
+      "model": "Portofino M / California T",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Cabrio GT",
+      "years": "2014 – 2023",
+      "summary": "Metal açılır tavanlı (hardtop) 2+2 Ferrari GT; günlük kullanım kolaylığı ve 620 HP V8 gücü.",
+      "image": "assets/images/cars/ferrari-portofino.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "California T 3.9 V8 (560 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.9 L V8 Twin-Turbo",
+          "guc": "560 HP / 755 Nm",
+          "sanziman": "7 İleri F1 DCT",
+          "tuketim": "10.5 L / 100 km (0-100: 3.6 sn)"
+        },
+        {
+          "label": "Portofino M 3.9 V8 (620 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.9 L V8 Twin-Turbo",
+          "guc": "620 HP / 760 Nm",
+          "sanziman": "8 İleri F1 DCT",
+          "tuketim": "0-100: 3.45 sn | 320 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "3.9 L V8 Twin-Turbo",
+        "guc": "560 - 620 HP / 760 Nm",
+        "sanziman": "7 / 8 İleri F1 DCT",
+        "tuketim": "0-100: 3.45 sn | 320 km/s"
+      },
+      "pros": [
+        "14 saniyede açılan katlanır metal tavan (hem Coupe hem Cabrio)",
+        "292 L bagaj ve günlük kullanımda yüksek konfor",
+        "Portofino M'de Race sürüş modu ve 8 ileri şanzıman"
+      ],
+      "chronics": [
+        "Arka koltukların sadece çocuk/çanta için uygun olması",
+        "Katlanır tavan mekanizmasının düzenli fitil bakımı istemesi",
+        "Diğer ortadan motorlu Ferrari'lere göre biraz daha ağır burun"
+      ],
+      "advice": "İlk Ferrari deneyimi ve dört mevsim GT keyfi için Portofino M harika bir seçimdir."
+    },
+    {
+      "id": "porsche-macan",
+      "brand": "Porsche",
+      "model": "Macan / Macan Electric",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzinli / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2014 – Güncel",
+      "summary": "Sınıfının en sportif kompakt SUV'u; benzinli S/GTS ve yeni 800V Macan Electric seçenekleriyle.",
+      "image": "assets/images/cars/porsche-macan.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "Macan 2.0 Turbo (265 HP)",
+          "fuel": "Benzinli",
+          "motor": "2.0 L EA888 Turbo",
+          "guc": "265 HP / 400 Nm",
+          "sanziman": "7 İleri PDK (AWD)",
+          "tuketim": "10.1 L / 100 km"
+        },
+        {
+          "label": "Macan GTS 2.9 V6 (440 HP)",
+          "fuel": "Benzinli",
+          "motor": "2.9 L V6 Twin-Turbo",
+          "guc": "440 HP / 550 Nm",
+          "sanziman": "7 İleri PDK (AWD)",
+          "tuketim": "11.3 L / 100 km (0-100: 4.3 sn)"
+        },
+        {
+          "label": "Macan 4 / Turbo Electric (408 - 639 HP)",
+          "fuel": "Elektrikli",
+          "motor": "100 kWh PPE 800V Çift Motor",
+          "guc": "408 - 639 HP / 1130 Nm",
+          "sanziman": "Tek Vites Otomatik (AWD)",
+          "tuketim": "0-100: 3.3 sn | ~613 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "2.0T / 2.9 V6 / 100 kWh PPE",
+        "guc": "265 - 639 HP",
+        "sanziman": "7 PDK / Tek Vites",
+        "tuketim": "10.1 L / 613 km WLTP"
+      },
+      "pros": [
+        "Binek spor hatchback gibi viraj dönen şasi dengesi",
+        "Macan Electric'te 270 kW şarj (21 dk %10-%80) ve 613 km menzil",
+        "Yüksek ikinci el değer koruması"
+      ],
+      "chronics": [
+        "2014-2018 ilk V6 modellerde transfer kutusu (arazi şanzımanı) arızası ve zamanlama kapağı yağ terlemesi",
+        "Arka diz mesafesinin ve 458 L bagajın rakiplerden biraz dar olması",
+        "Opsiyon listesinin pahalı olması"
+      ],
+      "advice": "Benzinlilerde 2022+ GTS veya 2.0 T; elektriklide Macan 4 Electric en dengeli tercihlerdir."
+    },
+    {
+      "id": "porsche-panamera",
+      "brand": "Porsche",
+      "model": "Panamera (971 / 976)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Lüks Fastback Sedan",
+      "years": "2017 – Güncel",
+      "summary": "4 kişilik lüks makam konforunu 680 HP Turbo E-Hybrid ve Active Ride süspansiyonla birleştiren spor sedan.",
+      "image": "assets/images/cars/porsche-panamera.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "Panamera / 4 (2.9 V6 353 HP)",
+          "fuel": "Benzinli",
+          "motor": "2.9 L V6 Twin-Turbo",
+          "guc": "353 HP / 500 Nm",
+          "sanziman": "8 İleri PDK",
+          "tuketim": "9.7 L / 100 km"
+        },
+        {
+          "label": "4 E-Hybrid (470 HP)",
+          "fuel": "Hibrit",
+          "motor": "2.9 L V6 + Elektrik Motoru (25.9 kWh)",
+          "guc": "470 HP / 650 Nm",
+          "sanziman": "8 İleri PDK (AWD)",
+          "tuketim": "1.2 L / 100 km (~96 km EV)"
+        },
+        {
+          "label": "Turbo E-Hybrid (680 HP)",
+          "fuel": "Hibrit",
+          "motor": "4.0 L V8 Twin-Turbo + e-Motor",
+          "guc": "680 HP / 930 Nm",
+          "sanziman": "8 İleri PDK (AWD)",
+          "tuketim": "0-100: 3.2 sn | ~91 km EV"
+        }
+      ],
+      "specs": {
+        "motor": "2.9 V6 / 4.0 V8 E-Hybrid",
+        "guc": "353 - 680 HP / 930 Nm",
+        "sanziman": "8 İleri PDK",
+        "tuketim": "1.2 - 9.7 L / 100 km"
+      },
+      "pros": [
+        "911 genlerini taşıyan sürüş hassasiyeti ve liftback bagaj kolaylığı",
+        "Yeni E-Hybrid'de 96 km'ye varan elektrikli menzil",
+        "Active Ride ile çukur ve virajlarda mutlak gövde dengesi"
+      ],
+      "chronics": [
+        "Havalı süspansiyon körüklerinin yüksek kilometrede bakım ihtiyacı",
+        "4 kişilik (2+2) koltuk düzeni (orta koltuk opsiyonel ve dar)",
+        "Yüksek bakım maliyetleri"
+      ],
+      "advice": "Günlük lüks ve vergi avantajı için 4 E-Hybrid; V8 performansı için Turbo E-Hybrid öne çıkar."
+    },
+    {
+      "id": "porsche-718",
+      "brand": "Porsche",
+      "model": "718 Cayman / Boxster (GTS 4.0 / GT4 RS)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Spor Coupe / Roadster",
+      "years": "2016 – Güncel",
+      "summary": "Ortadan motorlu kusursuz şasi dengesi; 2.0/2.5 Turbo ve efsanevi 4.0 L atmosferik 6 silindir seçenekleriyle.",
+      "image": "assets/images/cars/porsche-718.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "718 2.0 Turbo (300 HP)",
+          "fuel": "Benzinli",
+          "motor": "2.0 L 4 Silindir Boxer Turbo",
+          "guc": "300 HP / 380 Nm",
+          "sanziman": "6 Manuel / 7 PDK (RWD)",
+          "tuketim": "8.9 L / 100 km (0-100: 4.9 sn)"
+        },
+        {
+          "label": "GTS 4.0 (400 HP Atmosferik)",
+          "fuel": "Benzinli",
+          "motor": "4.0 L 6 Silindir Atmosferik Boxer",
+          "guc": "400 HP / 420 Nm",
+          "sanziman": "6 Manuel / 7 PDK (RWD)",
+          "tuketim": "10.1 L / 100 km (0-100: 4.0 sn)"
+        },
+        {
+          "label": "GT4 RS / Spyder RS (500 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.0 L GT3 Atmosferik Boxer (9000 rpm)",
+          "guc": "500 HP / 450 Nm",
+          "sanziman": "7 İleri PDK",
+          "tuketim": "0-100: 3.4 sn | 315 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "2.0T / 4.0 Atmosferik Boxer",
+        "guc": "300 - 500 HP",
+        "sanziman": "6 Manuel / 7 PDK",
+        "tuketim": "0-100: 3.4 - 4.9 sn"
+      },
+      "pros": [
+        "Ortadan motor yerleşimi sayesinde 911'den bile daha dengeli viraj dönüşü",
+        "Ön (150 L) + arka (275 L) çift bagajla hafta sonu seyahatlerine uygunluk",
+        "GTS 4.0 ve GT4 RS'in muhteşem 6 silindirli atmosferik sesi"
+      ],
+      "chronics": [
+        "2.0/2.5 4 silindirli Boxer motorların sesinin eski 6 silindirlere göre bas kalması",
+        "GT4 RS'te kabin içi emme sesinin çok yüksek olması",
+        "Manuel vites oranlarının (2. vites 130 km/s) uzun olması"
+      ],
+      "advice": "Bütçe dahilinde en saf sürüş için GTS 4.0; başlangıç için 2.0 PDK harikadır."
+    },
+    {
+      "id": "porsche-918",
+      "brand": "Porsche",
+      "model": "918 Spyder",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Plug-In Hibrit",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2013 – 2015",
+      "summary": "4.6 L 9150 devirlik V8 ve iki elektrik motoruyla 887 HP üreten, Nürburgring 6:57 rekorlu hiper Porsche.",
+      "image": "assets/images/cars/porsche-918.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "4.6 V8 PHEV (887 HP AWD)",
+          "fuel": "Hibrit",
+          "motor": "4.6 L Atmosferik V8 + 2 Elektrik Motoru",
+          "guc": "887 HP / 1280 Nm",
+          "sanziman": "7 İleri PDK (AWD)",
+          "tuketim": "0-100: 2.6 sn | 345 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "4.6 L V8 + 2 Elektrik Motoru",
+        "guc": "887 HP / 1280 Nm",
+        "sanziman": "7 İleri PDK (AWD)",
+        "tuketim": "0-100: 2.6 sn | 345 km/s"
+      },
+      "pros": [
+        "Üstten çıkan egzozlar ve 9150 rpm atmosferik V8 çığlığı",
+        "Holy Trinity üçlüsü içinde en güvenilir ve günlük sürülebilir olanı",
+        "Weissach paketiyle 41 kg ağırlık tasarrufu"
+      ],
+      "chronics": [
+        "6.8 kWh batarya soğutma ve bakım maliyeti",
+        "Karbon monokok şasi onarım zorluğu",
+        "918 adetle sınırlı üretim"
+      ],
+      "advice": "Teknoloji ve mekanik dayanıklılığı birleştiren en nadir Porsche koleksiyon modelidir."
+    },
+    {
+      "id": "porsche-carrera-gt",
+      "brand": "Porsche",
+      "model": "Carrera GT",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Klasik Hypercar",
+      "years": "2003 – 2006",
+      "summary": "Le Mans için geliştirilen 5.7 L atmosferik V10 motoru ve ahşap vites topuzlu 6 ileri manueliyle analog zirve.",
+      "image": "assets/images/cars/porsche-carrera-gt.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "5.7 V10 Atmosferik (612 HP Manuel)",
+          "fuel": "Benzinli",
+          "motor": "5.7 L Atmosferik V10 (8400 rpm)",
+          "guc": "612 HP / 590 Nm",
+          "sanziman": "6 İleri Seramik Kavramalı Manuel",
+          "tuketim": "0-100: 3.9 sn | 330 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "5.7 L Atmosferik V10",
+        "guc": "612 HP / 590 Nm",
+        "sanziman": "6 İleri Manuel (1380 kg)",
+        "tuketim": "0-100: 3.9 sn | 330 km/s"
+      },
+      "pros": [
+        "F1 araçlarını andıran dünyanın en iyi V10 egzoz seslerinden biri",
+        "Saf mekanik sürüş (stabilite kontrolü yok) ve karbon fiber alt şasi",
+        "Sadece 1270 adet üretimle efsanevi değer"
+      ],
+      "chronics": [
+        "Seramik kompozit debriyajın (PCCC) kalkışlarda çok hassas olması (gaz vermeden kalkılır)",
+        "ESP olmaması nedeniyle tecrübeli pilotaj gerektirmesi",
+        "Süspansiyon salıncak geri çağırma/güncelleme kontrolü"
+      ],
+      "advice": "Analog süper otomobil döneminin gelmiş geçmiş en saf başyapıtlarından biridir."
+    },
+    {
+      "id": "kia-picanto",
+      "brand": "Kia",
+      "model": "Picanto",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2017 – Güncel",
+      "summary": "A segmentinin en şık ve donanımlı şehir içi otomobili; 5 yıl garanti ve AMT otomatik seçeneğiyle.",
+      "image": "assets/images/cars/kia-picanto.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.0 DPI / MPI (63 - 67 HP)",
+          "fuel": "Benzinli",
+          "motor": "1.0 L 3 Silindir Atmosferik",
+          "guc": "63 - 67 HP / 96 Nm",
+          "sanziman": "5 İleri Manuel / 5 AMT Otomatik",
+          "tuketim": "5.1 L / 100 km"
+        },
+        {
+          "label": "1.2 DPI / MPI (79 - 84 HP)",
+          "fuel": "Benzinli",
+          "motor": "1.2 L 4 Silindir Atmosferik",
+          "guc": "79 - 84 HP / 118 Nm",
+          "sanziman": "5 İleri AMT Otomatik",
+          "tuketim": "5.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.0 / 1.2 DPI Atmosferik",
+        "guc": "67 - 84 HP / 118 Nm",
+        "sanziman": "5 Manuel / 5 AMT Otomatik",
+        "tuketim": "5.1 - 5.5 L / 100 km"
+      },
+      "pros": [
+        "3.59 m uzunlukla her dar boşluğa park edebilme",
+        "255 L bagaj (sınıfına göre büyük) ve şık GT-Line / Cool tasarım",
+        "Sorunsuz atmosferik motorlar"
+      ],
+      "chronics": [
+        "5 ileri AMT (tek kavramalı) şanzımanın vites geçişlerinde hafif yığılma",
+        "Otoyolda 1.0 motorun sollamalarda güçsüz kalması",
+        "Arka diz mesafesinin kısa olması"
+      ],
+      "advice": "Şehir içi günlük kullanım için 4 silindirli 1.2 MPI/DPI versiyonu çok daha akıcıdır."
+    },
+    {
+      "id": "kia-rio",
+      "brand": "Kia",
+      "model": "Rio (YB)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2017 – 2023",
+      "summary": "Sorunsuz 1.4 MPI tam otomatik ve atak 1.0 T-GDI DCT motorlarıyla sade, sağlam B-Hatchback.",
+      "image": "assets/images/cars/kia-rio.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.4 MPI 100 HP (Tam Otomatik)",
+          "fuel": "Benzinli",
+          "motor": "1.4 L 4 Silindir Atmosferik",
+          "guc": "100 HP / 133 Nm",
+          "sanziman": "6 İleri Tork Konvertörlü Otomatik",
+          "tuketim": "6.5 L / 100 km"
+        },
+        {
+          "label": "1.0 T-GDI 100 HP DCT",
+          "fuel": "Benzinli",
+          "motor": "1.0 L Turbo 3 Silindir",
+          "guc": "100 HP / 172 Nm",
+          "sanziman": "7 İleri DCT Otomatik",
+          "tuketim": "5.4 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 MPI / 1.0 T-GDI",
+        "guc": "100 HP / 172 Nm",
+        "sanziman": "6 Tam Otomatik / 7 DCT",
+        "tuketim": "5.4 - 6.5 L / 100 km"
+      },
+      "pros": [
+        "1.4 MPI + 6 ileri tam otomatik ikilisinin sıfıra yakın arıza riski",
+        "325 L bagaj ve sınıfına göre iyi arka diz mesafesi",
+        "Sade, ergonomik ve sağlam iç mekan"
+      ],
+      "chronics": [
+        "İç mekanda sert plastik malzeme kullanımı",
+        "1.4 MPI'ın otoyol yokuşlarında devir istemesi",
+        "2023 sonrası üretiminin sonlandırılması"
+      ],
+      "advice": "Sorunsuzluk ve LPG uyumu için 1.4 MPI tam otomatik; performans için 1.0 T-GDI DCT seçin."
+    },
+    {
+      "id": "kia-stonic",
+      "brand": "Kia",
+      "model": "Stonic",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2018 – Güncel",
+      "summary": "Çift renkli tavan seçenekleri, 1.4 MPI tam otomatik sağlamlığı ve kompakt boyutlarıyla şehirli B-SUV.",
+      "image": "assets/images/cars/kia-stonic.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.4 MPI 100 HP (Tam Otomatik)",
+          "fuel": "Benzinli",
+          "motor": "1.4 L Atmosferik + 6 Otomatik",
+          "guc": "100 HP / 133 Nm",
+          "sanziman": "6 İleri Tork Konvertörlü Otomatik",
+          "tuketim": "6.7 L / 100 km"
+        },
+        {
+          "label": "1.0 T-GDI 100 / 120 HP DCT",
+          "fuel": "Benzinli",
+          "motor": "1.0 L Turbo 3 Silindir",
+          "guc": "100 - 120 HP / 172 Nm",
+          "sanziman": "7 İleri DCT Otomatik",
+          "tuketim": "5.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 MPI / 1.0 T-GDI",
+        "guc": "100 - 120 HP / 172 Nm",
+        "sanziman": "6 Tam Otomatik / 7 DCT",
+        "tuketim": "5.6 - 6.7 L / 100 km"
+      },
+      "pros": [
+        "1.4 MPI + 6 ileri tam otomatik kombinasyonunun yüksek dayanıklılığı",
+        "Dinamik tasarım ve kolay park edilebilir ölçüler",
+        "Elegance ve Prestige paketlerde zengin güvenlik donanımı"
+      ],
+      "chronics": [
+        "352 litrelik bagajın B-SUV rakiplerine göre küçük kalması",
+        "Kabin içi sert plastik yüzeyler",
+        "1.4 MPI'da şehir içi 8-9 L yakıt tüketimi"
+      ],
+      "advice": "Uzun yıllar sorunsuz binmek için 1.4 MPI Tam Otomatik (LPG uyumlu); atak sürüş için 1.0 T-GDI seçin."
+    },
+    {
+      "id": "kia-ceed",
+      "brand": "Kia",
+      "model": "Ceed / XCeed",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / Mild Hibrit / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2018 – Güncel",
+      "summary": "Avrupa'da tasarlanıp üretilen; 1.5 T-GDI 160 HP ve 1.6 CRDi 136 HP motorlarıyla olgun C-Hatchback / Crossover.",
+      "image": "assets/images/cars/kia-ceed.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.5 T-GDI Mild Hybrid (140 - 160 HP)",
+          "fuel": "Hibrit",
+          "motor": "1.5 L Turbo 48V Mild Hybrid",
+          "guc": "140 - 160 HP / 253 Nm",
+          "sanziman": "7 İleri DCT Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.6 CRDi Dizel (136 HP)",
+          "fuel": "Dizel",
+          "motor": "1.6 L CRDi Turbo Dizel",
+          "guc": "136 HP / 320 Nm",
+          "sanziman": "7 İleri DCT Otomatik",
+          "tuketim": "4.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 T-GDI MHEV / 1.6 CRDi",
+        "guc": "136 - 160 HP / 320 Nm",
+        "sanziman": "7 İleri DCT Otomatik",
+        "tuketim": "4.5 - 5.8 L / 100 km"
+      },
+      "pros": [
+        "Çok bağlantılı arka süspansiyon ile konfor ve yol tutuş dengesi",
+        "395 L (XCeed'de 426 L, SW'de 625 L) geniş bagaj",
+        "Kaliteli kokpit ve fiziksel klima tuşları"
+      ],
+      "chronics": [
+        "Kuru tip 7 DCT'de yoğun trafikte kavrama ısınması",
+        "Yol sesinin Golf/Focus seviyesinin bir tık gerisinde kalması",
+        "İkinci el bilinirliğinin rakiplerden az olması"
+      ],
+      "advice": "Hem şık crossover görünüm hem hatchback sürüşü için XCeed 1.5 T-GDI çok başarılıdır."
+    },
+    {
+      "id": "kia-niro",
+      "brand": "Kia",
+      "model": "Niro (Hybrid / EV)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Hibrit / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2022 – Güncel",
+      "summary": "Hem kendi kendini şarj eden 1.6 Hybrid hem de 460 km menzilli Niro EV seçeneğiyle verimli aile SUV'u.",
+      "image": "assets/images/cars/kia-niro.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "1.6 GDI Hybrid (141 HP DCT)",
+          "fuel": "Hibrit",
+          "motor": "1.6 L Atmosferik + Elektrik Motoru",
+          "guc": "141 HP / 265 Nm",
+          "sanziman": "6 İleri DCT Otomatik",
+          "tuketim": "4.4 L / 100 km"
+        },
+        {
+          "label": "Niro EV (204 HP / 64.8 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "64.8 kWh Elektrik Motoru",
+          "guc": "204 HP / 255 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "16.2 kWh / 100 km (~460 km WLTP)"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 GDI Hybrid / 64.8 kWh EV",
+        "guc": "141 - 204 HP",
+        "sanziman": "6 DCT / Tek Vites",
+        "tuketim": "4.4 L / 460 km WLTP"
+      },
+      "pros": [
+        "Hibritte CVT yerine 6 ileri DCT ile doğal vites hissi",
+        "451 - 475 L bagaj ve çok geniş arka diz mesafesi",
+        "Niro EV'de kışın bile tutarlı menzil ve V2L desteği"
+      ],
+      "chronics": [
+        "Niro EV'nin 72 kW DC şarj hızının (45 dk %10-%80) yeni EV6'dan yavaş kalması",
+        "Hibrit versiyonun 10.4 sn 0-100 ile sakin performansı",
+        "Parlak piyano siyahı orta konsolun çizilmesi"
+      ],
+      "advice": "Düşük yakıt tüketimi için 1.6 Hybrid; evden şarjlı aile SUV'u için Niro EV idealdir."
+    },
+    {
+      "id": "kia-sorento",
+      "brand": "Kia",
+      "model": "Sorento (MQ4)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": true,
+      "segment": "7 Kişilik D-SUV",
+      "years": "2020 – Güncel",
+      "summary": "7 kişilik lüks aile SUV'u; 1.6 T-GDI Hybrid (230 HP), 2.2 CRDi Dizel ve makyajlı kasa tasarımıyla.",
+      "image": "assets/images/cars/kia-sorento.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.6 T-GDI Hybrid (215 - 230 HP AWD)",
+          "fuel": "Hibrit",
+          "motor": "1.6 L Turbo + Elektrik Motoru",
+          "guc": "230 HP / 350 Nm",
+          "sanziman": "6 İleri Tam Otomatik (AWD)",
+          "tuketim": "6.5 L / 100 km"
+        },
+        {
+          "label": "2.2 CRDi Dizel (202 HP AWD)",
+          "fuel": "Dizel",
+          "motor": "2.2 L Smartstream Turbo Dizel",
+          "guc": "202 HP / 440 Nm",
+          "sanziman": "8 İleri Islak DCT (AWD)",
+          "tuketim": "6.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 T-GDI Hybrid / 2.2 CRDi",
+        "guc": "202 - 230 HP / 440 Nm",
+        "sanziman": "6 Otomatik / 8 DCT (AWD)",
+        "tuketim": "6.2 - 6.5 L / 100 km"
+      },
+      "pros": [
+        "7 kişilik gerçek aile genişliği ve 616 - 813 L dev bagaj",
+        "6 ileri tam otomatik şanzımanlı hibrit sistemin dayanıklılığı",
+        "Kör nokta kamera görüntüsü (BVM) ve üst düzey donanım"
+      ],
+      "chronics": [
+        "2.2 CRDi dizelde vergi (MTV) avantajının 1.6 Hybrid'e göre olmaması",
+        "4.81 m uzunlukla şehir içi park",
+        "Üçüncü sıra koltuklar açıkken bagajın 179 L'ye düşmesi"
+      ],
+      "advice": "Vergi avantajı ve sessiz sürüş için 1.6 T-GDI Hybrid Prestige Smart en mantıklı seçenektir."
+    },
+    {
+      "id": "kia-ev3",
+      "brand": "Kia",
+      "model": "EV3",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli Kompakt SUV",
+      "years": "2024 – Güncel",
+      "summary": "81.4 kWh bataryasıyla 605 km WLTP menzil sunan, 2025 Dünya Yılın Otomobili adayı kompakt EV.",
+      "image": "assets/images/cars/kia-ev3.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Standard Range 58.3 kWh (204 HP)",
+          "fuel": "Elektrikli",
+          "motor": "58.3 kWh Batarya (Önden Çekiş)",
+          "guc": "204 HP / 283 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "14.9 kWh / 100 km (~436 km WLTP)"
+        },
+        {
+          "label": "Long Range 81.4 kWh (204 HP)",
+          "fuel": "Elektrikli",
+          "motor": "81.4 kWh Batarya (Önden Çekiş)",
+          "guc": "204 HP / 283 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "14.9 kWh / 100 km (~605 km WLTP)"
+        }
+      ],
+      "specs": {
+        "motor": "58.3 / 81.4 kWh Elektrik Motoru",
+        "guc": "204 HP / 283 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "14.9 kWh / 100 km (~605 km)"
+      },
+      "pros": [
+        "Sınıfının rekoru 605 km WLTP menzil ve 460 L + 25 L ön bagaj",
+        "30 inç panoramik ekran, V2L enerji çıkışı ve i-Pedal 3.0",
+        "Konforlu süspansiyon ve ferah arka yaşam alanı"
+      ],
+      "chronics": [
+        "400V mimari nedeniyle DC şarjın 128 kW (31 dk) ile sınırlı olması (EV6 kadar hızlı değil)",
+        "İç mekanda geri dönüştürülmüş sert plastik yüzeyler",
+        "Sadece önden çekişli (ilk aşamada) sunulması"
+      ],
+      "advice": "Uzun yol kaygısı olmadan elektrikli kompakt SUV isteyenler için 81.4 kWh Long Range rakipsizdir."
+    },
+    {
+      "id": "kia-ev6",
+      "brand": "Kia",
+      "model": "EV6 (RWD / AWD / GT)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli Crossover",
+      "years": "2021 – Güncel",
+      "summary": "800V E-GMP platformuyla 18 dakikada %10-%80 şarj olan, 585 - 650 HP GT versiyonlu elektrikli ikonu.",
+      "image": "assets/images/cars/kia-ev6.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "RWD Long Range (229 HP / 77.4 - 84 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "Arka Elektrik Motoru (800V)",
+          "guc": "229 HP / 350 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "16.5 kWh / 100 km (~528 - 582 km)"
+        },
+        {
+          "label": "AWD / GT (325 - 650 HP)",
+          "fuel": "Elektrikli",
+          "motor": "Çift Elektrik Motoru (800V)",
+          "guc": "325 - 650 HP / 770 Nm",
+          "sanziman": "Tek Vites Otomatik (AWD)",
+          "tuketim": "0-100: 3.5 sn (GT) | ~450 km"
+        }
+      ],
+      "specs": {
+        "motor": "800V E-GMP (77.4 - 84 kWh)",
+        "guc": "229 - 650 HP / 770 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "18 dk DC Şarj | 582 km"
+      },
+      "pros": [
+        "240-258 kW DC şarj ile 18 dakikada %10-%80 dolum",
+        "2.90 m aks mesafesiyle dev arka diz mesafesi ve V2L güç çıkışı",
+        "EV6 GT'de 3.5 sn 0-100 km/s ve drift modu"
+      ],
+      "chronics": [
+        "İlk nesilde ICCU (şarj kontrol ünitesi) yazılım güncelleme/değişim gereksinimi",
+        "Eğimli arka tavan nedeniyle uzun boylular için arka baş mesafesi",
+        "Arka camda silecek bulunmaması"
+      ],
+      "advice": "Menzil ve hızlı şarj için RWD Long Range; süper spor ivmelenme için EV6 GT seçin."
+    },
+    {
+      "id": "kia-ev9",
+      "brand": "Kia",
+      "model": "EV9",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "7 Kişilik Elektrikli SUV",
+      "years": "2023 – Güncel",
+      "summary": "2024 Dünya Yılın Otomobili; 99.8 kWh batarya, 800V hızlı şarj ve 6/7 kişilik dev elektrikli SUV.",
+      "image": "assets/images/cars/kia-ev9.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "RWD Long Range (204 HP / 99.8 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "99.8 kWh Batarya (800V RWD)",
+          "guc": "204 HP / 350 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "20.2 kWh / 100 km (~563 km WLTP)"
+        },
+        {
+          "label": "AWD GT-Line (384 HP / 99.8 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "99.8 kWh Çift Motor (AWD)",
+          "guc": "384 HP / 700 Nm",
+          "sanziman": "Tek Vites Otomatik (AWD)",
+          "tuketim": "0-100: 5.3 sn | ~505 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "99.8 kWh 800V E-GMP",
+        "guc": "204 - 384 HP / 700 Nm",
+        "sanziman": "Tek Vites Otomatik",
+        "tuketim": "24 dk DC Şarj | 563 km"
+      },
+      "pros": [
+        "6 veya 7 yetişkinin rahatça yolculuk edebildiği gerçek 3 sıralı kabin",
+        "24 dakikada %10-%80 hızlı şarj ve 828 L bagaj (5 koltukta)",
+        "180 derece dönebilen 2. sıra koltuk opsiyonu"
+      ],
+      "chronics": [
+        "2.6 ton ağırlık ve 5.01 m uzunlukla dar şehir içi manevralar",
+        "RWD 204 HP versiyonun ağır gövdede 9.4 sn 0-100 kalması",
+        "Otoyol 130 km/s hızda kutu form nedeniyle artan tüketim"
+      ],
+      "advice": "384 HP AWD GT-Line performans ve 4 çeker güvenliği açısından çok daha dengelidir."
+    },
+    {
+      "id": "opel-grandland",
+      "brand": "Opel",
+      "model": "Grandland (B / Yeni Nesil)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzin / Dizel / Hibrit / EV",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "AGR onaylı ergonomik koltukları, Intelli-Lux Pixel LED farları ve yeni STLA Medium Electric/Hybrid nesliyle C-SUV.",
+      "image": "assets/images/cars/opel-grandland.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 Turbo 130 HP EAT8",
+          "fuel": "Benzinli",
+          "motor": "1.2 L PureTech Turbo",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "6.4 L / 100 km"
+        },
+        {
+          "label": "1.5 Dizel 130 HP EAT8",
+          "fuel": "Dizel",
+          "motor": "1.5 L Turbo Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "8 İleri EAT8 Tam Otomatik",
+          "tuketim": "5.1 L / 100 km"
+        },
+        {
+          "label": "1.2 Hybrid 136 HP / Electric 213 HP",
+          "fuel": "Hibrit",
+          "motor": "1.2 Zincirli MHEV / 73-97 kWh EV",
+          "guc": "136 - 213 HP",
+          "sanziman": "6 e-DCT / Tek Vites",
+          "tuketim": "5.5 L / ~585 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Hybrid / 1.5 Dizel / EV",
+        "guc": "130 - 213 HP / 300 Nm",
+        "sanziman": "8 EAT8 / 6 e-DCT",
+        "tuketim": "5.1 - 6.4 L / 585 km EV"
+      },
+      "pros": [
+        "Sınıfının en rahat AGR sertifikalı ortopedik ön koltukları",
+        "514 - 550 L kullanışlı bagaj ve Aisin EAT8 otomatik şanzıman uyumu",
+        "Yeni nesilde 585+ km elektrikli menzil ve 1.2 zincirli hibrit motor"
+      ],
+      "chronics": [
+        "2018-2022 arası 1.2 Turbo (ıslak triger kayışlı) motorlarda kayış/yağ pompası bakımı hassasiyeti",
+        "1.5 Dizel versiyonlarda AdBlue deposu ve sensör arızaları",
+        "Kabin içi alt trimlerde sert plastik"
+      ],
+      "advice": "İkinci elde 1.5 Dizel EAT8 (AdBlue kontrolüyle) veya yeni 2024+ zincirli 1.2 Hybrid/Electric tercih edin."
+    },
+    {
+      "id": "opel-crossland",
+      "brand": "Opel",
+      "model": "Crossland / Frontera",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel",
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Benzin / Dizel / Hibrit / EV",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "Yüksek tavanlı ferah aile B-SUV'u Crossland ve onun yerini alan 7 kişilik/elektrikli yeni Frontera.",
+      "image": "assets/images/cars/opel-crossland.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.2 Turbo 130 HP EAT6",
+          "fuel": "Benzinli",
+          "motor": "1.2 L Turbo 3 Silindir",
+          "guc": "130 HP / 230 Nm",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "6.2 L / 100 km"
+        },
+        {
+          "label": "1.5 Dizel 120 HP EAT6",
+          "fuel": "Dizel",
+          "motor": "1.5 L Turbo Dizel",
+          "guc": "120 HP / 300 Nm",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "Frontera Hybrid 136 HP / Electric 113 HP",
+          "fuel": "Elektrikli",
+          "motor": "1.2 MHEV / 44 kWh LFP EV",
+          "guc": "113 - 136 HP",
+          "sanziman": "6 e-DCT / Tek Vites",
+          "tuketim": "5.2 L / ~305 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Turbo / 1.5 Dizel / Frontera EV",
+        "guc": "113 - 136 HP / 300 Nm",
+        "sanziman": "6 Otomatik / e-DCT",
+        "tuketim": "4.8 - 6.2 L / 100 km"
+      },
+      "pros": [
+        "Kaydırılabilir arka koltuklarla 410 - 520 L arası esnek bagaj (Crossland)",
+        "Frontera'da 7 kişilik koltuk opsiyonu ve ulaşılabilir fiyat",
+        "Yüksek baş mesafesi ve kolay iniş-biniş"
+      ],
+      "chronics": [
+        "1.2 Turbo ıslak kayışlı eski motorlarda erken triger kontrolü gerekliliği",
+        "Crossland'in yüksek gövde nedeniyle virajlarda yatması",
+        "Frontera Electric'in 305 km ile şehir içi odaklı menzili"
+      ],
+      "advice": "Aile kullanımı için 1.5 Dizel EAT6 Crossland veya yeni nesil zincirli 1.2 Hybrid Frontera idealdir."
+    },
+    {
+      "id": "opel-insignia",
+      "brand": "Opel",
+      "model": "Insignia (A / B Grand Sport)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "D-Segment Sedan / Liftback",
+      "years": "2009 – 2022",
+      "summary": "IntelliLux Matrix LED farlar, AGR koltuklar ve B kasada 175 kg hafifletilmiş Grand Sport gövdesiyle D-Sedan.",
+      "image": "assets/images/cars/opel-insignia.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.6 CDTi 136 HP (Otomatik)",
+          "fuel": "Dizel",
+          "motor": "1.6 L Whisper Dizel",
+          "guc": "136 HP / 320 Nm",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "5.1 L / 100 km"
+        },
+        {
+          "label": "1.5 Dizel 122 HP / 2.0 CDTi 170 HP",
+          "fuel": "Dizel",
+          "motor": "1.5 / 2.0 L Turbo Dizel",
+          "guc": "122 - 170 HP / 400 Nm",
+          "sanziman": "8 İleri Otomatik",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.5 / 1.6 Turbo (165 - 200 HP)",
+          "fuel": "Benzinli",
+          "motor": "1.5 / 1.6 L Turbo SIDI",
+          "guc": "165 - 200 HP / 280 Nm",
+          "sanziman": "6 İleri Tam Otomatik",
+          "tuketim": "7.2 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 CDTi / 1.5 Turbo / 2.0 CDTi",
+        "guc": "122 - 200 HP / 400 Nm",
+        "sanziman": "6 / 8 İleri Tam Otomatik",
+        "tuketim": "5.1 - 7.2 L / 100 km"
+      },
+      "pros": [
+        "Uzun yolda çok stabil, sessiz ve tok şasi (özellikle B kasa Grand Sport)",
+        "Liftback arka kapak (B kasa) ile 490 L kolay yüklenen bagaj",
+        "Fiyatına göre sunduğu üst sınıf donanım (HUD, Matrix LED, ısıtmalı/soğutmalı koltuk)"
+      ],
+      "chronics": [
+        "1.6 CDTi motorlarda arka taraftaki triger zinciri sesi (değişim maliyeti)",
+        "A kasa (2009-2016) 2.0 CDTi'da yağ pompası oringi sertleşmesi",
+        "1.6 Turbo eski benzinlilerde yüksek yakıt tüketimi"
+      ],
+      "advice": "2017 sonrası Grand Sport B kasa 1.6 CDTi 136 HP veya 1.5 Turbo 165 HP Excellence/Exclusive çok değerlidir."
+    },
+    {
+      "id": "opel-combo",
+      "brand": "Opel",
+      "model": "Combo (Life / Electric)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Dizel / Elektrikli",
+      "isSuv": false,
+      "segment": "MPV / Hafif Ticari",
+      "years": "2018 – Güncel",
+      "summary": "Otomobil konforunda şasi, 8 ileri EAT8 otomatik ve 597 - 2126 L bagajıyla aile MPV'si.",
+      "image": "assets/images/cars/opel-combo.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 Dizel 100 / 130 HP EAT8",
+          "fuel": "Dizel",
+          "motor": "1.5 L Turbo Dizel",
+          "guc": "130 HP / 300 Nm",
+          "sanziman": "6 Manuel / 8 İleri EAT8 Otomatik",
+          "tuketim": "5.2 L / 100 km"
+        },
+        {
+          "label": "Combo Electric 136 HP",
+          "fuel": "Elektrikli",
+          "motor": "50 kWh Elektrik Motoru",
+          "guc": "136 HP / 260 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "18.2 kWh / 100 km (~330 km WLTP)"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 Dizel / 50 kWh Electric",
+        "guc": "130 - 136 HP / 300 Nm",
+        "sanziman": "8 İleri EAT8 / Tek Vites",
+        "tuketim": "5.2 L / 330 km EV"
+      },
+      "pros": [
+        "597 L (7 kişilik XL'da daha da geniş) bagaj ve bağımsız 3 arka koltuk",
+        "EAT8 tam otomatik şanzımanla otomobil konforu",
+        "Panoramik cam tavanlı tavan saklama bölmesi (Ultimate)"
+      ],
+      "chronics": [
+        "1.5 Dizel erken serilerde 7 mm eksantrik zinciri (8 mm ile güncellendi) ve AdBlue arızası",
+        "Yüksek gövde nedeniyle rüzgar sesi",
+        "Kamyonet ruhsatlı olanlarda yıllık muayene"
+      ],
+      "advice": "Aile kullanımı için otomobil konforlu 1.5 Dizel 130 HP EAT8 Ultimate paket önerilir."
+    },
+    {
+      "id": "opel-zafira",
+      "brand": "Opel",
+      "model": "Zafira (Tourer / Life)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Dizel",
+        "Elektrikli"
+      ],
+      "fuelType": "Dizel / Elektrikli",
+      "isSuv": false,
+      "segment": "7-9 Kişilik MPV",
+      "years": "2012 – Güncel",
+      "summary": "Lounge koltuk sistemli Zafira Tourer ve 8/9 kişilik dev minibüs konforlu Zafira Life.",
+      "image": "assets/images/cars/opel-zafira.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.6 CDTi 136 HP (Tourer)",
+          "fuel": "Dizel",
+          "motor": "1.6 L Turbo Dizel",
+          "guc": "136 HP / 320 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "4.9 L / 100 km"
+        },
+        {
+          "label": "2.0 Dizel 177 HP EAT8 (Life)",
+          "fuel": "Dizel",
+          "motor": "2.0 L Turbo Dizel",
+          "guc": "177 HP / 400 Nm",
+          "sanziman": "8 İleri EAT8 Otomatik",
+          "tuketim": "6.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 CDTi / 2.0 Dizel",
+        "guc": "136 - 177 HP / 400 Nm",
+        "sanziman": "6 Manuel / 8 EAT8",
+        "tuketim": "4.9 - 6.8 L / 100 km"
+      },
+      "pros": [
+        "7-9 kişilik gerçek genişlik ve kaydırılabilir koltuk rayları",
+        "2.0 Dizel EAT8 ile tam yüklü uzun yolda bile güçlü performans",
+        "Panoramik ön cam (Tourer) ve yüksek sürüş görüşü"
+      ],
+      "chronics": [
+        "1.6 CDTi triger zinciri ve AdBlue sensör uyarıları",
+        "Zafira Life'ın büyük boyutları nedeniyle şehir içi park",
+        "3. sıra açıkken bagaj alanının daralması (standart şaside)"
+      ],
+      "advice": "Kalabalık aile veya VIP transfer için 2.0 Dizel 177 HP EAT8 Zafira Life çok konforludur."
+    },
+    {
+      "id": "opel-vectra",
+      "brand": "Opel",
+      "model": "Vectra (B / C)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "LPG",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "1996 – 2008",
+      "summary": "Alman D-Sedan klasiği; B kasadaki efsane tasarımı ve C kasadaki 1.6 / 1.9 CDTi sağlamlığıyla.",
+      "image": "assets/images/cars/opel-vectra.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.6 16V (100 - 105 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 L Ecotec 16V + LPG",
+          "guc": "100 - 105 HP / 150 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "8.5 L LPG / 100 km"
+        },
+        {
+          "label": "2.0 16V CDX (136 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "2.0 L Ecotec 16V + LPG",
+          "guc": "136 HP / 188 Nm",
+          "sanziman": "5 Manuel / 4 Otomatik",
+          "tuketim": "9.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.9 CDTi 150 HP (C Kasa)",
+          "fuel": "Dizel",
+          "motor": "1.9 L Common-Rail Turbo Dizel",
+          "guc": "150 HP / 320 Nm",
+          "sanziman": "6 Manuel / 6 Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 / 2.0 Ecotec + LPG / 1.9 CDTi",
+        "guc": "100 - 150 HP / 320 Nm",
+        "sanziman": "5 / 6 İleri Manuel",
+        "tuketim": "5.8 - 9.0 L / 100 km"
+      },
+      "pros": [
+        "Yüksek hızda taş gibi oturan Alman şasi ve 500 L bagaj",
+        "Comfort ve Elegance paketlerde zengin donanım",
+        "Yaygın parça ve usta ağı"
+      ],
+      "chronics": [
+        "Ecotec motorlarda yüksek ısıya bağlı conta/krank sensörü ve yağ yakma",
+        "C kasa 1.9 CDTi emme manifoldu kelebek (swirl flap) ve alternatör arızası",
+        "B kasa 2.0 otomatiklerde şanzıman soğutma/beyin hassasiyeti"
+      ],
+      "advice": "Temiz bakılmış 2004-2008 C2 makyajlı 1.6 Elegance LPG veya 1.9 CDTi manuel tercih edilmelidir."
     }
   ],
   "about": {
