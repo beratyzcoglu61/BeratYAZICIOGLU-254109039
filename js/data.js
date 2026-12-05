@@ -163,6 +163,18 @@ window.SITE_DATA = {
     "Dacia",
     "Tofaş",
     "Alfa Romeo",
+    "Ferrari",
+    "Lamborghini",
+    "Bugatti",
+    "McLaren",
+    "Lotus",
+    "Pagani",
+    "Porsche",
+    "Aston Martin",
+    "Maserati",
+    "Rolls-Royce",
+    "Bentley",
+    "Koenigsegg",
     "Kia",
     "Volvo",
     "Nissan",
@@ -10594,6 +10606,1495 @@ window.SITE_DATA = {
         "Günlük konfor yerine pist/hafta sonu odaklı sert süspansiyon"
       ],
       "advice": "Koleksiyon ve hafta sonu pist sürüşü için eşsiz bir analog süper otomobildir."
+    },
+    {
+      "id": "ferrari-sf90",
+      "brand": "Ferrari",
+      "model": "SF90 Stradale / XX",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Plug-In Hibrit",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2019 – Güncel",
+      "summary": "Ferrari'nin ilk seri üretim PHEV süper otomobili; 4.0 V8 Twin-Turbo + 3 elektrik motoruyla toplam 1000 HP.",
+      "image": "assets/images/cars/ferrari-sf90.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "4.0 V8 PHEV 1000 HP (AWD)",
+          "fuel": "Hibrit",
+          "motor": "4.0 L V8 Twin-Turbo + 3 Elektrik Motoru",
+          "guc": "1000 HP / 800 Nm",
+          "sanziman": "8 İleri F1 DCT Otomatik",
+          "tuketim": "2.5 sn (0-100 km/s) / 25 km EV"
+        },
+        {
+          "label": "SF90 XX Stradale 1030 HP",
+          "fuel": "Hibrit",
+          "motor": "4.0 L V8 Twin-Turbo + 3 e-Motor",
+          "guc": "1030 HP / 804 Nm",
+          "sanziman": "8 İleri F1 DCT",
+          "tuketim": "2.3 sn (0-100 km/s)"
+        }
+      ],
+      "specs": {
+        "motor": "4.0 V8 Twin-Turbo + 3 e-Motor",
+        "guc": "1000 HP / 800 Nm",
+        "sanziman": "8 İleri F1 DCT (AWD)",
+        "tuketim": "0-100: 2.5 sn | 340 km/s"
+      },
+      "pros": [
+        "1000 HP güç ve ön akstaki 2 elektrik motoruyla nefes kesen çekiş",
+        "eDrive modunda 25 km tamamen sessiz elektrikli sürüş",
+        "Assetto Fiorano paketiyle karbon fiber ve titanyum hafifletme"
+      ],
+      "chronics": [
+        "Karmaşık yüksek voltaj hibrit bataryasının uzun süre hareketsiz kalmaya karşı hassasiyeti",
+        "74 litrelik çok küçük ön bagaj",
+        "Direksiyon üzeri dokunmatik kontrollerin alışma süresi"
+      ],
+      "advice": "Pist odaklı kullanım için Assetto Fiorano paketli SF90 Stradale tercih edilmelidir."
+    },
+    {
+      "id": "ferrari-296",
+      "brand": "Ferrari",
+      "model": "296 GTB / GTS",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Plug-In Hibrit",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2022 – Güncel",
+      "summary": "120° V6 Twin-Turbo ve elektrik motoruyla 830 HP üreten, arkadan itişli çeviklik abidesi.",
+      "image": "assets/images/cars/ferrari-296.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "3.0 V6 PHEV 830 HP (RWD)",
+          "fuel": "Hibrit",
+          "motor": "3.0 L 120° V6 Twin-Turbo + MGU-K",
+          "guc": "830 HP / 740 Nm",
+          "sanziman": "8 İleri F1 DCT (Arkadan İtiş)",
+          "tuketim": "2.9 sn (0-100 km/s) / 25 km EV"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 L 120° V6 + Elektrik Motoru",
+        "guc": "830 HP / 740 Nm",
+        "sanziman": "8 İleri F1 DCT (RWD)",
+        "tuketim": "0-100: 2.9 sn | 330 km/s"
+      },
+      "pros": [
+        "8500 devir çeviren 'Piccolo V12' lakaplı büyüleyici V6 egzoz sesi",
+        "Kısa aks mesafesiyle SF90'dan bile daha çevik ve eğlenceli şasi",
+        "830 HP arkadan itişle safkan Ferrari sürüş keyfi"
+      ],
+      "chronics": [
+        "Batarya şarjının sürekli takip edilmesi gerekliliği (şarj cihazı önerilir)",
+        "Sadece 2 kişilik kokpit ve sınırlı eşya alanı",
+        "Yüksek karbon seramik fren bakım maliyeti"
+      ],
+      "advice": "Modern Ferrari'ler arasında sürüş hissi ve ses açısından en çok övülen modeldir."
+    },
+    {
+      "id": "ferrari-roma",
+      "brand": "Ferrari",
+      "model": "Roma / Roma Spider",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "GT Coupe",
+      "years": "2020 – Güncel",
+      "summary": "'La Nuova Dolce Vita' felsefesiyle tasarlanan, 620 HP V8 motorlu zarif 2+2 Grand Tourer.",
+      "image": "assets/images/cars/ferrari-roma.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "3.9 V8 Bi-Turbo 620 HP",
+          "fuel": "Benzinli",
+          "motor": "3.9 L F154 V8 Twin-Turbo",
+          "guc": "620 HP / 760 Nm",
+          "sanziman": "8 İleri F1 DCT",
+          "tuketim": "11.2 L / 100 km (0-100: 3.4 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "3.9 L V8 Twin-Turbo",
+        "guc": "620 HP / 760 Nm",
+        "sanziman": "8 İleri F1 DCT",
+        "tuketim": "0-100: 3.4 sn | 320 km/s"
+      },
+      "pros": [
+        "Klasik ve zamansız İtalyan GT tasarımı",
+        "Günlük kullanıma uygun konforlu süspansiyon ve 272 L bagaj",
+        "Ödüllü 3.9 V8 Twin-Turbo motorun anlık tepkisi"
+      ],
+      "chronics": [
+        "Arka '+2' koltukların yalnızca çocuk veya çanta için uygun olması",
+        "Dokunmatik direksiyon tuşlarının hassasiyeti",
+        "Şehir içi yoğun trafikte yüksek yakıt tüketimi"
+      ],
+      "advice": "Hem uzun yol GT konforu hem Ferrari prestiji arayanlar için en zarif seçenektir."
+    },
+    {
+      "id": "ferrari-purosangue",
+      "brand": "Ferrari",
+      "model": "Purosangue",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": true,
+      "segment": "Süper SUV",
+      "years": "2023 – Güncel",
+      "summary": "Ferrari'nin ilk 4 kapılı, 4 koltuklu modeli; 6.5 L atmosferik V12 ile 725 HP güç.",
+      "image": "assets/images/cars/ferrari-purosangue.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "6.5 V12 Atmosferik 725 HP (AWD)",
+          "fuel": "Benzinli",
+          "motor": "6.5 L F140IA Atmosferik V12",
+          "guc": "725 HP / 716 Nm",
+          "sanziman": "8 İleri F1 DCT (AWD)",
+          "tuketim": "17.3 L / 100 km (0-100: 3.3 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "6.5 L Atmosferik V12",
+        "guc": "725 HP / 716 Nm",
+        "sanziman": "8 İleri F1 DCT (AWD)",
+        "tuketim": "0-100: 3.3 sn | 310+ km/s"
+      },
+      "pros": [
+        "Rakiplerinin aksine turbo/hibrit değil safkan 6.5 L atmosferik V12 motor",
+        "Multimatic aktif süspansiyon ile virajlarda sıfır gövde yatması",
+        "Ters açılan arka kapılar ve 473 L bagaj"
+      ],
+      "chronics": [
+        "Çok yüksek yakıt tüketimi (şehir içi 22+ L)",
+        "Uzun bekleme listeleri ve yüksek opsiyon fiyatları",
+        "4 kişilik sabit koltuk düzeni"
+      ],
+      "advice": "V12 motorlu tek süper SUV olmasıyla şimdiden koleksiyon statüsündedir."
+    },
+    {
+      "id": "ferrari-812",
+      "brand": "Ferrari",
+      "model": "812 Superfast / 12Cilindri",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "V12 GT",
+      "years": "2017 – Güncel",
+      "summary": "9500 devir çevirebilen 6.5 L atmosferik V12 motorlu önden motorlu Ferrari amiral gemisi.",
+      "image": "assets/images/cars/ferrari-812.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "812 Superfast 6.5 V12 (800 HP)",
+          "fuel": "Benzinli",
+          "motor": "6.5 L Atmosferik V12",
+          "guc": "800 HP / 718 Nm",
+          "sanziman": "7 İleri F1 DCT",
+          "tuketim": "14.9 L / 100 km (0-100: 2.9 sn)"
+        },
+        {
+          "label": "12Cilindri / Competizione (830 HP)",
+          "fuel": "Benzinli",
+          "motor": "6.5 L Atmosferik V12 (9500 rpm)",
+          "guc": "830 HP / 678 Nm",
+          "sanziman": "8 İleri F1 DCT",
+          "tuketim": "15.5 L / 100 km (0-100: 2.9 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "6.5 L Atmosferik V12",
+        "guc": "800 - 830 HP / 718 Nm",
+        "sanziman": "7 / 8 İleri F1 DCT",
+        "tuketim": "0-100: 2.9 sn | 340 km/s"
+      },
+      "pros": [
+        "Otomotiv tarihinin en iyi ses çıkaran atmosferik V12 motorlarından biri",
+        "4 tekerlekten yönlendirme (PCV) ile şaşırtıcı çeviklik",
+        "Yüksek koleksiyon ve yatırım değeri"
+      ],
+      "chronics": [
+        "800+ HP gücün yalnızca arka tekerleklere aktarılması (ıslakta dikkat gerektirir)",
+        "Yüksek yakıt ve lastik maliyeti",
+        "Uzun ön burun nedeniyle otopark rampalarında hassasiyet"
+      ],
+      "advice": "Saf atmosferik V12 deneyimi arayan koleksiyonerler için zirvedir."
+    },
+    {
+      "id": "lamborghini-revuelto",
+      "brand": "Lamborghini",
+      "model": "Revuelto",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Plug-In Hibrit",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2023 – Güncel",
+      "summary": "Aventador'un halefi; 6.5 L atmosferik V12 ve 3 elektrik motoruyla 1015 HP üreten yeni amiral gemisi.",
+      "image": "assets/images/cars/lamborghini-revuelto.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "6.5 V12 PHEV 1015 HP (AWD)",
+          "fuel": "Hibrit",
+          "motor": "6.5 L Atmosferik V12 + 3 e-Motor",
+          "guc": "1015 HP / 807+ Nm",
+          "sanziman": "8 İleri Çift Kavrama Otomatik",
+          "tuketim": "2.5 sn (0-100 km/s) | 350+ km/s"
+        }
+      ],
+      "specs": {
+        "motor": "6.5 L V12 + 3 Elektrik Motoru",
+        "guc": "1015 HP",
+        "sanziman": "8 İleri DCT (AWD)",
+        "tuketim": "0-100: 2.5 sn | 350+ km/s"
+      },
+      "pros": [
+        "9500 devire ulaşan V12 çığlığı + 1015 HP hibrit ivmelenme",
+        "Tamamen karbon fiber 'Monofuselage' şasi",
+        "Önceki tek kavramalı ISR'nin yerine akıcı 8 ileri çift kavrama şanzıman"
+      ],
+      "chronics": [
+        "Makas kapılar ve çok geniş gövde nedeniyle dar park yerlerinde zorluk",
+        "Elektrikli menzilin sadece ~10 km ile sınırlı olması",
+        "Çok sınırlı bagaj ve kabin saklama alanı"
+      ],
+      "advice": "V12 sesini kaybetmeden modern çift kavramalı şanzıman konforu sunan en radikal Lamborghini'dir."
+    },
+    {
+      "id": "lamborghini-huracan",
+      "brand": "Lamborghini",
+      "model": "Huracán (EVO / Tecnica / STO)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2014 – 2024",
+      "summary": "5.2 L atmosferik V10 motoru, keskin LDF çift kavrama şanzımanı ve günlük sürülebilirliğiyle efsane.",
+      "image": "assets/images/cars/lamborghini-huracan.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "EVO / Tecnica 5.2 V10 (640 HP)",
+          "fuel": "Benzinli",
+          "motor": "5.2 L Atmosferik V10",
+          "guc": "640 HP / 600 Nm",
+          "sanziman": "7 İleri LDF Çift Kavrama (RWD / AWD)",
+          "tuketim": "13.7 L / 100 km (0-100: 2.9 sn)"
+        },
+        {
+          "label": "Sterrato / STO 5.2 V10 (610 - 640 HP)",
+          "fuel": "Benzinli",
+          "motor": "5.2 L Atmosferik V10",
+          "guc": "610 - 640 HP / 565 Nm",
+          "sanziman": "7 İleri LDF Çift Kavrama",
+          "tuketim": "14.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "5.2 L Atmosferik V10",
+        "guc": "640 HP / 600 Nm",
+        "sanziman": "7 İleri LDF DCT",
+        "tuketim": "0-100: 2.9 sn | 325 km/s"
+      },
+      "pros": [
+        "Atmosferik 5.2 V10 motorun 8500 devirdeki benzersiz melodisi ve sağlamlığı",
+        "Audi R8 ile ortak mekanik altyapı sayesinde süper spor sınıfında yüksek güvenilirlik",
+        "LDVI akıllı sürüş dinamikleri sistemi"
+      ],
+      "chronics": [
+        "Uzun boylu sürücüler için dar tavan ve sınırlı görüş açısı",
+        "100 litrelik küçük ön bagaj",
+        "STO versiyonunda çok sert pist süspansiyonu"
+      ],
+      "advice": "Hem yol hem pist için Tecnica veya EVO RWD; koleksiyon için STO seçilmelidir."
+    },
+    {
+      "id": "lamborghini-urus",
+      "brand": "Lamborghini",
+      "model": "Urus (Performante / SE)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Plug-In Hibrit",
+      "isSuv": true,
+      "segment": "Süper SUV",
+      "years": "2018 – Güncel",
+      "summary": "666 HP Performante ve 800 HP PHEV SE seçenekleriyle dünyanın en popüler süper SUV'u.",
+      "image": "assets/images/cars/lamborghini-urus.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "4.0 V8 Twin-Turbo 650 / 666 HP",
+          "fuel": "Benzinli",
+          "motor": "4.0 L V8 Çift Turbo",
+          "guc": "666 HP / 850 Nm",
+          "sanziman": "8 İleri ZF Otomatik (AWD)",
+          "tuketim": "14.1 L / 100 km (0-100: 3.3 sn)"
+        },
+        {
+          "label": "Urus SE 4.0 V8 PHEV 800 HP",
+          "fuel": "Hibrit",
+          "motor": "4.0 L V8 Twin-Turbo + Elektrik Motoru",
+          "guc": "800 HP / 950 Nm",
+          "sanziman": "8 İleri Otomatik (AWD)",
+          "tuketim": "0-100: 3.4 sn | 60 km EV"
+        }
+      ],
+      "specs": {
+        "motor": "4.0 V8 Twin-Turbo / PHEV",
+        "guc": "666 - 800 HP / 950 Nm",
+        "sanziman": "8 İleri Otomatik (AWD)",
+        "tuketim": "0-100: 3.3 sn | 312 km/s"
+      },
+      "pros": [
+        "5 kişilik geniş kabin ve 616 L bagaj ile günlük kullanılabilen tek Lamborghini",
+        "440 mm dev karbon seramik ön fren diskleri",
+        "Her zeminde (Strada, Sport, Corsa, Sabbia) yüksek performans"
+      ],
+      "chronics": [
+        "Yüksek ağırlık (2.2 ton) nedeniyle lastik ve fren aşınması",
+        "23 inç jantlı versiyonlarda bozuk yollarda sertlik",
+        "Yüksek yakıt tüketimi"
+      ],
+      "advice": "Günlük lüks ve ekstrem performans için Urus SE 800 HP veya Performante öne çıkar."
+    },
+    {
+      "id": "lamborghini-aventador",
+      "brand": "Lamborghini",
+      "model": "Aventador (S / SVJ)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2011 – 2022",
+      "summary": "6.5 L atmosferik V12 motoru, makas kapıları ve savaş uçağı tasarımıyla modern poster ikonu.",
+      "image": "assets/images/cars/lamborghini-aventador.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "6.5 V12 (LP700 / S 740 HP)",
+          "fuel": "Benzinli",
+          "motor": "6.5 L Atmosferik V12",
+          "guc": "700 - 740 HP / 690 Nm",
+          "sanziman": "7 İleri ISR Otomatik (AWD)",
+          "tuketim": "16.0 L / 100 km (0-100: 2.9 sn)"
+        },
+        {
+          "label": "SVJ 6.5 V12 (770 HP)",
+          "fuel": "Benzinli",
+          "motor": "6.5 L Atmosferik V12 + ALA 2.0",
+          "guc": "770 HP / 720 Nm",
+          "sanziman": "7 İleri ISR (AWD)",
+          "tuketim": "17.0 L / 100 km (0-100: 2.8 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "6.5 L Atmosferik V12",
+        "guc": "740 - 770 HP / 720 Nm",
+        "sanziman": "7 İleri ISR (AWD)",
+        "tuketim": "0-100: 2.8 sn | 350+ km/s"
+      },
+      "pros": [
+        "Eşi benzeri olmayan dramatik görünüm ve safkan V12 egzoz patlamaları",
+        "Karbon fiber monokok şasi",
+        "SVJ versiyonunun yüksek koleksiyon değeri"
+      ],
+      "chronics": [
+        "Tek kavramalı ISR şanzımanın düşük hızlarda sert ve sarsıntılı vites geçişleri",
+        "Şehir içi trafikte debriyaj ısınması",
+        "Çok dar arka görüş ve ağır manevra"
+      ],
+      "advice": "Safkan V12 koleksiyonu için Aventador S veya sınırlı üretim SVJ eşsizdir."
+    },
+    {
+      "id": "bugatti-chiron",
+      "brand": "Bugatti",
+      "model": "Chiron / Super Sport",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2016 – 2024",
+      "summary": "8.0 L W16 Quad-Turbo motoruyla 1500 - 1600 HP üreten, 490 km/s hıza ulaşabilen mühendislik harikası.",
+      "image": "assets/images/cars/bugatti-chiron.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "Chiron 8.0 W16 (1500 HP)",
+          "fuel": "Benzinli",
+          "motor": "8.0 L W16 Dört Turbolu",
+          "guc": "1500 HP / 1600 Nm",
+          "sanziman": "7 İleri Ricardo Çift Kavrama (AWD)",
+          "tuketim": "22.5 L / 100 km (0-100: 2.4 sn)"
+        },
+        {
+          "label": "Super Sport 300+ (1600 HP)",
+          "fuel": "Benzinli",
+          "motor": "8.0 L W16 Quad-Turbo",
+          "guc": "1600 HP / 1600 Nm",
+          "sanziman": "7 İleri DCT (AWD)",
+          "tuketim": "0-100: 2.4 sn | 440 - 490 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "8.0 L W16 Quad-Turbo",
+        "guc": "1500 - 1600 HP / 1600 Nm",
+        "sanziman": "7 İleri DCT (AWD)",
+        "tuketim": "0-100: 2.4 sn | 420+ km/s"
+      },
+      "pros": [
+        "400 km/s üzerinde bile şaşırtıcı stabilite ve lüks GT konforu",
+        "10 radyatörlü olağanüstü soğutma ve el işçiliği iç mekan",
+        "304.77 mph (490.48 km/s) hız rekoru mirası"
+      ],
+      "chronics": [
+        "Yıllık bakım, özel Michelin lastikler ve sigorta maliyetlerinin astronomik olması",
+        "Tam gazda 100 litrelik deponun ~9 dakikada tükenmesi",
+        "Sadece 500 adetle sınırlı üretim"
+      ],
+      "advice": "Otomobil tarihinin zirve W16 hiper otomobili olarak mutlak bir koleksiyon başyapıtıdır."
+    },
+    {
+      "id": "bugatti-tourbillon",
+      "brand": "Bugatti",
+      "model": "Tourbillon",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2026 – Güncel",
+      "summary": "Cosworth imzalı 8.3 L atmosferik V16 ve 3 elektrik motoruyla 1800 HP üreten yeni nesil Bugatti.",
+      "image": "assets/images/cars/bugatti-tourbillon.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "8.3 V16 Atmosferik + 3 e-Motor (1800 HP)",
+          "fuel": "Hibrit",
+          "motor": "8.3 L Atmosferik V16 (9000 rpm) + 800 HP e-Axle",
+          "guc": "1800 HP",
+          "sanziman": "8 İleri Çift Kavrama (AWD)",
+          "tuketim": "0-100: 2.0 sn | 445 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "8.3 L Atmosferik V16 + 3 e-Motor",
+        "guc": "1800 HP",
+        "sanziman": "8 İleri DCT (AWD)",
+        "tuketim": "0-100: 2.0 sn | 445 km/s"
+      },
+      "pros": [
+        "İsviçre mekanik saat işçiliğinden ilham alan tamamen analog titanyum kadranlar",
+        "Hibrit bataryaya rağmen Chiron'dan daha hafif toplam ağırlık (1995 kg)",
+        "60 km tamamen elektrikli sessiz sürüş"
+      ],
+      "chronics": [
+        "Sadece 250 adet üretilecek olması",
+        "Ultra karmaşık V16 + yüksek voltaj hibrit altyapı",
+        "Çok yüksek satın alma ve bakım bedeli"
+      ],
+      "advice": "Ekranların olmadığı, mekanik saat gibi yaşlanmayacak yeni nesil hiper otomobil zirvesidir."
+    },
+    {
+      "id": "bugatti-veyron",
+      "brand": "Bugatti",
+      "model": "Veyron 16.4 (Super Sport)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2005 – 2015",
+      "summary": "400 km/s barajını aşan ilk seri üretim otomobil; 1001 - 1200 HP W16 motorlu 21. yüzyıl ikonu.",
+      "image": "assets/images/cars/bugatti-veyron.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "16.4 (1001 HP) / Super Sport (1200 HP)",
+          "fuel": "Benzinli",
+          "motor": "8.0 L W16 Quad-Turbo",
+          "guc": "1001 - 1200 HP / 1500 Nm",
+          "sanziman": "7 İleri DSG Çift Kavrama (AWD)",
+          "tuketim": "24.1 L / 100 km (0-100: 2.5 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "8.0 L W16 Quad-Turbo",
+        "guc": "1001 - 1200 HP / 1500 Nm",
+        "sanziman": "7 İleri DSG (AWD)",
+        "tuketim": "0-100: 2.5 sn | 407 - 431 km/s"
+      },
+      "pros": [
+        "Hiper otomobil çağını başlatan tarihi mühendislik dönüm noktası",
+        "Her hızda zahmetsiz ve güvenli yol tutuş",
+        "Sürekli artan koleksiyon değeri"
+      ],
+      "chronics": [
+        "Özel Pax lastiklerin jantla birlikte değiştirilmesi gerekliliği (çok yüksek maliyet)",
+        "Ağır gövde (1888 kg)",
+        "Yıllık fabrika servis zorunluluğu"
+      ],
+      "advice": "Modern otomotiv tarihinin en önemli koleksiyon parçalarından biridir."
+    },
+    {
+      "id": "mclaren-750s",
+      "brand": "McLaren",
+      "model": "750S / 720S",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2017 – Güncel",
+      "summary": "Karbon fiber Monocage II şasi, elektro-hidrolik direksiyon ve 750 HP V8 Twin-Turbo ile sınıfının en hafifi.",
+      "image": "assets/images/cars/mclaren-750s.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "720S 4.0 V8 Twin-Turbo (720 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.0 L M840T V8 Twin-Turbo",
+          "guc": "720 HP / 770 Nm",
+          "sanziman": "7 İleri SSG Çift Kavrama (RWD)",
+          "tuketim": "12.2 L / 100 km (0-100: 2.9 sn)"
+        },
+        {
+          "label": "750S 4.0 V8 Twin-Turbo (750 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.0 L M840T V8 Twin-Turbo",
+          "guc": "750 HP / 800 Nm",
+          "sanziman": "7 İleri SSG (1277 kg kuru)",
+          "tuketim": "0-100: 2.8 sn | 332 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "4.0 L V8 Twin-Turbo",
+        "guc": "720 - 750 HP / 800 Nm",
+        "sanziman": "7 İleri SSG (RWD)",
+        "tuketim": "0-100: 2.8 sn | 332 km/s"
+      },
+      "pros": [
+        "Rakiplerinden 150-200 kg daha hafif karbon fiber gövde",
+        "Proactive Chassis Control hidrolik süspansiyonla hem pistte sert hem yolda konforlu",
+        "Elektro-hidrolik direksiyonla rakipsiz yol geri bildirimi"
+      ],
+      "chronics": [
+        "Erken 720S modellerde akü ve elektronik sensör uyarıları",
+        "Sıradan V8'lere göre daha az dramatik egzoz sesi (750S'te iyileştirildi)",
+        "Kelebek kapıların dar alanlarda açılma açısı"
+      ],
+      "advice": "Düz çizgi hızlanması ve hafiflik arayanlar için 750S / 720S kendi sınıfının referansıdır."
+    },
+    {
+      "id": "mclaren-artura",
+      "brand": "McLaren",
+      "model": "Artura (Coupe / Spider)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Plug-In Hibrit",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2022 – Güncel",
+      "summary": "Yeni MCLA karbon şasi üzerinde 3.0 V6 Twin-Turbo ve elektrik motoruyla 700 HP üreten hafif PHEV.",
+      "image": "assets/images/cars/mclaren-artura.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "3.0 V6 PHEV 680 / 700 HP",
+          "fuel": "Hibrit",
+          "motor": "3.0 L 120° V6 Twin-Turbo + Axial Flux e-Motor",
+          "guc": "700 HP / 720 Nm",
+          "sanziman": "8 İleri SSG Çift Kavrama (RWD)",
+          "tuketim": "0-100: 3.0 sn | 33 km EV"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 L V6 Twin-Turbo + e-Motor",
+        "guc": "700 HP / 720 Nm",
+        "sanziman": "8 İleri SSG (RWD)",
+        "tuketim": "0-100: 3.0 sn | 330 km/s"
+      },
+      "pros": [
+        "Hibrit bataryaya rağmen sadece ~1498 kg ağırlık",
+        "33 km sessiz elektrikli sürüş (geri vites elektrik motoruyla sağlanır)",
+        "2025 güncellemesiyle 700 HP güç ve gelişmiş şanzıman hızı"
+      ],
+      "chronics": [
+        "İlk üretim serilerinde yazılım ve elektrikli sistem güncellemeleri",
+        "Apple CarPlay ve multimedya tepkilerinin basit kalması",
+        "Ön aks kaldırma (nose lift) opsiyonunun şart olması"
+      ],
+      "advice": "2025 model yılı ve sonrası 700 HP güncellemeli Artura Spider/Coupe çok daha olgunlaşmıştır."
+    },
+    {
+      "id": "mclaren-p1",
+      "brand": "McLaren",
+      "model": "P1",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Hibrit"
+      ],
+      "fuelType": "Hibrit",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2013 – 2015",
+      "summary": "'Holy Trinity' (Kutsal Üçlü) efsanesinin üyesi; 3.8 V8 Twin-Turbo + elektrik motoruyla 916 HP.",
+      "image": "assets/images/cars/mclaren-p1.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "3.8 V8 Hibrit (916 HP)",
+          "fuel": "Hibrit",
+          "motor": "3.8 L M838TQ V8 Twin-Turbo + IPAS e-Motor",
+          "guc": "916 HP / 900 Nm",
+          "sanziman": "7 İleri SSG (RWD)",
+          "tuketim": "0-100: 2.8 sn | 350 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "3.8 L V8 Twin-Turbo + e-Motor",
+        "guc": "916 HP / 900 Nm",
+        "sanziman": "7 İleri SSG (RWD)",
+        "tuketim": "0-100: 2.8 sn | 350 km/s"
+      },
+      "pros": [
+        "Race modunda 50 mm alçalan gövde ve 600 kg yere basma kuvveti (downforce)",
+        "1395 kg kuru ağırlıkla F1 teknolojisi",
+        "Sadece 375 adet üretilmiş efsanevi koleksiyon değeri"
+      ],
+      "chronics": [
+        "Yüksek voltaj batarya paketinin yaşa bağlı değişim maliyeti",
+        "Günlük şehir içi sürüş için fazla ekstrem süspansiyon",
+        "Çok düşük taban yüksekliği"
+      ],
+      "advice": "LaFerrari ve 918 Spyder ile birlikte modern hiper otomobil tarihinin 3 efsanesinden biridir."
+    },
+    {
+      "id": "lotus-emira",
+      "brand": "Lotus",
+      "model": "Emira",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Spor Coupe",
+      "years": "2022 – Güncel",
+      "summary": "Lotus'un son içten yanmalı spor otomobili; 3.5 V6 Supercharged (manuel) ve AMG 2.0 Turbo (DCT) seçenekleriyle.",
+      "image": "assets/images/cars/lotus-emira.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "2.0 Turbo i4 (360 / 400 HP AMG)",
+          "fuel": "Benzinli",
+          "motor": "2.0 L Mercedes-AMG M139 Turbo",
+          "guc": "360 - 400 HP / 430 Nm",
+          "sanziman": "8 İleri DCT Otomatik",
+          "tuketim": "9.2 L / 100 km (0-100: 4.3 sn)"
+        },
+        {
+          "label": "3.5 V6 Supercharged (400 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.5 L Toyota 2GR-FE + Edelbrock Kompresör",
+          "guc": "400 HP / 420 Nm",
+          "sanziman": "6 İleri Açık Mekanizmalı Manuel / Otomatik",
+          "tuketim": "11.3 L / 100 km (0-100: 4.3 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "3.5 V6 Supercharged / 2.0 Turbo",
+        "guc": "400 HP / 420 Nm",
+        "sanziman": "6 Manuel / 8 DCT",
+        "tuketim": "0-100: 4.3 sn | 290 km/s"
+      },
+      "pros": [
+        "Hidrolik direksiyon ve ortadan motorlu şasi ile safkan analog sürüş hissi",
+        "V6 manuel versiyonda açıkta görünen vites mekanizması ve kompresör sesi",
+        "Evora/Elise'e göre çok daha kaliteli ve modern iç mekan"
+      ],
+      "chronics": [
+        "İngiliz üretimine özgü nadir trim ve sensör uyarıları",
+        "151 L arka + 208 L koltuk arkası sınırlı bagaj alanı",
+        "Servis ağının Türkiye'de kısıtlı olması"
+      ],
+      "advice": "Saf sürüş tutkunları için 6 ileri manuel 3.5 V6 Supercharged; günlük kolaylık için 2.0 Turbo DCT seçin."
+    },
+    {
+      "id": "lotus-eletre",
+      "brand": "Lotus",
+      "model": "Eletre (Hyper-SUV)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": true,
+      "segment": "Elektrikli SUV",
+      "years": "2023 – Güncel",
+      "summary": "Lotus'un ilk elektrikli Hyper-SUV'u; 800V mimari, 905 HP'ye varan güç ve 600 km menzil.",
+      "image": "assets/images/cars/lotus-eletre.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Eletre / Eletre S (603 HP AWD)",
+          "fuel": "Elektrikli",
+          "motor": "Çift Elektrik Motoru (112 kWh)",
+          "guc": "603 HP / 710 Nm",
+          "sanziman": "Tek Vites Otomatik (AWD)",
+          "tuketim": "21.5 kWh / 100 km (~600 km WLTP)"
+        },
+        {
+          "label": "Eletre R (905 HP Hyper-SUV)",
+          "fuel": "Elektrikli",
+          "motor": "Çift Elektrik Motoru + 2 Vites Arka",
+          "guc": "905 HP / 985 Nm",
+          "sanziman": "2 İleri Otomatik (AWD)",
+          "tuketim": "0-100: 2.95 sn | ~490 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "112 kWh Çift Elektrik Motoru",
+        "guc": "603 - 905 HP / 985 Nm",
+        "sanziman": "Otomatik (AWD)",
+        "tuketim": "0-100: 2.95 sn | 600 km WLTP"
+      },
+      "pros": [
+        "355 kW DC ultra hızlı şarj ile %10-%80 arası sadece 20 dakika",
+        "Aktif havalı süspansiyon, LiDAR sensörler ve KEF Reference 2160W ses sistemi",
+        "Eletre R'da 2.95 sn 0-100 km/s süper spor ivmelenme"
+      ],
+      "chronics": [
+        "2.5 tonun üzerindeki yüksek boş ağırlık",
+        "5.1 metrelik uzunluk ve 2.13 m genişlikle dar sokaklarda boyut hissi",
+        "Klasik hafif Lotus felsefesinden farklı ağır SUV karakteri"
+      ],
+      "advice": "Menzil ve lüks dengesi için Eletre S (600 km); ekstrem hızlanma için Eletre R seçilmelidir."
+    },
+    {
+      "id": "lotus-evija",
+      "brand": "Lotus",
+      "model": "Evija",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2023 – Güncel",
+      "summary": "4 elektrik motoruyla 2039 PS (2000+ HP) üreten, Venturi tünelli tam elektrikli İngiliz hiper otomobili.",
+      "image": "assets/images/cars/lotus-evija.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Quad-Motor 2039 PS (93 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "4 Bağımsız Elektrik Motoru",
+          "guc": "2039 PS / 1704 Nm",
+          "sanziman": "4 Tekerlekten Bağımsız Tork Yönlendirme",
+          "tuketim": "0-300 km/s: < 9 sn | 350 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "4 Bağımsız Elektrik Motoru",
+        "guc": "2039 PS / 1704 Nm",
+        "sanziman": "Tek Oranlı (AWD)",
+        "tuketim": "0-300: < 9 sn | 350 km/s"
+      },
+      "pros": [
+        "Elektrikli hiper otomobile göre sadece ~1887 kg hafif karbon şasi",
+        "Gövde içinden geçen aerodinamik Venturi tünelleri",
+        "130 adetle sınırlı üretim"
+      ],
+      "chronics": [
+        "Pistte tam güç kullanımda bataryanın hızlı tükenmesi",
+        "İçten yanmalı hiper otomobillerdeki motor sesi duygusunun olmaması",
+        "Çok sınırlı üretim ve yüksek fiyat"
+      ],
+      "advice": "Dünyanın en güçlü seri üretim elektrikli hiper otomobillerinden biri olarak koleksiyonluktur."
+    },
+    {
+      "id": "pagani-huayra",
+      "brand": "Pagani",
+      "model": "Huayra (BC / R)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2012 – 2023",
+      "summary": "Horacio Pagani'nin rüzgar tanrısı; AMG 6.0 V12 Bi-Turbo ve aktif aero kanatçıklarla yürüyen sanat eseri.",
+      "image": "assets/images/cars/pagani-huayra.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "Huayra / BC 6.0 V12 Twin-Turbo",
+          "fuel": "Benzinli",
+          "motor": "6.0 L Mercedes-AMG M158 V12 Bi-Turbo",
+          "guc": "730 - 800 HP / 1100 Nm",
+          "sanziman": "7 İleri Xtrac Sıralı Otomatik (RWD)",
+          "tuketim": "0-100: 2.8 sn | 383 km/s"
+        },
+        {
+          "label": "Huayra R 6.0 V12 Atmosferik (850 HP)",
+          "fuel": "Benzinli",
+          "motor": "6.0 L HWA Atmosferik V12 (9000 rpm)",
+          "guc": "850 HP / 750 Nm",
+          "sanziman": "6 İleri Sıralı Yarış Şanzımanı",
+          "tuketim": "1050 kg kuru (Pist)"
+        }
+      ],
+      "specs": {
+        "motor": "6.0 L AMG V12 Bi-Turbo",
+        "guc": "730 - 800 HP / 1100 Nm",
+        "sanziman": "7 İleri Xtrac Sıralı (RWD)",
+        "tuketim": "0-100: 2.8 sn | 383 km/s"
+      },
+      "pros": [
+        "Karbo-titanyum şasi sayesinde sadece 1350 kg (BC'de 1218 kg) ağırlık",
+        "Her biri titanyumdan işlenmiş 1400+ özel cıvata ve saat ustalığı kokpit",
+        "4 köşede bağımsız çalışan aktif aerodinamik flaplar"
+      ],
+      "chronics": [
+        "Tek kavramalı Xtrac sıralı şanzımanın düşük hızlarda mekanik sertliği",
+        "Yan aynaların ve her parçanın milyonluk özel el işçiliği maliyeti",
+        "Çok sınırlı üretim adedi"
+      ],
+      "advice": "Otomobili bir sanat eseri olarak gören koleksiyonerler için Huayra BC zirvedir."
+    },
+    {
+      "id": "pagani-utopia",
+      "brand": "Pagani",
+      "model": "Utopia",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "2023 – Güncel",
+      "summary": "Hibrit ve ağır bataryalara karşı duran, 1280 kg ağırlığında, 7 ileri manuel şanzımanlı 864 HP V12.",
+      "image": "assets/images/cars/pagani-utopia.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "6.0 V12 Bi-Turbo 864 HP (Manuel / Xtrac)",
+          "fuel": "Benzinli",
+          "motor": "6.0 L AMG V12 Twin-Turbo",
+          "guc": "864 HP / 1100 Nm",
+          "sanziman": "7 İleri Açık Mekanizmalı Manuel / AMT",
+          "tuketim": "1280 kg kuru | 350+ km/s"
+        }
+      ],
+      "specs": {
+        "motor": "6.0 L AMG V12 Twin-Turbo",
+        "guc": "864 HP / 1100 Nm",
+        "sanziman": "7 İleri Manuel / Xtrac AMT",
+        "tuketim": "1280 kg kuru | 350+ km/s"
+      },
+      "pros": [
+        "2020'lerde 864 HP güçle 7 ileri saf manuel şanzıman sunan tek hiper otomobil",
+        "Hibrit batarya olmadan sadece 1280 kg ağırlık",
+        "Ekranların olmadığı tamamen analog İtalyan el işçiliği kokpit"
+      ],
+      "chronics": [
+        "Sadece 99 Coupe üretimiyle ulaşılabilir olmaması",
+        "1100 Nm torklu arkadan itişin ıslak zeminde yüksek dikkat istemesi",
+        "Özel bakım ve sigorta maliyetleri"
+      ],
+      "advice": "Modern çağın en saf, analog ve hafif V12 başyapıtıdır."
+    },
+    {
+      "id": "pagani-zonda",
+      "brand": "Pagani",
+      "model": "Zonda (F / Cinque / R)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Hypercar",
+      "years": "1999 – 2017",
+      "summary": "7.3 L atmosferik AMG V12 motorunun F1 çığlığı ve dörtlü orta egzozuyla efsaneleşen Pagani başlangıcı.",
+      "image": "assets/images/cars/pagani-zonda.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "Zonda F 7.3 V12 (602 - 650 HP)",
+          "fuel": "Benzinli",
+          "motor": "7.3 L AMG Atmosferik V12",
+          "guc": "602 - 650 HP / 780 Nm",
+          "sanziman": "6 İleri Manuel (RWD)",
+          "tuketim": "1230 kg | 0-100: 3.6 sn"
+        },
+        {
+          "label": "Zonda Cinque / 760 (760 HP)",
+          "fuel": "Benzinli",
+          "motor": "7.3 L AMG Atmosferik V12",
+          "guc": "678 - 760 HP / 780 Nm",
+          "sanziman": "6 İleri Sıralı / Manuel",
+          "tuketim": "0-100: 3.4 sn | 350 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "7.3 L AMG Atmosferik V12",
+        "guc": "650 - 760 HP / 780 Nm",
+        "sanziman": "6 İleri Manuel / Sıralı",
+        "tuketim": "0-100: 3.4 sn | 350 km/s"
+      },
+      "pros": [
+        "Otomobil dünyasının en ikonik atmosferik V12 egzoz notası",
+        "1230 kg hafiflik ve karbon fiber şasi",
+        "Değeri sürekli katlanan efsanevi koleksiyon statüsü"
+      ],
+      "chronics": [
+        "Yaşlanan karbon/titanyum parçaların fabrika restorasyon maliyetleri",
+        "Günlük şehir içi kullanıma uygun olmayan sertlik ve görüş",
+        "Çok nadir bulunması"
+      ],
+      "advice": "F1 sesine en yakın yol otomobili deneyimi sunan efsanevi V12 ikondur."
+    },
+    {
+      "id": "porsche-911",
+      "brand": "Porsche",
+      "model": "911 (992 Carrera / GT3 / Turbo S)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Hibrit",
+      "isSuv": false,
+      "segment": "Spor Coupe",
+      "years": "2019 – Güncel",
+      "summary": "60 yıllık efsane; yeni 992.2 GTS T-Hybrid, 9000 devirlik GT3 ve 650 HP Turbo S ile spor otomobil standardı.",
+      "image": "assets/images/cars/porsche-911.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "Carrera 3.0 Boxer (394 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.0 L 6 Silindir Boxer Twin-Turbo",
+          "guc": "394 HP / 450 Nm",
+          "sanziman": "8 İleri PDK Otomatik",
+          "tuketim": "10.1 L / 100 km (0-100: 3.9 sn)"
+        },
+        {
+          "label": "Carrera GTS 3.6 T-Hybrid (541 HP)",
+          "fuel": "Hibrit",
+          "motor": "3.6 L Boxer e-Turbo + Elektrik Motoru",
+          "guc": "541 HP / 610 Nm",
+          "sanziman": "8 İleri PDK Otomatik",
+          "tuketim": "0-100: 3.0 sn | 312 km/s"
+        },
+        {
+          "label": "GT3 4.0 Atmosferik (510 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.0 L Atmosferik Boxer (9000 rpm)",
+          "guc": "510 HP / 470 Nm",
+          "sanziman": "7 PDK / 6 Manuel",
+          "tuketim": "0-100: 3.4 sn | 318 km/s"
+        },
+        {
+          "label": "Turbo S 3.7 Twin-Turbo (650 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.7 L Boxer Twin-Turbo",
+          "guc": "650 HP / 800 Nm",
+          "sanziman": "8 İleri PDK (AWD)",
+          "tuketim": "0-100: 2.7 sn | 330 km/s"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 / 3.6 T-Hybrid / 4.0 GT3 Boxer",
+        "guc": "394 - 650 HP / 800 Nm",
+        "sanziman": "8 İleri PDK / 6 Manuel",
+        "tuketim": "0-100: 2.7 - 3.9 sn"
+      },
+      "pros": [
+        "Her gün işe gidip gelinebilecek kadar sağlam ve kullanışlı tek süper spor",
+        "PDK çift kavramalı şanzımanın kusursuz hız ve dayanıklılığı",
+        "GT3 ve Turbo S'in yüksek ikinci el değer koruması"
+      ],
+      "chronics": [
+        "Geniş arka lastikler nedeniyle kabine gelen yol sesi",
+        "Opsiyon listesinin çok pahalı olması",
+        "Ön bagajın 132 litre ile sınırlı kalması"
+      ],
+      "advice": "Günlük kullanım için Carrera GTS T-Hybrid; saf pist heyecanı için GT3; her mevsim hız için Turbo S seçin."
+    },
+    {
+      "id": "porsche-taycan",
+      "brand": "Porsche",
+      "model": "Taycan (4S / Turbo GT)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Elektrikli GT",
+      "years": "2020 – Güncel",
+      "summary": "800V mimarisi, 320 kW hızlı şarjı ve 1034 HP Turbo GT versiyonuyla sürüş odaklı elektrikli spor sedan.",
+      "image": "assets/images/cars/porsche-taycan.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "Taycan / 4S (408 - 598 HP)",
+          "fuel": "Elektrikli",
+          "motor": "105 kWh Performance Battery Plus",
+          "guc": "598 HP / 710 Nm",
+          "sanziman": "2 İleri Arka Otomatik (AWD)",
+          "tuketim": "17.8 kWh / 100 km (~642 km WLTP)"
+        },
+        {
+          "label": "Turbo S / Turbo GT (952 - 1034 HP)",
+          "fuel": "Elektrikli",
+          "motor": "Çift Elektrik Motoru (SiC İnvertör)",
+          "guc": "1034 HP / 1240 Nm",
+          "sanziman": "2 İleri Otomatik (AWD)",
+          "tuketim": "0-100: 2.2 sn | ~555 km WLTP"
+        }
+      ],
+      "specs": {
+        "motor": "800V Elektrikli (105 kWh)",
+        "guc": "408 - 1034 HP / 1240 Nm",
+        "sanziman": "2 İleri Otomatik",
+        "tuketim": "0-100: 2.2 - 4.8 sn | 642 km"
+      },
+      "pros": [
+        "Gerçek bir Porsche gibi viraj dönen şasi ve 320 kW (18 dk %10-%80) şarj",
+        "2024 makyajıyla 640+ km'ye çıkan gerçekçi menzil",
+        "Active Ride süspansiyon ile sıfır gövde salınımı"
+      ],
+      "chronics": [
+        "2020-2023 ilk nesil modellerde düşük kış menzili ve kalorifer ısıtıcı (HVH) arızaları",
+        "Arka diz mesafesinin Panamera'dan dar olması",
+        "İkinci el değer kaybının 911'e göre hızlı olması"
+      ],
+      "advice": "2024 makyajlı (J1.2) Performance Battery Plus'lı 4S, menzil ve performans açısından çok daha üstündür."
+    },
+    {
+      "id": "porsche-cayenne",
+      "brand": "Porsche",
+      "model": "Cayenne (S / E-Hybrid / Turbo GT)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Plug-In Hibrit",
+      "isSuv": true,
+      "segment": "Lüks SUV",
+      "years": "2018 – Güncel",
+      "summary": "Spor otomobil dinamiklerini lüks aile SUV'u ile birleştiren, V6/V8 ve E-Hybrid seçenekli Porsche.",
+      "image": "assets/images/cars/porsche-cayenne.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "E-Hybrid 3.0 V6 PHEV (470 HP)",
+          "fuel": "Hibrit",
+          "motor": "3.0 L V6 Turbo + 176 HP e-Motor",
+          "guc": "470 HP / 650 Nm",
+          "sanziman": "8 İleri Tiptronic S (AWD)",
+          "tuketim": "1.8 L / 100 km (~90 km EV)"
+        },
+        {
+          "label": "Cayenne S 4.0 V8 (474 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.0 L V8 Twin-Turbo",
+          "guc": "474 HP / 600 Nm",
+          "sanziman": "8 İleri Tiptronic S (AWD)",
+          "tuketim": "12.4 L / 100 km (0-100: 4.7 sn)"
+        },
+        {
+          "label": "Turbo E-Hybrid / GT (659 - 739 HP)",
+          "fuel": "Hibrit",
+          "motor": "4.0 L V8 Twin-Turbo + e-Motor",
+          "guc": "739 HP / 950 Nm",
+          "sanziman": "8 İleri Tiptronic S",
+          "tuketim": "0-100: 3.3 - 3.7 sn"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 V6 PHEV / 4.0 V8 Twin-Turbo",
+        "guc": "470 - 739 HP / 950 Nm",
+        "sanziman": "8 İleri Tiptronic S",
+        "tuketim": "0-100: 3.3 - 4.7 sn"
+      },
+      "pros": [
+        "Sınıfının en keskin sürüş dinamikleri ve havalı süspansiyon konforu",
+        "772 L dev bagaj ve yüksek malzeme kalitesi",
+        "Yeni E-Hybrid'de 90 km'ye ulaşan şehir içi elektrikli menzil"
+      ],
+      "chronics": [
+        "Yüksek bakım ve fren/lastik giderleri",
+        "4.0 V8 versiyonlarda yüksek şehir içi yakıt tüketimi",
+        "Opsiyonel arka aks yönlendirme ve PDCC olmadan gövde ağırlığının hissedilmesi"
+      ],
+      "advice": "Vergi ve şehir içi ekonomi için E-Hybrid; V8 sesi için Cayenne S çok başarılıdır."
+    },
+    {
+      "id": "aston-db12",
+      "brand": "Aston Martin",
+      "model": "DB12 (Super Tourer)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "GT Coupe",
+      "years": "2023 – Güncel",
+      "summary": "İngiliz zarafetini 680 HP'lik 4.0 V8 Twin-Turbo güçle buluşturan yeni nesil 'Super Tourer'.",
+      "image": "assets/images/cars/aston-db12.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "4.0 V8 Twin-Turbo (680 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.0 L AMG M177 V8 Twin-Turbo",
+          "guc": "680 HP / 800 Nm",
+          "sanziman": "8 İleri ZF Otomatik (RWD)",
+          "tuketim": "12.2 L / 100 km (0-100: 3.6 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "4.0 L V8 Twin-Turbo",
+        "guc": "680 HP / 800 Nm",
+        "sanziman": "8 İleri ZF Otomatik",
+        "tuketim": "0-100: 3.6 sn | 325 km/s"
+      },
+      "pros": [
+        "DB11'e göre baştan aşağı yenilenmiş lüks iç mekan ve kendi yazılımına sahip ekran",
+        "680 HP güç ve elektronik arka diferansiyelle çok çevik GT şasi",
+        "Bowers & Wilkins ses sistemi ve el dikişi deri kabin"
+      ],
+      "chronics": [
+        "Arka +2 koltukların yetişkinler için dar olması",
+        "Yüksek yakıt tüketimi",
+        "Kısıtlı yetkili servis ağı"
+      ],
+      "advice": "Ferrari Roma ve Bentley Continental GT arasında en sportif İngiliz GT alternatifidir."
+    },
+    {
+      "id": "aston-dbx",
+      "brand": "Aston Martin",
+      "model": "DBX707",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": true,
+      "segment": "Süper SUV",
+      "years": "2022 – Güncel",
+      "summary": "707 PS gücündeki 4.0 V8 motoruyla dünyanın en hızlı ve en sportif lüks SUV'larından biri.",
+      "image": "assets/images/cars/aston-dbx.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "DBX707 4.0 V8 Twin-Turbo (707 PS)",
+          "fuel": "Benzinli",
+          "motor": "4.0 L V8 Twin-Turbo",
+          "guc": "707 PS / 900 Nm",
+          "sanziman": "9 İleri Islak Kavrama Otomatik (AWD)",
+          "tuketim": "14.2 L / 100 km (0-100: 3.3 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "4.0 L V8 Twin-Turbo",
+        "guc": "707 PS / 900 Nm",
+        "sanziman": "9 İleri Otomatik (AWD)",
+        "tuketim": "0-100: 3.3 sn | 310 km/s"
+      },
+      "pros": [
+        "3.3 sn 0-100 km/s hızlanma ve 310 km/s son hız",
+        "2024 makyajıyla DB12'den alınan modern iç mekan ve ekranlar",
+        "638 L geniş bagaj ve 5 kişilik ferah kabin"
+      ],
+      "chronics": [
+        "2024 öncesi modellerde eski Mercedes multimedya sistemi",
+        "Çok yüksek yakıt tüketimi ve değer kaybı",
+        "Sert spor modda bozuk zemin hissiyatı"
+      ],
+      "advice": "Yeni kokpitli 2024 sonrası DBX707, Urus'a karşı çok şık ve nadir bir alternatiftir."
+    },
+    {
+      "id": "maserati-mc20",
+      "brand": "Maserati",
+      "model": "MC20 (Coupe / Cielo)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Süper Spor",
+      "years": "2021 – Güncel",
+      "summary": "F1 ön yanma odası teknolojili 630 HP Nettuno V6 motorlu, Dallara karbon şasili İtalyan süper spor.",
+      "image": "assets/images/cars/maserati-mc20.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "3.0 Nettuno V6 Twin-Turbo (630 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.0 L Nettuno V6 Çift Turbo",
+          "guc": "630 HP / 730 Nm",
+          "sanziman": "8 İleri Tremec Çift Kavrama (RWD)",
+          "tuketim": "11.5 L / 100 km (0-100: 2.9 sn)"
+        }
+      ],
+      "specs": {
+        "motor": "3.0 L Nettuno V6 Twin-Turbo",
+        "guc": "630 HP / 730 Nm",
+        "sanziman": "8 İleri DCT (RWD)",
+        "tuketim": "0-100: 2.9 sn | 325 km/s"
+      },
+      "pros": [
+        "Dallara üretimi karbon fiber şasi ile 1500 kg altı ağırlık",
+        "Kelebek kapılar ve zamansız temiz İtalyan çizgileri",
+        "Bozuk yolda bile şaşırtıcı derecede konforlu süspansiyon"
+      ],
+      "chronics": [
+        "V6 motor sesinin eski Ferrari kökenli V8 Maserati'lerden daha sakin olması",
+        "150 litrelik küçük ön+arka toplam bagaj",
+        "Yüksek ikinci el değer kaybı riski"
+      ],
+      "advice": "Hem şık tasarım hem ortadan motorlu süper spor konforu için MC20 Cielo/Coupe öne çıkar."
+    },
+    {
+      "id": "rolls-cullinan",
+      "brand": "Rolls-Royce",
+      "model": "Cullinan (Series II / Black Badge)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": true,
+      "segment": "Ultra Lüks SUV",
+      "years": "2018 – Güncel",
+      "summary": "'Magic Carpet Ride' (Uçan Halı) konforunu 6.75 L V12 Twin-Turbo ile her zemine taşıyan ultra lüks zirve.",
+      "image": "assets/images/cars/rolls-cullinan.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "6.75 V12 Twin-Turbo (571 HP)",
+          "fuel": "Benzinli",
+          "motor": "6.75 L V12 Çift Turbo",
+          "guc": "571 HP / 850 Nm",
+          "sanziman": "8 İleri Uydu Destekli ZF Otomatik (AWD)",
+          "tuketim": "16.5 L / 100 km"
+        },
+        {
+          "label": "Black Badge 6.75 V12 (600 HP)",
+          "fuel": "Benzinli",
+          "motor": "6.75 L V12 Çift Turbo",
+          "guc": "600 HP / 900 Nm",
+          "sanziman": "8 İleri ZF Otomatik (AWD)",
+          "tuketim": "16.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "6.75 L V12 Twin-Turbo",
+        "guc": "571 - 600 HP / 900 Nm",
+        "sanziman": "8 İleri Uydu Destekli ZF",
+        "tuketim": "16.5 L / 100 km"
+      },
+      "pros": [
+        "Yol kamerasıyla çukurları önceden okuyan havalı süspansiyon ve tam ses izolasyonu",
+        "Starlight yıldızlı tavan, ters açılan arka kapılar ve kuzu yünü paspaslar",
+        "Sonsuz kişiselleştirme (Bespoke) seçenekleri"
+      ],
+      "chronics": [
+        "2.7 tonun üzerindeki ağırlık ve 5.34 metrelik gövdeyle şehir içi manevra zorluğu",
+        "Çok yüksek yakıt tüketimi",
+        "Sürücüden çok arka koltuk (makam) odaklı sürüş"
+      ],
+      "advice": "Daha dinamik bir görünüm ve ekstra tork için Black Badge Series II tercih edilmektedir."
+    },
+    {
+      "id": "rolls-spectre",
+      "brand": "Rolls-Royce",
+      "model": "Spectre",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Elektrikli"
+      ],
+      "fuelType": "Elektrikli",
+      "isSuv": false,
+      "segment": "Ultra Lüks Coupe",
+      "years": "2023 – Güncel",
+      "summary": "Rolls-Royce tarihinin ilk tamamen elektrikli otomobili; 585 HP güç ve mutlak sessizlik.",
+      "image": "assets/images/cars/rolls-spectre.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "AWD Elektrikli (585 HP / 102 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "Çift Elektrik Motoru (102 kWh Batarya)",
+          "guc": "585 HP / 900 Nm",
+          "sanziman": "Tek Vites Otomatik (AWD)",
+          "tuketim": "22.2 kWh / 100 km (~530 km WLTP)"
+        }
+      ],
+      "specs": {
+        "motor": "102 kWh Çift Elektrik Motoru",
+        "guc": "585 HP / 900 Nm",
+        "sanziman": "Tek Vites Otomatik (AWD)",
+        "tuketim": "0-100: 4.5 sn | 530 km WLTP"
+      },
+      "pros": [
+        "Elektrikli motorun doğası gereği sıfır titreşimle Rolls-Royce felsefesine tam uyum",
+        "700 kg bataryanın ek ses yalıtımı görevi görmesiyle dünyanın en sessiz kabini",
+        "23 inç jantlar ve 5.47 metrelik heybetli coupe duruşu"
+      ],
+      "chronics": [
+        "2.9 tonluk çok yüksek boş ağırlık",
+        "195 kW DC şarj hızının yeni 800V rakiplerden yavaş kalması",
+        "Arka koltuğa iniş-binişin 2 kapı nedeniyle sedana göre dar olması"
+      ],
+      "advice": "Sıfır motor sesi ve mutlak lüks arayanlar için V12'den bile daha pürüzsüz bir deneyim sunar."
+    },
+    {
+      "id": "bentley-continental",
+      "brand": "Bentley",
+      "model": "Continental GT (Speed Hybrid)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Hibrit"
+      ],
+      "fuelType": "Benzinli / Plug-In Hibrit",
+      "isSuv": false,
+      "segment": "Ultra Lüks GT",
+      "years": "2018 – Güncel",
+      "summary": "İngiliz el işçiliğiyle 782 HP'lik yeni Ultra Performance Hybrid V8 gücünü birleştiren kıtalararası GT.",
+      "image": "assets/images/cars/bentley-continental.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "4.0 V8 / 6.0 W12 (550 - 659 HP)",
+          "fuel": "Benzinli",
+          "motor": "4.0 V8 / 6.0 W12 Twin-Turbo",
+          "guc": "550 - 659 HP / 900 Nm",
+          "sanziman": "8 İleri Çift Kavrama (AWD)",
+          "tuketim": "12.1 - 14.0 L / 100 km"
+        },
+        {
+          "label": "GT Speed 4.0 V8 PHEV (782 HP)",
+          "fuel": "Hibrit",
+          "motor": "4.0 L V8 Twin-Turbo + Elektrik Motoru",
+          "guc": "782 HP / 1000 Nm",
+          "sanziman": "8 İleri Çift Kavrama (AWD)",
+          "tuketim": "0-100: 3.2 sn | 81 km EV"
+        }
+      ],
+      "specs": {
+        "motor": "4.0 V8 PHEV / 6.0 W12",
+        "guc": "550 - 782 HP / 1000 Nm",
+        "sanziman": "8 İleri DCT (AWD)",
+        "tuketim": "0-100: 3.2 - 4.0 sn"
+      },
+      "pros": [
+        "3 yüzlü dönen Bentley Rotating Display ve eşsiz ahşap/deri işçiliği",
+        "Yeni Speed Hybrid'de 782 HP güç ve 81 km elektrikli sürüş",
+        "48V aktif viraj dengeleme ile uzun yolda yormayan yüksek hız konforu"
+      ],
+      "chronics": [
+        "2.2 - 2.4 ton ağırlık nedeniyle keskin virajlarda kütle hissi",
+        "W12 motorların yüksek bakım ve yakıt gideri",
+        "Arka koltukların uzun boylular için sınırlı olması"
+      ],
+      "advice": "Klasik ses için 4.0 V8 veya W12; maksimum güç ve teknoloji için yeni 782 HP GT Speed Hybrid seçin."
+    },
+    {
+      "id": "koenigsegg-jesko",
+      "brand": "Koenigsegg",
+      "model": "Jesko (Attack / Absolut)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli (E85 / Benzin)",
+      "isSuv": false,
+      "segment": "Megacar",
+      "years": "2022 – Güncel",
+      "summary": "5.0 L V8 Twin-Turbo ile E85 yakıtta 1600 HP üreten, 9 ileri Light Speed şanzımanlı İsveç megacar'ı.",
+      "image": "assets/images/cars/koenigsegg-jesko.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "5.0 V8 Twin-Turbo (1280 / 1600 HP E85)",
+          "fuel": "Benzinli",
+          "motor": "5.0 L Flat-Plane V8 Çift Turbo",
+          "guc": "1280 HP (Benzin) / 1600 HP (E85)",
+          "sanziman": "9 İleri Light Speed Transmission (LST)",
+          "tuketim": "1320 kg kuru | 500+ km/s (Absolut)"
+        }
+      ],
+      "specs": {
+        "motor": "5.0 L V8 Twin-Turbo",
+        "guc": "1600 HP / 1500 Nm (E85)",
+        "sanziman": "9 İleri LST (7 Kavramalı)",
+        "tuketim": "1320 kg | 480+ km/s hedefi"
+      },
+      "pros": [
+        "7 kavramalı LST şanzıman ile ışık hızında doğrudan vites düşürme (ör. 7'den 4'e)",
+        "Attack versiyonunda 1400 kg yere basma kuvveti; Absolut'ta 0.278 Cd ile maksimum hız",
+        "Sadece 125 adet üretilen karbon fiber mühendislik zirvesi"
+      ],
+      "chronics": [
+        "Tam 1600 HP gücü alabilmek için E85 biyoetanol yakıt gerektirmesi",
+        "Dihedral synchro-helix kapıların alçak tavanlı garajlarda açılma yüksekliği",
+        "Çok sınırlı üretim ve milyon dolarlık bakım"
+      ],
+      "advice": "Pist rekorları için Jesko Attack, mutlak son hız için Jesko Absolut geliştirilmiştir."
     }
   ],
   "about": {
