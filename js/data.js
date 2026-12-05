@@ -162,6 +162,7 @@ window.SITE_DATA = {
     "Honda",
     "Dacia",
     "Tofaş",
+    "Alfa Romeo",
     "Kia",
     "Volvo",
     "Nissan",
@@ -9954,6 +9955,645 @@ window.SITE_DATA = {
         "Karbüratörlü erken serilerde jikle ve rölanti dalgalanması"
       ],
       "advice": "Ekonomik şehir içi için 1.4/1.6e LPG; koleksiyon ve performans için orijinal 1.8 16V çok değerlidir."
+    },
+    {
+      "id": "alfa-giulia",
+      "brand": "Alfa Romeo",
+      "model": "Giulia (952)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2016 – Güncel",
+      "summary": "Giorgio arkadan itişli platformu, 50/50 ağırlık dağılımı ve Ferrari kökenli 510 HP Quadrifoglio V6 motoruyla sürüş ikonu.",
+      "image": "assets/images/cars/alfa-giulia.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "2.0 Turbo 200 / 280 HP Q4",
+          "fuel": "Benzinli",
+          "motor": "2.0 L GME MultiAir Turbo",
+          "guc": "280 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Otomatik (RWD / Q4)",
+          "tuketim": "7.5 L / 100 km"
+        },
+        {
+          "label": "2.2 JTDm 160 / 210 HP",
+          "fuel": "Dizel",
+          "motor": "2.2 L Alüminyum Turbo Dizel",
+          "guc": "210 HP / 470 Nm",
+          "sanziman": "8 İleri ZF Otomatik",
+          "tuketim": "5.1 L / 100 km"
+        },
+        {
+          "label": "2.9 V6 Bi-Turbo Quadrifoglio",
+          "fuel": "Benzinli",
+          "motor": "2.9 L 90° V6 Çift Turbo",
+          "guc": "510 - 520 HP / 600 Nm",
+          "sanziman": "8 İleri ZF Otomatik",
+          "tuketim": "10.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 Turbo / 2.9 V6 Bi-Turbo",
+        "guc": "280 HP / 400 Nm",
+        "sanziman": "8 İleri ZF Otomatik",
+        "tuketim": "7.5 L / 100 km"
+      },
+      "pros": [
+        "D-Premium sınıfının en keskin direksiyon tepkisi ve şasi dengesi",
+        "ZF 8HP şanzımanın kusursuz uyumu ve alüminyum F1 kulakçıklar",
+        "Karbon şaft sayesinde hafiflik ve çeviklik"
+      ],
+      "chronics": [
+        "Zayıf akü durumunda elektronik uyarı/arıza lambası yakması (IBS sensörü)",
+        "2020 öncesi erken modellerde multimedya ekranının küçük kalması",
+        "Sert süspansiyon ve alçak ön tamponun kasis hassasiyeti"
+      ],
+      "advice": "Günlük performans için 2.0 Turbo 280 HP Veloce Q4; saf sürüş tutkusu için Quadrifoglio benzersizdir."
+    },
+    {
+      "id": "alfa-stelvio",
+      "brand": "Alfa Romeo",
+      "model": "Stelvio",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2017 – Güncel",
+      "summary": "Giulia ile aynı Giorgio platformunda yükselen, spor otomobil gibi yol tutan D-SUV.",
+      "image": "assets/images/cars/alfa-stelvio.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "2.0 Turbo 280 HP Q4",
+          "fuel": "Benzinli",
+          "motor": "2.0 L MultiAir Turbo",
+          "guc": "280 HP / 400 Nm",
+          "sanziman": "8 İleri ZF Otomatik (Q4 AWD)",
+          "tuketim": "8.4 L / 100 km"
+        },
+        {
+          "label": "2.2 JTDm 210 HP Q4",
+          "fuel": "Dizel",
+          "motor": "2.2 L Turbo Dizel",
+          "guc": "210 HP / 470 Nm",
+          "sanziman": "8 İleri ZF Otomatik (Q4 AWD)",
+          "tuketim": "5.7 L / 100 km"
+        },
+        {
+          "label": "2.9 V6 Bi-Turbo Quadrifoglio",
+          "fuel": "Benzinli",
+          "motor": "2.9 L V6 Çift Turbo",
+          "guc": "510 - 520 HP / 600 Nm",
+          "sanziman": "8 İleri ZF Otomatik (Q4 AWD)",
+          "tuketim": "11.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "2.0 L MultiAir Turbo",
+        "guc": "280 HP / 400 Nm",
+        "sanziman": "8 İleri ZF Otomatik (Q4)",
+        "tuketim": "8.4 L / 100 km"
+      },
+      "pros": [
+        "SUV gövdesine rağmen binek spor sedan seviyesinde viraj kabiliyeti",
+        "525 L bagaj hacmi ve standart Q4 dört çeker sistemi",
+        "İtalyan tasarımı ve sportif direksiyon"
+      ],
+      "chronics": [
+        "Akü voltaj düşüşüne bağlı start-stop ve sensör uyarıları",
+        "İç mekan arka eşya gözlerinin ve multimedya yazılımının rakiplerden sade olması",
+        "20 inç jantlı versiyonlarda sert sürüş"
+      ],
+      "advice": "Hem aile SUV'u hem sürüş keyfi isteyenler için 2.0 Turbo 280 HP Veloce Q4 idealdir."
+    },
+    {
+      "id": "alfa-tonale",
+      "brand": "Alfa Romeo",
+      "model": "Tonale",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Dizel"
+      ],
+      "fuelType": "Hibrit / Dizel",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2022 – Güncel",
+      "summary": "Markanın ilk elektrikli/hibrit C-SUV modeli; 1.5 Hybrid VGT 160 HP, 1.6 Dizel ve 280 HP Plug-In Hybrid Q4 ile.",
+      "image": "assets/images/cars/alfa-tonale.jpg",
+      "fallbackImage": "assets/images/item-2.jpg",
+      "variants": [
+        {
+          "label": "1.5 Hybrid VGT 130 / 160 HP",
+          "fuel": "Hibrit",
+          "motor": "1.5 L VGT Turbo + 48V e-Motor",
+          "guc": "160 HP / 240 Nm",
+          "sanziman": "7 İleri TCT Çift Kavrama",
+          "tuketim": "5.9 L / 100 km"
+        },
+        {
+          "label": "1.6 MultiJet Dizel 130 HP",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet II Turbo Dizel",
+          "guc": "130 HP / 320 Nm",
+          "sanziman": "6 İleri TCT Otomatik",
+          "tuketim": "5.3 L / 100 km"
+        },
+        {
+          "label": "1.3 Plug-In Hybrid Q4 280 HP",
+          "fuel": "Hibrit",
+          "motor": "1.3 L Turbo + Arka Elektrik Motoru",
+          "guc": "280 HP / 450 Nm",
+          "sanziman": "6 İleri Otomatik (Q4 AWD)",
+          "tuketim": "1.4 L / 100 km (~80 km EV)"
+        }
+      ],
+      "specs": {
+        "motor": "1.5 L VGT Hybrid / 1.6 MultiJet",
+        "guc": "160 HP / 240 Nm",
+        "sanziman": "7 İleri TCT Otomatik",
+        "tuketim": "5.9 L / 100 km"
+      },
+      "pros": [
+        "Trilobo ön ızgara, 3+3 Matrix LED farlar ve 500 L bagaj",
+        "Alüminyum vites kulakçıkları ve Cannocchiale dijital gösterge paneli",
+        "1.5 Hybrid 160 HP'de düşük hızlarda tamamen elektrikli kalkış"
+      ],
+      "chronics": [
+        "1.5 Hybrid'in alt devirlerde benzinli-elektrik geçişinde hafif tereddüt",
+        "Sınıfına göre sert süspansiyon",
+        "Arka orta tünel ve koltuk eğiminin biraz dik olması"
+      ],
+      "advice": "Performans ve donanım dengesi için Veloce donanımlı 1.5 Hybrid 160 HP veya uzun yol için 1.6 Dizel TCT seçin."
+    },
+    {
+      "id": "alfa-junior",
+      "brand": "Alfa Romeo",
+      "model": "Junior (Milano)",
+      "bodyType": "SUV & Crossover",
+      "fuelTypes": [
+        "Hibrit",
+        "Elektrikli"
+      ],
+      "fuelType": "Hibrit / Elektrikli",
+      "isSuv": true,
+      "segment": "SUV & Crossover",
+      "years": "2024 – Güncel",
+      "summary": "Alfa Romeo'nun yeni kompakt B-SUV modeli; 1.2 Hybrid Ibrida ve 280 HP'ye varan Elettrica Veloce ile.",
+      "image": "assets/images/cars/alfa-junior.jpg",
+      "fallbackImage": "assets/images/electric.jpg",
+      "variants": [
+        {
+          "label": "1.2 Hybrid Ibrida 136 / 145 HP Q4",
+          "fuel": "Hibrit",
+          "motor": "1.2 L Turbo 48V Mild Hybrid",
+          "guc": "136 - 145 HP / 230 Nm",
+          "sanziman": "6 İleri e-DCT Otomatik",
+          "tuketim": "4.8 L / 100 km"
+        },
+        {
+          "label": "Elettrica 156 HP (54 kWh)",
+          "fuel": "Elektrikli",
+          "motor": "Elektrik Motoru (54 kWh)",
+          "guc": "156 HP / 260 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "15.0 kWh / 100 km (~410 km)"
+        },
+        {
+          "label": "Elettrica Veloce 280 HP",
+          "fuel": "Elektrikli",
+          "motor": "Yüksek Performans Elektrik Motoru + Torsen",
+          "guc": "280 HP / 345 Nm",
+          "sanziman": "Tek Vites Otomatik",
+          "tuketim": "17.5 kWh / 100 km (~334 km)"
+        }
+      ],
+      "specs": {
+        "motor": "1.2 Hybrid / 54 kWh Elektrik",
+        "guc": "156 HP / 260 Nm",
+        "sanziman": "e-DCT6 / Tek Vites Otomatik",
+        "tuketim": "15.0 kWh / 4.8 L"
+      },
+      "pros": [
+        "400 L (Elettrica) / 415 L (Ibrida) ile sınıfının en geniş B-SUV bagajlarından biri",
+        "Veloce 280 HP'de mekanik Torsen kilitli diferansiyel ve spor şasi",
+        "Kompakt boyutlar ve dikkat çekici yeni İtalyan tasarım dili"
+      ],
+      "chronics": [
+        "Arka kapı içi ve alt konsolda sert plastik kullanımı",
+        "Arka koltuk diz mesafesinin kompakt olması",
+        "Elektrikli Veloce'de yüksek hızda menzil düşüşü"
+      ],
+      "advice": "Şehir içi şıklık ve ekonomi için Ibrida 136 HP; sıfır emisyon için Elettrica 156 HP idealdir."
+    },
+    {
+      "id": "alfa-giulietta",
+      "brand": "Alfa Romeo",
+      "model": "Giulietta (940)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "LPG",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2010 – 2020",
+      "summary": "DNA sürüş modları, zamansız tasarımı ve 1.4 TB / MultiAir / 1.6 JTDm motorlarıyla Türkiye'nin en sevilen Alfa'sı.",
+      "image": "assets/images/cars/alfa-giulietta.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.4 TB 120 HP (+ LPG Uyumlu)",
+          "fuel": "LPG",
+          "motor": "1.4 L T-Jet Turbo",
+          "guc": "120 HP / 215 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.4 L (LPG ~8.0 L)"
+        },
+        {
+          "label": "1.4 MultiAir 170 HP TCT",
+          "fuel": "Benzinli",
+          "motor": "1.4 L MultiAir Turbo",
+          "guc": "170 HP / 250 Nm",
+          "sanziman": "6 İleri Manuel / TCT Otomatik",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "1.6 JTDm-2 105 / 120 HP TCT",
+          "fuel": "Dizel",
+          "motor": "1.6 L MultiJet II Turbo Dizel",
+          "guc": "120 HP / 320 Nm",
+          "sanziman": "6 Manuel / 6 TCT Otomatik",
+          "tuketim": "4.0 L / 100 km"
+        },
+        {
+          "label": "1.75 TBi Quadrifoglio Verde 240 HP",
+          "fuel": "Benzinli",
+          "motor": "1.75 L Direkt Enjeksiyon Turbo",
+          "guc": "240 HP / 340 Nm",
+          "sanziman": "6 İleri TCT Otomatik",
+          "tuketim": "7.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 MultiAir / 1.6 JTDm-2",
+        "guc": "120 - 170 HP / 320 Nm",
+        "sanziman": "6 Manuel / 6 TCT Otomatik",
+        "tuketim": "4.0 - 5.8 L / 100 km"
+      },
+      "pros": [
+        "DNA (Dynamic/Natural/All-Weather) modu ile karakter değiştiren sürüş",
+        "1.4 TB 120 HP motorun sorunsuzluğu ve LPG uyumu",
+        "1.6 JTDm TCT kombinasyonunun yüksek torku ve ekonomisi"
+      ],
+      "chronics": [
+        "MultiAir 170 HP versiyonlarda yanlış yağ kullanımına bağlı MultiAir ünitesi arızası",
+        "İç kapı tutamaklarının kırılması ve bagaj kablo tesisatı kopması",
+        "Süspansiyon burç ve Z-rot sesleri"
+      ],
+      "advice": "Sorunsuzluk için 1.6 JTDm 120 HP TCT veya 1.4 TB 120 HP; MultiAir alacaksanız düzenli 0W-30/5W-40 Selenia yağ geçmişini sorun."
+    },
+    {
+      "id": "alfa-mito",
+      "brand": "Alfa Romeo",
+      "model": "MiTo",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "LPG",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2008 – 2018",
+      "summary": "8C Competizione'den esinlenen çerçevesiz kapılı, 3 kapılı sportif B-Hatchback.",
+      "image": "assets/images/cars/alfa-mito.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.4 TB / MultiAir 135 - 170 HP QV",
+          "fuel": "Benzinli",
+          "motor": "1.4 L Turbo / MultiAir",
+          "guc": "135 - 170 HP / 250 Nm",
+          "sanziman": "5/6 Manuel / 6 TCT Otomatik",
+          "tuketim": "5.6 L / 100 km"
+        },
+        {
+          "label": "1.3 JTDm-2 95 HP",
+          "fuel": "Dizel",
+          "motor": "1.3 L MultiJet Turbo Dizel",
+          "guc": "95 HP / 200 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "3.6 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.4 MultiAir / 1.3 JTDm-2",
+        "guc": "135 HP / 206 Nm",
+        "sanziman": "6 TCT / 5 Manuel",
+        "tuketim": "5.5 L / 100 km"
+      },
+      "pros": [
+        "Çerçevesiz spor kapılar ve ikonik 8C ön yüz tasarımı",
+        "DNA sürüş modu ile çok çevik şehir içi sürüş",
+        "1.3 JTDm'de çok düşük yakıt tüketimi"
+      ],
+      "chronics": [
+        "Direksiyon açı sensörü arızası (Punto platformu ile ortak)",
+        "Arka koltukların 3 kapı nedeniyle dar olması",
+        "MultiAir modülü yağ hassasiyeti"
+      ],
+      "advice": "Genç ve tek/iki kişilik kullanım için 1.4 MultiAir 135 HP TCT veya 1.3 JTDm çok keyiflidir."
+    },
+    {
+      "id": "alfa-159",
+      "brand": "Alfa Romeo",
+      "model": "159 (Sedan / Sportwagon)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "2005 – 2011",
+      "summary": "Giugiaro imzalı 6 mercekli farlarıyla gelmiş geçmiş en yakışıklı D-Sedan'lardan biri; 1.9 JTDm ve 1.75 TBi ile.",
+      "image": "assets/images/cars/alfa-159.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.9 JTDm 150 HP",
+          "fuel": "Dizel",
+          "motor": "1.9 L 16V Turbo Dizel",
+          "guc": "150 HP / 320 Nm",
+          "sanziman": "6 İleri Manuel / Q-Tronic Aisin",
+          "tuketim": "6.0 L / 100 km"
+        },
+        {
+          "label": "1.75 TBi 200 HP",
+          "fuel": "Benzinli",
+          "motor": "1.75 L Direkt Enjeksiyon Turbo",
+          "guc": "200 HP / 320 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "8.1 L / 100 km"
+        },
+        {
+          "label": "2.4 JTDm 200 / 210 HP Q4",
+          "fuel": "Dizel",
+          "motor": "2.4 L 5 Silindir Turbo Dizel",
+          "guc": "210 HP / 400 Nm",
+          "sanziman": "6 Manuel / Q-Tronic",
+          "tuketim": "7.0 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.9 JTDm / 1.75 TBi",
+        "guc": "150 - 200 HP / 320 Nm",
+        "sanziman": "6 İleri Manuel / Q-Tronic",
+        "tuketim": "6.0 L / 100 km"
+      },
+      "pros": [
+        "Zamansız, kaslı İtalyan tasarımı ve sürücüye dönük alüminyum orta konsol",
+        "Çift salıncaklı ön süspansiyon sayesinde üstün yol tutuş",
+        "Aisin Q-Tronic tam otomatik şanzımanın sağlamlığı"
+      ],
+      "chronics": [
+        "1.9 JTDm emme manifoldu swirl flap (kelebek) ve EGR/DPF sorunları",
+        "Ağır gövde (1550+ kg) nedeniyle ön salıncak ve direksiyon kutusu aşınması",
+        "1.9/2.2 JTS benzinli motorlarda triger zinciri uzaması"
+      ],
+      "advice": "En ideal seçenek 2008 sonrası makyajlı (hafifletilmiş) 1.9 JTDm Q-Tronic veya nadir bulunan 1.75 TBi'dir."
+    },
+    {
+      "id": "alfa-156",
+      "brand": "Alfa Romeo",
+      "model": "156 (Sedan / GTA)",
+      "bodyType": "Sedan",
+      "fuelTypes": [
+        "Benzinli",
+        "LPG",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Sedan",
+      "years": "1997 – 2005",
+      "summary": "1998 Avrupa Yılın Otomobili; gizli arka kapı kolları, Twin Spark motor sesi ve efsane Busso V6 GTA ile.",
+      "image": "assets/images/cars/alfa-156.jpg",
+      "fallbackImage": "assets/images/sedan.jpg",
+      "variants": [
+        {
+          "label": "1.6 / 2.0 Twin Spark (120 - 155 HP) + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 / 2.0 L 16V Çift Bujili Twin Spark",
+          "guc": "120 - 155 HP / 187 Nm",
+          "sanziman": "5 İleri Manuel / Selespeed",
+          "tuketim": "8.5 - 10.5 L LPG / 100 km"
+        },
+        {
+          "label": "1.9 / 2.4 JTD (115 - 175 HP)",
+          "fuel": "Dizel",
+          "motor": "1.9 / 2.4 L Common-Rail JTD",
+          "guc": "140 - 175 HP / 385 Nm",
+          "sanziman": "5 / 6 İleri Manuel",
+          "tuketim": "5.8 L / 100 km"
+        },
+        {
+          "label": "3.2 V6 GTA (250 HP)",
+          "fuel": "Benzinli",
+          "motor": "3.2 L Busso 24V V6",
+          "guc": "250 HP / 300 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "12.1 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 / 2.0 Twin Spark / 1.9 JTD",
+        "guc": "120 - 155 HP / 187 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "8.5 L / 100 km"
+      },
+      "pros": [
+        "Devir çevirmeyi seven Twin Spark motor sesi ve çok direkt direksiyon",
+        "Walter de Silva imzalı ikonik tasarım",
+        "Common-rail dizelin öncüsü sağlam JTD motorlar"
+      ],
+      "chronics": [
+        "Twin Spark motorlarda yağ yakma ve 60.000 km'de bir triger/varyatör hassasiyeti",
+        "Üst/alt salıncak burçlarının bozuk yollarda çabuk ses yapması",
+        "Selespeed yarı otomatik şanzıman pompa arızaları"
+      ],
+      "advice": "Kesinlikle manuel şanzımanlı, yağ ve triger bakımı düzenli yapılmış 1.6/2.0 TS veya 1.9 JTD alınmalıdır."
+    },
+    {
+      "id": "alfa-147",
+      "brand": "Alfa Romeo",
+      "model": "147 (Hatchback / GTA)",
+      "bodyType": "Hatchback",
+      "fuelTypes": [
+        "Benzinli",
+        "LPG",
+        "Dizel"
+      ],
+      "fuelType": "Benzin / LPG / Dizel",
+      "isSuv": false,
+      "segment": "Hatchback",
+      "years": "2000 – 2010",
+      "summary": "2001 Avrupa Yılın Otomobili; 156 ile aynı sürüş genlerini kompakt C-Hatchback gövdede sunar.",
+      "image": "assets/images/cars/alfa-147.jpg",
+      "fallbackImage": "assets/images/hatchback.jpg",
+      "variants": [
+        {
+          "label": "1.6 Twin Spark 105 / 120 HP + LPG",
+          "fuel": "LPG",
+          "motor": "1.6 L 16V Twin Spark + LPG",
+          "guc": "120 HP / 146 Nm",
+          "sanziman": "5 İleri Manuel",
+          "tuketim": "8.2 L LPG / 100 km"
+        },
+        {
+          "label": "1.9 JTD / JTDm 115 - 150 HP",
+          "fuel": "Dizel",
+          "motor": "1.9 L Turbo Dizel",
+          "guc": "150 HP / 305 Nm",
+          "sanziman": "5 / 6 İleri Manuel",
+          "tuketim": "5.7 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.6 Twin Spark + LPG / 1.9 JTDm",
+        "guc": "120 HP / 146 Nm",
+        "sanziman": "5 İleri Manuel",
+        "tuketim": "8.2 L LPG / 100 km"
+      },
+      "pros": [
+        "Sınıfının en iyi direksiyon hissi ve çift salıncaklı ön süspansiyon",
+        "Bose ses sistemi ve deri iç mekan gibi zengin donanımlar",
+        "Makyajlı (2005+) kasalarda daha modern ön yüz"
+      ],
+      "chronics": [
+        "Twin Spark motorlarda yağ eksiltme ve varyatör sesi",
+        "Ön salıncak gıcırtıları",
+        "Selespeed şanzıman arızaları"
+      ],
+      "advice": "Manuel şanzımanlı 2005 sonrası makyajlı 1.6 TS 120 HP LPG veya 1.9 JTDm çok keyifli bütçe sporcusudur."
+    },
+    {
+      "id": "alfa-brera",
+      "brand": "Alfa Romeo",
+      "model": "Brera / GT (Coupe)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli",
+        "Dizel"
+      ],
+      "fuelType": "Benzinli / Dizel",
+      "isSuv": false,
+      "segment": "Coupe",
+      "years": "2004 – 2010",
+      "summary": "Sanat eseri niteliğindeki İtalyan Coupe'ler; Sky Window cam tavanlı Brera ve pratik GT.",
+      "image": "assets/images/cars/alfa-brera.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "1.75 TBi 200 HP (Brera)",
+          "fuel": "Benzinli",
+          "motor": "1.75 L Direkt Enjeksiyon Turbo",
+          "guc": "200 HP / 320 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "8.1 L / 100 km"
+        },
+        {
+          "label": "2.0 JTS / 1.9 JTDm (150 - 165 HP GT)",
+          "fuel": "Dizel",
+          "motor": "1.9 JTDm / 2.0 JTS",
+          "guc": "150 - 165 HP / 305 Nm",
+          "sanziman": "6 İleri Manuel",
+          "tuketim": "6.1 L / 100 km"
+        },
+        {
+          "label": "3.2 JTS V6 Q4 260 HP",
+          "fuel": "Benzinli",
+          "motor": "3.2 L V6 Atmosferik",
+          "guc": "260 HP / 322 Nm",
+          "sanziman": "6 İleri Manuel / Q-Tronic",
+          "tuketim": "11.5 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.75 TBi / 3.2 V6 Q4",
+        "guc": "200 HP / 320 Nm",
+        "sanziman": "6 İleri Manuel",
+        "tuketim": "8.1 L / 100 km"
+      },
+      "pros": [
+        "Gördüğü her yerde baş döndüren konsept-otomobil seviyesinde tasarım",
+        "Brera 1.75 TBi'da hafif ön aks sayesinde daha dengeli sürüş",
+        "GT'de 320 L kullanışlı bagaj ve 4 kişilik coupe formu"
+      ],
+      "chronics": [
+        "2.2/3.2 JTS motorlarda triger zinciri ve yakıt tüketimi",
+        "Çerçevesiz cam fitillerinden yüksek hızda rüzgar sesi",
+        "Kaporta ve far yedek parçalarının pahalı olması"
+      ],
+      "advice": "Koleksiyon değeri en yüksek olanlar 1.75 TBi Brera ve 3.2 V6 Busso motorlu GT modelleridir."
+    },
+    {
+      "id": "alfa-4c",
+      "brand": "Alfa Romeo",
+      "model": "4C (Coupe / Spider)",
+      "bodyType": "Coupe / Liftback",
+      "fuelTypes": [
+        "Benzinli"
+      ],
+      "fuelType": "Benzinli",
+      "isSuv": false,
+      "segment": "Spor Coupe",
+      "years": "2013 – 2020",
+      "summary": "Sadece 895 kg ağırlığında, karbon fiber monokok şasili, ortadan motorlu safkan İtalyan süper spor.",
+      "image": "assets/images/cars/alfa-4c.jpg",
+      "fallbackImage": "assets/images/luxury-sedan.jpg",
+      "variants": [
+        {
+          "label": "1.75 TBi Turbo 240 HP TCT",
+          "fuel": "Benzinli",
+          "motor": "1.75 L Alüminyum Ortadan Turbo",
+          "guc": "240 HP / 350 Nm",
+          "sanziman": "6 İleri TCT Çift Kavrama (RWD)",
+          "tuketim": "6.8 L / 100 km"
+        }
+      ],
+      "specs": {
+        "motor": "1.75 L Ortadan Turbo",
+        "guc": "240 HP / 350 Nm",
+        "sanziman": "6 İleri TCT (895 kg)",
+        "tuketim": "6.8 L / 100 km (0-100: 4.5 sn)"
+      },
+      "pros": [
+        "Karbon fiber şasi ve 895 kg boş ağırlıkla 4.5 sn 0-100 km/s",
+        "Hidroliksiz saf mekanik direksiyon ile pist odaklı sürüş hissi",
+        "Yüksek koleksiyon ve yatırım değeri"
+      ],
+      "chronics": [
+        "Hidrolik/elektrik destekli direksiyon olmaması (parkta çok ağır)",
+        "110 litrelik küçük bagaj ve yüksek kabin gürültüsü",
+        "Günlük konfor yerine pist/hafta sonu odaklı sert süspansiyon"
+      ],
+      "advice": "Koleksiyon ve hafta sonu pist sürüşü için eşsiz bir analog süper otomobildir."
     }
   ],
   "about": {
