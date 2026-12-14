@@ -2,3 +2,7 @@
 .env.local
 server/bin/
 server/obj/
+node_modules/
+
+# Local Netlify folder
+.netlify
