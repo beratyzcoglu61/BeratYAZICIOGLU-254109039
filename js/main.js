@@ -1461,7 +1461,7 @@
 
     const getChatEndpoint = () => {
       const loc = window.location;
-      if (loc.protocol === "file:" || (loc.hostname === "127.0.0.1" && loc.port && loc.port !== "5050") || (loc.hostname === "localhost" && loc.port && loc.port !== "5050")) {
+      if (loc.protocol === "file:") {
         return "http://127.0.0.1:5050/api/chat";
       }
       return "/api/chat";
@@ -1559,7 +1559,7 @@
         if (!greeted) {
           greeted = true;
           appendMsg(
-            "Merhaba, ben OtoRehber'in oto uzmanıyım. Aklınızdaki modeli, bütçenizi ya da karşılaştırmak istediğiniz araçları yazın; net konuşalım."
+            "Selam! Araba bakıyorsanız ya da aracınızla ilgili kafanıza takılan bir şey varsa doğru yerdesiniz. Ne düşünüyorsunuz, bütçe ne civarda?"
           );
         }
         setTimeout(() => input.focus(), 30);
@@ -1789,7 +1789,7 @@
         if (botBubble && !fullReply.trim()) botBubble.remove();
         const msg = err?.message && err.message !== "Failed to fetch"
           ? err.message
-          : "Sohbet sunucusuna şu an ulaşılamıyor. Sunucunun çalıştığından emin olup tekrar deneyin.";
+          : "Şu an bağlantı kuramadım, biraz sonra tekrar yazar mısınız?";
         appendMsg(msg, "bot", "bot-msg--error");
       } finally {
         setBusy(false);
