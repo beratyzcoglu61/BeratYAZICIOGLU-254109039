@@ -14,32 +14,83 @@ window.SITE_DATA = {
       "href": "#hero"
     },
     {
-      "label": "Kategoriler",
-      "href": "#categories"
+      "label": "Araçlar",
+      "href": "#brands",
+      "wide": true,
+      "groups": [
+        {
+          "title": "Yakıt Türüne Göre",
+          "links": [
+            { "label": "Benzinli", "href": "#fuel:benzinli", "desc": "Turbo ve atmosferik benzinli modeller" },
+            { "label": "Dizel", "href": "#fuel:dizel", "desc": "Uzun yol ve tork odaklı seçenekler" },
+            { "label": "Hibrit", "href": "#fuel:hibrit", "desc": "Tam, hafif ve plug-in hibritler" },
+            { "label": "Elektrikli", "href": "#fuel:elektrikli", "desc": "Menzil, şarj ve batarya detayları" },
+            { "label": "LPG", "href": "#fuel:lpg", "desc": "Fabrika çıkışlı ve LPG'ye uygun araçlar" }
+          ]
+        },
+        {
+          "title": "Kasa Tipine Göre",
+          "links": [
+            { "label": "Hatchback", "href": "#body:hatchback", "desc": "Şehir içi pratik kompaktlar" },
+            { "label": "Sedan", "href": "#body:sedan", "desc": "Geniş bagajlı aile araçları" },
+            { "label": "Station Wagon", "href": "#body:station-wagon", "desc": "Maksimum bagaj ve uzun yol" },
+            { "label": "SUV & Crossover", "href": "#body:suv-crossover", "desc": "Yüksek sürüş ve arazi kabiliyeti" },
+            { "label": "Coupe / Liftback", "href": "#body:coupe-liftback", "desc": "Sportif ve dinamik tasarımlar" }
+          ]
+        },
+        {
+          "title": "Keşfet",
+          "links": [
+            { "label": "Tüm Marka & Modeller", "href": "#brands", "desc": "Bütün kataloğu filtrele ve ara" },
+            { "label": "Kategoriler", "href": "#categories", "desc": "Yakıt ve segment kategorileri" },
+            { "label": "Araç Karşılaştır", "href": "#compare", "desc": "3 aracı yan yana kıyasla" },
+            { "label": "OtoBot'a Danış", "action": "bot", "desc": "Hangi araç size uygun? Birlikte bakalım" }
+          ]
+        }
+      ]
     },
     {
-      "label": "Marka & Model",
-      "href": "#brands"
+      "label": "Markalar",
+      "href": "#brands",
+      "brandsMenu": true
     },
     {
       "label": "Karşılaştır",
       "href": "#compare"
     },
     {
-      "label": "Hakkımızda",
-      "href": "#about"
+      "label": "Rehberler",
+      "href": "#featured",
+      "groups": [
+        {
+          "title": "Editör Seçkisi",
+          "featuredLinks": true
+        },
+        {
+          "title": "Daha Fazlası",
+          "links": [
+            { "label": "Tüm Rehberler", "href": "#featured", "desc": "Satın alma ve bakım yazıları" },
+            { "label": "Galeri", "href": "#gallery", "desc": "Otomobil detay seçkisi" },
+            { "label": "Sıkça Sorulan Sorular", "href": "#faq", "desc": "Site ve üyelik hakkında" }
+          ]
+        }
+      ]
     },
     {
-      "label": "İçerikler",
-      "href": "#featured"
-    },
-    {
-      "label": "Galeri",
-      "href": "#gallery"
-    },
-    {
-      "label": "İletişim",
-      "href": "#cta"
+      "label": "Kurumsal",
+      "href": "#about",
+      "groups": [
+        {
+          "title": "OtoRehber",
+          "links": [
+            { "label": "Hakkımızda", "href": "#about", "desc": "Tarafsız rehberlik yaklaşımımız" },
+            { "label": "İletişim", "href": "#cta", "desc": "Bize ulaşmanın yolları" },
+            { "label": "Bize Yazın", "action": "contact", "desc": "Soru, öneri veya inceleme talebi" },
+            { "label": "Hesabım", "action": "account", "desc": "Favoriler ve sorularım" },
+            { "label": "OtoBot Asistan", "action": "bot", "desc": "7/24 araç danışmanınız" }
+          ]
+        }
+      ]
     }
   ],
   "hero": {

@@ -718,7 +718,7 @@
           <span class="bot-status-dot" aria-hidden="true"></span>
           <div>
             <strong>OtoBot</strong>
-            <span>OtoRehber Asistanı</span>
+            <span>OtoRehber Danışmanı · Çevrimiçi</span>
           </div>
         </div>
         <button type="button" class="icon-btn bot-close-btn" id="bot-close-btn" aria-label="OtoBot'u kapat">
@@ -731,13 +731,14 @@
       <div class="bot-messages" id="bot-messages" aria-live="polite"></div>
 
       <div class="bot-chips" id="bot-chips">
+        <button type="button" class="bot-chip" data-bot-prompt="Bana uygun bir araç önerir misin?">Bana araç öner</button>
         <button type="button" class="bot-chip" data-bot-prompt="Golf DSG kronikleri neler?">Golf DSG kronikleri</button>
-        <button type="button" class="bot-chip" data-bot-prompt="Ekonomik dizel önerisi">Dizel önerisi</button>
-        <button type="button" class="bot-chip" data-bot-prompt="Elektrikli araçlar">Elektrikli araçlar</button>
+        <button type="button" class="bot-chip" data-bot-prompt="Sitede neler yapabilirim?">Sitede neler var?</button>
+        <button type="button" class="bot-chip" data-bot-prompt="Elektrikli araç almak istiyorum, nelere dikkat etmeliyim?">Elektrikli araçlar</button>
       </div>
 
       <form class="bot-form" id="bot-form">
-        <input type="text" id="bot-input" placeholder="OtoBot'a model veya kronik sor..." autocomplete="off" aria-label="OtoBot'a soru sor">
+        <input type="text" id="bot-input" placeholder="Bir model, kronik veya bütçe yazın..." autocomplete="off" aria-label="OtoBot'a soru sor">
         <button type="submit" class="btn btn--primary btn--sm">Gönder</button>
       </form>
     </div>

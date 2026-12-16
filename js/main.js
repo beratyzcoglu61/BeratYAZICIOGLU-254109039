@@ -10,6 +10,18 @@
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
 
+  // "Mercedes-Benz" -> "mercedes-benz", "SUV & Crossover" -> "suv-crossover"
+  const slugify = (str) =>
+    String(str || "")
+      .toLocaleLowerCase("tr-TR")
+      .replace(/ş/g, "s").replace(/ı/g, "i").replace(/ğ/g, "g")
+      .replace(/ü/g, "u").replace(/ö/g, "o").replace(/ç/g, "c")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+
+  // Set once everything is initialised; resolves links like #brand:bmw, #fuel:dizel, #car:vw-golf
+  let routeSiteLink = () => false;
+
   const createSvgArrow = () => `
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M5 12h14M12 5l7 7-7 7"></path>
@@ -36,33 +48,109 @@
     $("#footer-description").textContent = data.brand.tagline;
     $("#footer-copyright").textContent = data.brand.copyright;
 
-    // Desktop & Mobile Navigation
+    // Desktop & Mobile Navigation (hover dropdowns + mobile accordions)
     const desktopNav = $("#desktop-nav-list");
     const mobileNav = $("#mobile-nav-list");
+    const chevron = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>`;
+
+    const escapeHtml = (str) =>
+      String(str ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+
+    const brandModelCounts = {};
+    (data.carModels || []).forEach((c) => {
+      brandModelCounts[c.brand] = (brandModelCounts[c.brand] || 0) + 1;
+    });
+
+    // Resolve the groups a navigation item shows in its dropdown
+    const getNavGroups = (item) => {
+      if (item.brandsMenu) {
+        const brands = (data.brands || []).filter((b) => b !== "Tümü" && brandModelCounts[b]);
+        return [
+          {
+            title: "Marka Seçin",
+            brandGrid: true,
+            links: brands.map((b) => ({
+              label: b,
+              href: `#brand:${slugify(b)}`,
+              desc: `${brandModelCounts[b]} model`
+            }))
+          }
+        ];
+      }
+      return (item.groups || []).map((g) => {
+        if (g.featuredLinks) {
+          return {
+            title: g.title,
+            links: (data.featured || []).map((f) => ({ label: f.title, href: `#featured:${f.id}`, desc: f.tag }))
+          };
+        }
+        return g;
+      });
+    };
+
+    const buildNavLinkEl = (link, className) => {
+      const isAction = Boolean(link.action);
+      const el = document.createElement(isAction ? "button" : "a");
+      el.className = className;
+      if (isAction) {
+        el.type = "button";
+        if (link.action === "contact") el.setAttribute("data-open-contact", "");
+        if (link.action === "account") el.setAttribute("data-open-account", "");
+        if (link.action === "bot") el.setAttribute("data-open-bot", "");
+      } else {
+        el.href = link.href;
+      }
+      return el;
+    };
 
     data.navigation.forEach((item, idx) => {
       const li = document.createElement("li");
       li.className = "navbar__item";
+      const groups = getNavGroups(item);
 
-      if (item.dropdown && item.dropdown.length) {
+      if (groups.length) {
+        li.classList.add("navbar__item--has-dropdown");
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "navbar__dropdown-trigger";
         btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-haspopup", "true");
         btn.setAttribute("aria-controls", `nav-dropdown-${idx}`);
-        btn.innerHTML = `${item.label} <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>`;
+        btn.dataset.navHref = item.href || "";
+        btn.innerHTML = `${escapeHtml(item.label)} ${chevron}`;
 
         const menu = document.createElement("div");
-        menu.className = "navbar__dropdown";
+        const isWide = item.wide || item.brandsMenu;
+        menu.className = `navbar__dropdown${isWide ? " navbar__dropdown--mega" : ""}${item.brandsMenu ? " navbar__dropdown--brands" : ""}`;
         menu.id = `nav-dropdown-${idx}`;
 
-        item.dropdown.forEach((sub) => {
-          const a = document.createElement("a");
-          a.className = "navbar__dropdown-link";
-          a.href = sub.href;
-          a.innerHTML = `<span class="navbar__dropdown-title">${sub.label}</span><span class="navbar__dropdown-desc">${sub.desc || ""}</span>`;
-          menu.appendChild(a);
+        groups.forEach((g) => {
+          const col = document.createElement("div");
+          col.className = `navbar__dropdown-group${g.brandGrid ? " navbar__dropdown-group--brands" : ""}`;
+          if (g.title) {
+            const h = document.createElement("p");
+            h.className = "navbar__dropdown-heading";
+            h.textContent = g.title;
+            col.appendChild(h);
+          }
+          const list = document.createElement("div");
+          list.className = "navbar__dropdown-links";
+          g.links.forEach((sub) => {
+            const a = buildNavLinkEl(sub, `navbar__dropdown-link${g.brandGrid ? " navbar__dropdown-link--brand" : ""}`);
+            a.innerHTML = `<span class="navbar__dropdown-title">${escapeHtml(sub.label)}</span>${sub.desc ? `<span class="navbar__dropdown-desc">${escapeHtml(sub.desc)}</span>` : ""}`;
+            list.appendChild(a);
+          });
+          col.appendChild(list);
+          menu.appendChild(col);
         });
+
+        if (item.brandsMenu) {
+          const footer = document.createElement("a");
+          footer.className = "navbar__dropdown-footer";
+          footer.href = "#brands";
+          footer.innerHTML = `Bütün markaları ve modelleri gör ${createSvgArrow()}`;
+          menu.appendChild(footer);
+        }
 
         li.append(btn, menu);
       } else {
@@ -73,31 +161,53 @@
         li.appendChild(a);
       }
       desktopNav.appendChild(li);
-    });
 
-    // Mobile Drawer Dedicated Page Links (Ana Sayfa, Hakkımızda, Kategoriler, İçerikler, Galeri, İletişim)
-    const mobilePages = [
-      { id: "home", label: "Ana Sayfa" },
-      { id: "about", label: "Hakkımızda" },
-      { id: "categories", label: "Kategoriler" },
-      { id: "brands", label: "Marka & Model" },
-      { id: "compare", label: "Karşılaştır" },
-      { id: "featured", label: "İçerikler" },
-      { id: "gallery", label: "Galeri" },
-      { id: "faq", label: "SSS" },
-      { id: "cta", label: "İletişim" }
-    ];
-
-    mobilePages.forEach((page) => {
+      // Mobile: plain links become page buttons, dropdowns become accordions
       const mLi = document.createElement("li");
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "mobile-drawer__link";
-      btn.style.cssText = "width:100%;text-align:left;border:none;background:transparent;cursor:pointer;";
-      btn.setAttribute("data-page-view", page.id);
-      btn.setAttribute("data-page-label", page.label);
-      btn.textContent = page.label;
-      mLi.appendChild(btn);
+      if (groups.length) {
+        const groupBtn = document.createElement("button");
+        groupBtn.type = "button";
+        groupBtn.className = "mobile-drawer__group-btn";
+        groupBtn.setAttribute("aria-expanded", "false");
+        groupBtn.setAttribute("aria-controls", `mobile-sub-${idx}`);
+        groupBtn.innerHTML = `<span>${escapeHtml(item.label)}</span>${chevron}`;
+        const sub = document.createElement("div");
+        sub.className = "mobile-drawer__sublist";
+        sub.id = `mobile-sub-${idx}`;
+        sub.hidden = true;
+        groups.forEach((g) => {
+          if (g.title) {
+            const h = document.createElement("p");
+            h.className = "mobile-drawer__subheading";
+            h.textContent = g.title;
+            sub.appendChild(h);
+          }
+          const wrap = document.createElement("div");
+          wrap.className = g.brandGrid ? "mobile-drawer__brand-grid" : "mobile-drawer__sublinks";
+          g.links.forEach((link) => {
+            const a = buildNavLinkEl(link, "mobile-drawer__sublink");
+            a.textContent = link.label;
+            wrap.appendChild(a);
+          });
+          sub.appendChild(wrap);
+        });
+        groupBtn.addEventListener("click", () => {
+          const open = groupBtn.getAttribute("aria-expanded") === "true";
+          groupBtn.setAttribute("aria-expanded", String(!open));
+          sub.hidden = open;
+        });
+        mLi.append(groupBtn, sub);
+      } else {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "mobile-drawer__link";
+        btn.style.cssText = "width:100%;text-align:left;border:none;background:transparent;cursor:pointer;";
+        const pageId = (item.href || "#hero").slice(1);
+        btn.setAttribute("data-page-view", pageId === "hero" ? "home" : pageId);
+        btn.setAttribute("data-page-label", item.label);
+        btn.textContent = item.label;
+        mLi.appendChild(btn);
+      }
       mobileNav.appendChild(mLi);
     });
 
@@ -564,21 +674,76 @@
       });
     };
 
+    const openDropdown = (item) => {
+      dropdownItems.forEach((other) => {
+        if (other !== item) {
+          other.classList.remove("is-open");
+          $(".navbar__dropdown-trigger", other).setAttribute("aria-expanded", "false");
+        }
+      });
+      item.classList.add("is-open");
+      $(".navbar__dropdown-trigger", item).setAttribute("aria-expanded", "true");
+    };
+
+    const closeDropdown = (item) => {
+      item.classList.remove("is-open");
+      $(".navbar__dropdown-trigger", item).setAttribute("aria-expanded", "false");
+    };
+
+    const canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
+
     dropdownItems.forEach((item) => {
       const trigger = $(".navbar__dropdown-trigger", item);
+      let closeTimer = null;
+      let lastPointer = "";
+
+      // Mouse hover opens the menu; a short delay keeps it open while the cursor moves into it
+      item.addEventListener("pointerenter", (e) => {
+        if (e.pointerType !== "mouse" || !canHover.matches) return;
+        clearTimeout(closeTimer);
+        openDropdown(item);
+      });
+      item.addEventListener("pointerleave", (e) => {
+        if (e.pointerType !== "mouse" || !canHover.matches) return;
+        clearTimeout(closeTimer);
+        closeTimer = setTimeout(() => closeDropdown(item), 180);
+      });
+
+      trigger.addEventListener("pointerdown", (e) => {
+        lastPointer = e.pointerType;
+      });
 
       trigger.addEventListener("click", (e) => {
         e.stopPropagation();
+        // With a mouse the menu is already open on hover, so a click goes to the section itself
+        if (lastPointer === "mouse" && canHover.matches && trigger.dataset.navHref) {
+          lastPointer = "";
+          const target = trigger.dataset.navHref.slice(1);
+          closeAllDropdowns();
+          if (target) showPageView(target);
+          return;
+        }
+        lastPointer = "";
         const isOpen = item.classList.contains("is-open");
         closeAllDropdowns();
-        if (!isOpen) {
-          item.classList.add("is-open");
-          trigger.setAttribute("aria-expanded", "true");
+        if (!isOpen) openDropdown(item);
+      });
+
+      trigger.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          openDropdown(item);
+          const first = $(".navbar__dropdown-link, .navbar__dropdown-footer", item);
+          if (first) first.focus();
         }
       });
 
+      item.addEventListener("focusout", (e) => {
+        if (!item.contains(e.relatedTarget)) closeDropdown(item);
+      });
+
       item.addEventListener("click", (e) => {
-        if (e.target.closest(".navbar__dropdown-link")) {
+        if (e.target.closest(".navbar__dropdown-link, .navbar__dropdown-footer")) {
           closeAllDropdowns();
         }
       });
@@ -613,6 +778,8 @@
       if (
         e.target.closest("a") ||
         e.target.closest("[data-open-contact]") ||
+        e.target.closest("[data-open-account]") ||
+        e.target.closest("[data-open-bot]") ||
         e.target.closest("[data-open-auth]")
       ) {
         setMobileOpen(false);
@@ -659,6 +826,10 @@
       $$(".navbar__link").forEach((link) => {
         const hrefId = (link.getAttribute("href") || "").replace("#", "");
         link.classList.toggle("is-active", hrefId === normalized);
+      });
+      $$(".navbar__dropdown-trigger").forEach((trigger) => {
+        const triggerId = (trigger.dataset.navHref || "").replace("#", "");
+        trigger.classList.toggle("is-active", Boolean(triggerId) && triggerId === normalized);
       });
 
       closeAllDropdowns();
@@ -1459,6 +1630,15 @@
       sessionId = `sid-${Date.now()}`;
     }
 
+    const HISTORY_KEY = "otorehber-bot-history";
+    const saveHistory = () => {
+      try {
+        sessionStorage.setItem(HISTORY_KEY, JSON.stringify(history.slice(-30)));
+      } catch {
+        // storage may be unavailable
+      }
+    };
+
     const getChatEndpoint = () => {
       const loc = window.location;
       if (loc.protocol === "file:") {
@@ -1484,6 +1664,15 @@
       }
       if (["hero", "categories", "brands", "compare", "about", "featured", "gallery", "faq", "cta"].includes(hash)) {
         nav.showPageView(hash);
+        if (window.innerWidth < 768) setOpen(false);
+        return true;
+      }
+      if (hash === "contact") {
+        const contactTrigger = $("#cta-contact-btn");
+        if (contactTrigger) contactTrigger.click();
+        return true;
+      }
+      if (routeSiteLink(hash)) {
         if (window.innerWidth < 768) setOpen(false);
         return true;
       }
@@ -1539,6 +1728,7 @@
       div.setAttribute("aria-label", "OtoBot yazıyor");
       const label = document.createElement("span");
       label.textContent = "yazıyor";
+      label.className = "bot-typing-label";
       const dots = document.createElement("span");
       dots.className = "bot-typing-dots";
       dots.setAttribute("aria-hidden", "true");
@@ -1558,122 +1748,44 @@
       if (open) {
         if (!greeted) {
           greeted = true;
-          appendMsg(
-            "Selam! Araba bakıyorsanız ya da aracınızla ilgili kafanıza takılan bir şey varsa doğru yerdesiniz. Ne düşünüyorsunuz, bütçe ne civarda?"
-          );
+          if (!history.length) {
+            const user = getCurrentUser();
+            const firstName = user?.name ? user.name.split(" ")[0] : "";
+            appendMsg(
+              `${firstName ? `Merhaba ${firstName}, hoş geldin!` : "Merhaba, OtoRehber'e hoş geldiniz!"} Ben OtoBot; sitedeki bütün modelleri, kronikleri ve rehberleri bilirim. Araç mı bakıyorsunuz, yoksa mevcut aracınızla ilgili bir derdiniz mi var?`
+            );
+          }
         }
         setTimeout(() => input.focus(), 30);
       }
     };
 
-    const normalizeTr = (str) =>
-      String(str || "")
-        .toLowerCase()
-        .replace(/ş/g, "s")
-        .replace(/ı/g, "i")
-        .replace(/ğ/g, "g")
-        .replace(/ü/g, "u")
-        .replace(/ö/g, "o")
-        .replace(/ç/g, "c")
-        .replace(/[^a-z0-9\s]/g, " ")
-        .replace(/\s+/g, " ")
-        .trim();
-
-    const buildSiteContext = (query, chatHistory) => {
-      const recentUserTexts = chatHistory
-        .filter((m) => m.role === "user")
-        .slice(-2)
-        .map((m) => m.content);
-      const combinedNq = normalizeTr([query, ...recentUserTexts].join(" "));
-      const currentNq = normalizeTr(query);
-      const tokens = currentNq.split(" ").filter((t) => t.length >= 2);
-      const combinedTokens = combinedNq.split(" ").filter((t) => t.length >= 2);
-
-      const scoredCars = (data.carModels || []).map((c) => {
-        const brandN = normalizeTr(c.brand);
-        const modelRaw = normalizeTr(c.model.split("(")[0]);
-        const fullModelN = normalizeTr(c.model);
-        const blob = normalizeTr(
-          `${c.brand} ${c.model} ${c.fuelType} ${c.bodyType} ${c.summary} ${c.advice} ${(c.pros || []).join(" ")} ${(c.chronics || []).join(" ")} ${(c.variants || []).map((v) => `${v.label} ${v.motor}`).join(" ")}`
-        );
-
-        let score = 0;
-        if (modelRaw.length >= 2 && currentNq.includes(modelRaw)) score += 20;
-        else if (modelRaw.length >= 2 && combinedNq.includes(modelRaw)) score += 10;
-
-        fullModelN.split(" ").filter((t) => t.length >= 3).forEach((tok) => {
-          if (currentNq.includes(tok)) score += 6;
-          else if (combinedNq.includes(tok)) score += 3;
-        });
-
-        if (brandN.length >= 3 && currentNq.includes(brandN)) score += 5;
-        else if (brandN.length >= 3 && combinedNq.includes(brandN)) score += 2;
-
-        tokens.forEach((t) => {
-          if (t.length >= 3 && blob.includes(t)) score += 2;
-        });
-        combinedTokens.forEach((t) => {
-          if (t.length >= 4 && blob.includes(t)) score += 1;
-        });
-
-        return { car: c, score };
-      });
-
-      scoredCars.sort((a, b) => b.score - a.score);
-      const topCars = scoredCars.filter((x) => x.score > 0).slice(0, 6).map((x) => x.car);
-
-      const scoredFeatured = (data.featured || []).map((f) => {
-        const blob = normalizeTr(`${f.tag} ${f.title} ${f.summary} ${f.detailText}`);
-        let score = 0;
-        tokens.forEach((t) => {
-          if (t.length >= 3 && blob.includes(t)) score += 3;
-        });
-        return { item: f, score };
-      }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 3);
-
-      const scoredFaq = (data.faq || []).map((q) => {
-        const blob = normalizeTr(`${q.question} ${q.answer}`);
-        let score = 0;
-        tokens.forEach((t) => {
-          if (t.length >= 3 && blob.includes(t)) score += 2;
-        });
-        return { item: q, score };
-      }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 2);
-
-      const lines = [];
-      lines.push("Not: Sitede güncel sıfır veya ikinci el TL fiyat listesi bulunmamaktadır.");
-      lines.push("Genel Sayfalar: [Marka & Model Rehberi](#brands), [Araç Karşılaştırma](#compare), [Kategoriler](#categories), [Öne Çıkan Rehberler](#featured), [SSS](#faq)");
-
-      if (topCars.length > 0) {
-        lines.push("\nİlgili Araç Modelleri:");
-        topCars.forEach((c) => {
-          const variants = (c.variants || []).slice(0, 4).map((v) => `${v.label} (${v.sanziman}, ${v.tuketim})`).join("; ");
-          lines.push(
-            `- ${c.brand} ${c.model} (${c.years}, ${c.bodyType}, ${c.fuelType}) | Link: [${c.brand} ${c.model.split("(")[0].trim()} İncelemesi](#car:${c.id})\n` +
-            `  Özet: ${c.summary}\n` +
-            `  Motorlar: ${variants || `${c.specs?.motor} ${c.specs?.guc} ${c.specs?.tuketim}`}\n` +
-            `  Artılar: ${(c.pros || []).slice(0, 2).join("; ")}\n` +
-            `  Kronikler: ${(c.chronics || []).slice(0, 2).join("; ")}\n` +
-            `  Uzman Notu: ${c.advice}`
-          );
-        });
+    // Tells the assistant what the visitor is looking at right now (page + open car/guide)
+    const buildPageContext = () => {
+      const parts = [];
+      const activeSection = $("#main-content section.is-active-page");
+      const label = $("#page-view-label")?.textContent?.trim();
+      if (activeSection) {
+        parts.push(`Ziyaretçinin açık olan sayfası: ${activeSection.id === "hero" ? "Ana Sayfa" : label || activeSection.id}`);
       }
-
-      if (scoredFeatured.length > 0) {
-        lines.push("\nİlgili Rehber Yazıları:");
-        scoredFeatured.forEach(({ item }) => {
-          lines.push(`- ${item.title} | Link: [${item.title}](#featured:${item.id}) -> ${item.detailText}`);
-        });
+      const detailModal = $("#detail-modal");
+      if (detailModal && !detailModal.hidden) {
+        const title = $("#detail-modal-title")?.textContent?.trim();
+        const tag = $("#detail-modal-tag")?.textContent?.trim();
+        if (title) parts.push(`Şu an incelediği detay penceresi: ${[tag, title].filter(Boolean).join(" — ")}`);
       }
-
-      if (scoredFaq.length > 0) {
-        lines.push("\nİlgili SSS:");
-        scoredFaq.forEach(({ item }) => {
-          lines.push(`- S: ${item.question} C: ${item.answer} | Link: [SSS](#faq)`);
-        });
+      const activePills = $$("#brands .brand-pill.is-active")
+        .map((b) => b.textContent.trim())
+        .filter((t) => t && t !== "Tümü" && t !== "Tüm Kasalar");
+      if (activeSection?.id === "brands" && activePills.length) {
+        parts.push(`Katalogda seçili filtreler: ${activePills.join(", ")}`);
       }
-
-      return lines.join("\n");
+      const compareNames = $("#compare-bar-names")?.textContent?.trim();
+      if (compareNames) parts.push(`Karşılaştırma listesindeki araçlar: ${compareNames}`);
+      const user = getCurrentUser();
+      if (user?.name) parts.push(`Ziyaretçi üye girişi yapmış, adı: ${user.name}`);
+      else parts.push("Ziyaretçi üye girişi yapmamış.");
+      return parts.join("\n").slice(0, 800);
     };
 
     const setBusy = (busy) => {
@@ -1696,7 +1808,7 @@
       const typingEl = appendTypingIndicator();
 
       const pendingHistory = [...history, { role: "user", content: clean }];
-      const siteContext = buildSiteContext(clean, history);
+      const pageContext = buildPageContext();
 
       let botBubble = null;
       let fullReply = "";
@@ -1708,7 +1820,7 @@
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             messages: pendingHistory.slice(-20),
-            siteContext,
+            pageContext,
             sessionId
           })
         });
@@ -1753,6 +1865,12 @@
               break;
             }
 
+            if (payload.status && !botBubble) {
+              const lbl = typingEl.querySelector(".bot-typing-label");
+              if (lbl) lbl.textContent = payload.status;
+              continue;
+            }
+
             if (payload.delta) {
               if (!botBubble) {
                 typingEl.remove();
@@ -1784,6 +1902,7 @@
 
         history.push({ role: "user", content: clean });
         history.push({ role: "assistant", content: fullReply });
+        saveHistory();
       } catch (err) {
         typingEl.remove();
         if (botBubble && !fullReply.trim()) botBubble.remove();
@@ -1909,6 +2028,29 @@
       e.preventDefault();
       handleUserQuery(input.value);
       input.value = "";
+    });
+
+    // Restore this tab's conversation so it survives page reloads
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(HISTORY_KEY) || "[]");
+      if (Array.isArray(saved)) {
+        saved
+          .filter((m) => (m?.role === "user" || m?.role === "assistant") && typeof m.content === "string")
+          .forEach((m) => {
+            history.push(m);
+            appendMsg(m.content, m.role === "user" ? "user" : "bot");
+          });
+        if (history.length) greeted = true;
+      }
+    } catch {
+      // ignore broken storage
+    }
+
+    document.addEventListener("click", (e) => {
+      if (e.target.closest("[data-open-bot]")) {
+        e.preventDefault();
+        setOpen(true);
+      }
     });
 
     $("#bot-chips").addEventListener("click", (e) => {
@@ -2141,6 +2283,45 @@
     initScrollAnimations();
     const bot = initBot(modals, nav);
     initCompare(nav, modals);
+
+    // Site-wide link router: dropdown menus and OtoBot answers share the same link format
+    routeSiteLink = (rawHash) => {
+      const hash = String(rawHash || "").replace(/^#/, "");
+      const sep = hash.indexOf(":");
+      if (sep < 1) return false;
+      const kind = hash.slice(0, sep);
+      const value = hash.slice(sep + 1);
+      if (!value) return false;
+
+      if (kind === "fuel" || kind === "body" || kind === "brand") {
+        const list = kind === "fuel" ? data.fuelCategories : kind === "body" ? data.bodyCategories : data.brands;
+        const match = (list || []).find((x) => x !== "Tümü" && slugify(x) === slugify(value));
+        if (!match) return false;
+        modals.closeAllModals();
+        setBrandCatalogFilter(
+          kind === "fuel" ? match : "Tümü",
+          kind === "body" ? match : "Tümü",
+          kind === "brand" ? match : "Tümü"
+        );
+        nav.showPageView("brands", `Marka & Model — ${match}`);
+        return true;
+      }
+      if (kind === "car" || kind === "featured" || kind === "category") {
+        modals.openDetail(kind, value);
+        return true;
+      }
+      return false;
+    };
+
+    document.addEventListener("click", (e) => {
+      const anchor = e.target.closest('a[href^="#"]');
+      if (!anchor || anchor.classList.contains("bot-msg__link")) return;
+      if (routeSiteLink(anchor.getAttribute("href"))) {
+        e.preventDefault();
+        nav.closeAllDropdowns();
+        nav.setMobileOpen(false);
+      }
+    });
 
     // Global Keyboard Shortcuts (Escape & Lightbox Arrows)
     document.addEventListener("keydown", (e) => {
