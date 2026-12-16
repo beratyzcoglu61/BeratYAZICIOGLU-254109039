@@ -2904,3 +2904,15 @@ main.is-page-mode > section.is-active-page {
     padding: 48px 0 76px;
   }
 }
+
+/* Mega dropdowns */
+.navbar__dropdown--mega { display: grid; grid-template-columns: repeat(3, minmax(200px, 1fr)); gap: 8px; min-width: 680px; }
+.navbar__dropdown--brands { grid-template-columns: 1fr; min-width: 560px; }
+.navbar__dropdown-heading { margin: 6px 14px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); }
+.navbar__dropdown-group--brands .navbar__dropdown-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+.navbar__dropdown-link { border: none; background: transparent; text-align: left; cursor: pointer; width: 100%; }
+.navbar__dropdown-footer { display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-top: 1px solid var(--border-color); font-weight: 600; }
+.navbar__item--has-dropdown .navbar__dropdown::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+.mobile-drawer__subheading { margin: 8px 14px 2px; font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); }
+.mobile-drawer__brand-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; }
+.mobile-drawer__sublink { border: none; background: transparent; text-align: left; cursor: pointer; width: 100%; }

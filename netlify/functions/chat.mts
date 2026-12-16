@@ -30,7 +30,33 @@ const LINK_RULES = `SİTE BAĞLAMI VE LİNK KURALLARI
 - Sitedeki bir model, inceleme veya rehberden bahsedersen verilen bağlantıyı Markdown ile ver, örn: [VW Golf incelemesi](#car:vw-golf) veya [karşılaştırma sayfası](#compare). Her mesaja link sıkıştırma, gerçekten işe yarıyorsa ver.
 - Sadece verilen bağlantıları kullan; URL veya fiyat uydurma. Kalın yazı için **böyle** kullanabilirsin.`;
 
-function buildSystemPrompt(siteContext: unknown): string {
+const ROLE = `GÖREVİN VE SINIRIN
+- Sen OtoRehber'in bir çalışanısın; sitedeki her modeli, kronikleri, rehberleri, SSS'yi ve sayfaları bilirsin. Ziyaretçiye gerçek bir mağaza danışmanı gibi yardım edersin.
+- Site ile ya da otomobillerle alakasız bir soru gelirse (yemek tarifi, ödev, kod, siyaset vb.) kibarca ve insan gibi bunun OtoRehber'in amacı olmadığını, burada araç seçimi, kronikler ve bakım konusunda yardımcı olabileceğini söyle; o konuya cevap verme.
+- Sitedeki sayfalar için bağlantılar: [Marka & Model](#brands), [Karşılaştır](#compare), [Kategoriler](#categories), [Rehberler](#featured), [SSS](#faq), [Hakkımızda](#about), [İletişim formu](#contact). Marka filtresi için #brand:<marka-slug>, yakıt için #fuel:dizel gibi, model için #car:<id> kullan.`;
+
+let catalogCache: string | null = null;
+async function loadCatalog(origin: string): Promise<string> {
+  if (catalogCache) return catalogCache;
+  try {
+    const res = await fetch(`${origin}/js/data.js`);
+    const code = await res.text();
+    const win: any = {};
+    new Function("window", code)(win);
+    const d = win.SITE_DATA || {};
+    const cars = (d.carModels || []).map((c: any) =>
+      `${c.id}|${c.brand} ${c.model}|${c.years}|${c.bodyType}|${c.fuelType}|${(c.variants || []).map((v: any) => `${v.label} ${v.tuketim}`).join(", ")}|+ ${(c.pros || []).join("; ")}|- ${(c.chronics || []).join("; ")}|${c.advice || ""}`);
+    const feats = (d.featured || []).map((f: any) => `featured:${f.id}|${f.title}|${f.detailText}`);
+    const faq = (d.faq || []).map((q: any) => `S: ${q.question} C: ${q.answer}`);
+    catalogCache = `HAKKIMIZDA: ${d.about?.textPrimary || ""}\nİLETİŞİM: ${d.brand?.contactEmail || ""}\nNot: Sitede TL fiyat listesi yoktur.\n\nMODELLER (id|ad|yıl|kasa|yakıt|motorlar|artılar|kronikler|tavsiye):\n${cars.join("\n")}\n\nREHBERLER:\n${feats.join("\n")}\n\nSSS:\n${faq.join("\n")}`;
+  } catch (err) {
+    console.error("Catalog load failed", err);
+    return "";
+  }
+  return catalogCache;
+}
+
+function buildSystemPrompt(siteContext: unknown, catalog = "", pageContext: unknown = ""): string {
   const today = new Date().toLocaleDateString("tr-TR", {
     day: "numeric",
     month: "long",
@@ -38,7 +64,10 @@ function buildSystemPrompt(siteContext: unknown): string {
     weekday: "long",
     timeZone: "Europe/Istanbul",
   });
-  let prompt = `${PERSONA}\n\nBugünün tarihi: ${today}\n\n${LINK_RULES}`;
+  let prompt = `${PERSONA}\n\n${ROLE}\n\n${LINK_RULES}\n\nSİTE KATALOĞU:\n${catalog}\n\nBugünün tarihi: ${today}`;
+  if (typeof pageContext === "string" && pageContext.trim()) {
+    prompt += `\n\nZİYARETÇİNİN DURUMU:\n${pageContext.slice(0, 800)}`;
+  }
   if (typeof siteContext === "string" && siteContext.trim()) {
     prompt += `\n\nSİTE İÇERİĞİ (BAĞLAM):\n${siteContext.slice(0, 6500)}`;
   }
@@ -77,7 +106,8 @@ export default async (req: Request, _context: Context) => {
     return Response.json({ error: "Son mesaj kullanıcıya ait olmalıdır." }, { status: 400 });
   }
 
-  const system = buildSystemPrompt(body?.siteContext);
+  const catalog = await loadCatalog(new URL(req.url).origin);
+  const system = buildSystemPrompt(body?.siteContext, catalog, body?.pageContext);
 
   const stream = new ReadableStream({
     async start(controller) {
